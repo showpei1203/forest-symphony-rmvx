@@ -172,7 +172,8 @@
       "complete": false,
       "defenseArchive": "1b8tAoqC5nqICCMP211tqMRI9hyQxVYHG",
       "v45Archive": "1NsS0aHNW9whVvsgfbCLIzITEg6de36rm",
-      "v46Archive": "1EXIYFhB_f3xLe2CkuHL_CimbYfEH2IWL"
+      "v46Archive": "1EXIYFhB_f3xLe2CkuHL_CimbYfEH2IWL",
+      "v46EyeRepairCandidateArchive": "1hqQwaCmu-XNzFS49J29XyjPZVmklPjF3"
     },
     {
       "slot": 5,
@@ -253,7 +254,8 @@
       "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo",
       "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh",
       "v43StunArchive": "1IK3kd3jnRCztb9nn8KZq_seNw187ELnP",
-      "v43TauntArchive": "15FMJ1619S3gAjp_75Eb0vKZgVhpa9cif"
+      "v43TauntArchive": "15FMJ1619S3gAjp_75Eb0vKZgVhpa9cif",
+      "v46RepairCandidateArchive": "1g2H9orOnymOIHHW2B7m3cM_r_zw1ygER"
     },
     {
       "slot": 8,
@@ -282,7 +284,8 @@
       "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo",
       "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh",
       "v43StunArchive": "1IK3kd3jnRCztb9nn8KZq_seNw187ELnP",
-      "v43TauntArchive": "15FMJ1619S3gAjp_75Eb0vKZgVhpa9cif"
+      "v43TauntArchive": "15FMJ1619S3gAjp_75Eb0vKZgVhpa9cif",
+      "v46RepairCandidateArchive": "1g2H9orOnymOIHHW2B7m3cM_r_zw1ygER"
     },
     {
       "slot": 9,
@@ -311,7 +314,8 @@
       "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo",
       "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh",
       "v43StunArchive": "1IK3kd3jnRCztb9nn8KZq_seNw187ELnP",
-      "v43TauntArchive": "15FMJ1619S3gAjp_75Eb0vKZgVhpa9cif"
+      "v43TauntArchive": "15FMJ1619S3gAjp_75Eb0vKZgVhpa9cif",
+      "v46RepairCandidateArchive": "1g2H9orOnymOIHHW2B7m3cM_r_zw1ygER"
     },
     {
       "slot": 10,
@@ -456,7 +460,8 @@
       "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo",
       "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh",
       "v43StunArchive": "1IK3kd3jnRCztb9nn8KZq_seNw187ELnP",
-      "v43TauntArchive": "15FMJ1619S3gAjp_75Eb0vKZgVhpa9cif"
+      "v43TauntArchive": "15FMJ1619S3gAjp_75Eb0vKZgVhpa9cif",
+      "v46RepairCandidateArchive": "1aVxB0jLAooNqptoRHTDSmJraS_dRnxOP"
     },
     {
       "slot": 15,
@@ -485,7 +490,8 @@
       "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo",
       "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh",
       "v43StunArchive": "1IK3kd3jnRCztb9nn8KZq_seNw187ELnP",
-      "v43TauntArchive": "15FMJ1619S3gAjp_75Eb0vKZgVhpa9cif"
+      "v43TauntArchive": "15FMJ1619S3gAjp_75Eb0vKZgVhpa9cif",
+      "v46RepairCandidateArchive": "1aVxB0jLAooNqptoRHTDSmJraS_dRnxOP"
     },
     {
       "slot": 16,
@@ -3043,7 +3049,7 @@
     "ownerApprovedNew": 0
   },
   "latestV46": {
-    "status": "V45_24_SLOT_BATCH_COMPLETE_ALL_ART_HOLD",
+    "status": "V46_RAW_REPAIR_TRIALS_COMPLETE_ART_HOLD",
     "newProviderClips": 9,
     "newProviderFrames": 81,
     "reportedGenerations": 9,
@@ -3266,7 +3272,211 @@
       "issue": 570,
       "status": "PASS",
       "negativeIssue": 571,
-      "pendingWindDownIssue": 572
+      "pendingWindDownIssue": null,
+      "completedIssues": [
+        572,
+        573,
+        574
+      ]
+    },
+    "repair": {
+      "providerSegments": 7,
+      "providerFrames": 63,
+      "reportedGenerations": 7,
+      "records": {
+        "WIND_S2_DOWN": {
+          "source_sha256": "5198adb72707e7a8dc6e35a18948566fa0b2d34a5aceb05f47afbb722229da3d",
+          "motion": "DOWN",
+          "endpoint_sha256": "5940b4609aa69ede887defe8ced8810fe56241cf590da194b7fb13168da0eeb1",
+          "provider_frames": 9,
+          "unique_pngs": 9,
+          "size": [
+            48,
+            48
+          ],
+          "generations": 1,
+          "art": "V46_HOLD_INDEPENDENT_VISUAL_PENDING",
+          "seed": 2026114611,
+          "prompt_sha256": "1f8e3cca59838b0bbfcd60db16bdbf51d06984d3daca73d9a766bd33d833265f",
+          "job_id": "fe7b1ae5-a3b6-495c-acdb-5bc88a24af3e",
+          "status": "PROVIDER_FRAMES_SAVED",
+          "zip_sha256": "1776283bda9f55dd6d846be1c25e30ee8440e262d3f7a21ce31a4fdff84121b7",
+          "bytes": 19856,
+          "archive": "1rlycc6NyK-gk2SxMMLYjHv8ED_5-WqmX",
+          "issue": 572,
+          "receipt": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/572#issuecomment-7246828325"
+        },
+        "WIND_S3_DOWN": {
+          "source_sha256": "f57048e646adf744f5f7ed4e9797d119ed3b35ef32b7b0afead19bbac8d00a87",
+          "motion": "DOWN",
+          "endpoint_sha256": "466df011d73a810e778e3457119cf0c268acbea3ecab4bbc0db8ac9e0a3f84e4",
+          "provider_frames": 9,
+          "unique_pngs": 9,
+          "size": [
+            64,
+            64
+          ],
+          "generations": 1,
+          "art": "V46_HOLD_INDEPENDENT_VISUAL_PENDING",
+          "seed": 2026114613,
+          "prompt_sha256": "088e3f651528b6992629a472ce61629b0ec4fee280fae94761ff1554e22ab079",
+          "job_id": "355ba17a-2409-4fb9-9b4f-66047e29dd9a",
+          "status": "PROVIDER_FRAMES_SAVED",
+          "zip_sha256": "c96b77e938834dd31651f05a6a4914858e20c02bca53f6df71276892ad0ccdaf",
+          "bytes": 37282,
+          "archive": "1Cg2uq0nMT4HUAdszAovrtpsOJt5QKAsO",
+          "issue": 572,
+          "receipt": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/572#issuecomment-7246828325"
+        },
+        "WIND_S2_UP": {
+          "source_sha256": "5940b4609aa69ede887defe8ced8810fe56241cf590da194b7fb13168da0eeb1",
+          "motion": "UP",
+          "endpoint_sha256": "5198adb72707e7a8dc6e35a18948566fa0b2d34a5aceb05f47afbb722229da3d",
+          "provider_frames": 9,
+          "unique_pngs": 9,
+          "size": [
+            48,
+            48
+          ],
+          "generations": 1,
+          "art": "V46_HOLD_INDEPENDENT_VISUAL_PENDING",
+          "seed": 2026114612,
+          "prompt_sha256": "686b0639732ca4caaceb7797334ad4c0671848f6a4e9559b5b147cdf49df4ac1",
+          "job_id": "6c23ea82-212e-4d68-9351-7aeadb0fdc29",
+          "status": "PROVIDER_FRAMES_SAVED",
+          "zip_sha256": "47b1667c85a00f9a827148830e9b982cc5c643ddc1b412bd8ef5b315154f2dbd",
+          "bytes": 20157,
+          "archive": "1gga9V8wxeFBE5o-vo5rW0JwfS6rsOSkh",
+          "issue": 573,
+          "receipt": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/573#issuecomment-7246851377"
+        },
+        "WIND_S3_UP": {
+          "source_sha256": "466df011d73a810e778e3457119cf0c268acbea3ecab4bbc0db8ac9e0a3f84e4",
+          "motion": "UP",
+          "endpoint_sha256": "f57048e646adf744f5f7ed4e9797d119ed3b35ef32b7b0afead19bbac8d00a87",
+          "provider_frames": 9,
+          "unique_pngs": 9,
+          "size": [
+            64,
+            64
+          ],
+          "generations": 1,
+          "art": "V46_HOLD_INDEPENDENT_VISUAL_PENDING",
+          "seed": 2026114614,
+          "prompt_sha256": "13c09350eda988c5a6e1c9af1260244a2a2f5ef6e4efd725057629ec3395cd68",
+          "job_id": "e2f96acf-bbca-416d-83b0-196d3a4678f0",
+          "status": "PROVIDER_FRAMES_SAVED",
+          "zip_sha256": "ee0d579e68e9261149bdf2646ed2b1da6bd9f76344d51f5d373ea7486e06e525",
+          "bytes": 39387,
+          "archive": "11mlSH9iu51-rT4zS39OtFBifasUidh-M",
+          "issue": 573,
+          "receipt": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/573#issuecomment-7246851377"
+        },
+        "FIRE_S1_RUN": {
+          "source_sha256": "28fbe98865d4a0093de81ee5b4600b2b252470260559ed4ef674209616146bbe",
+          "motion": "RUN",
+          "endpoint_sha256": "28fbe98865d4a0093de81ee5b4600b2b252470260559ed4ef674209616146bbe",
+          "provider_frames": 9,
+          "unique_pngs": 9,
+          "size": [
+            32,
+            40
+          ],
+          "generations": 1,
+          "art": "V46_HOLD_INDEPENDENT_VISUAL_PENDING",
+          "seed": 2026114601,
+          "prompt_sha256": "8b16962291c03ede8e591b3b2b26bfb45ccde1a70dd2fe85a9f84f73afff287a",
+          "job_id": "5965bd75-bdaf-405e-a362-190e337c3c01",
+          "status": "PROVIDER_FRAMES_SAVED",
+          "zip_sha256": "22116c29cc74c284e05f0e52d2fd0c86ae0adc7127c70313c777daedfa6a8595",
+          "bytes": 15934,
+          "archive": "18mcO_cJxrq0M8c3_tBoLwFfL27xw7W8H",
+          "issue": 574,
+          "receipt": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/574#issuecomment-7246872512"
+        },
+        "FIRE_S2_RUN": {
+          "source_sha256": "f713c870a97777f6b473bd3dea5c9e3741c12fa517b25f8fc3b3d0c15b307a78",
+          "motion": "RUN",
+          "endpoint_sha256": "f713c870a97777f6b473bd3dea5c9e3741c12fa517b25f8fc3b3d0c15b307a78",
+          "provider_frames": 9,
+          "unique_pngs": 9,
+          "size": [
+            32,
+            32
+          ],
+          "generations": 1,
+          "art": "V46_HOLD_INDEPENDENT_VISUAL_PENDING",
+          "seed": 2026114602,
+          "prompt_sha256": "31fa6e09aa7e3712edeeda2d79e382d324fda44e25a5bc57f263cc4195f80303",
+          "job_id": "9b072d96-2e26-4841-b135-2372bbc4d73e",
+          "status": "PROVIDER_FRAMES_SAVED",
+          "zip_sha256": "f987e32cf56f462c67bda0a5f93f7ce8dcc6907a9a290a7026b02d3f10e1a6cf",
+          "bytes": 16558,
+          "archive": "1lE8EpRW-N6ISP8zQlSnEavftQJFxN86u",
+          "issue": 574,
+          "receipt": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/574#issuecomment-7246872512"
+        },
+        "FIRE_S3_RUN": {
+          "source_sha256": "c03620ef6f760472d0902af131652a3101dbaa0db814612c24db56ae9554a35c",
+          "motion": "RUN",
+          "endpoint_sha256": "c03620ef6f760472d0902af131652a3101dbaa0db814612c24db56ae9554a35c",
+          "provider_frames": 9,
+          "unique_pngs": 9,
+          "size": [
+            32,
+            32
+          ],
+          "generations": 1,
+          "art": "V46_HOLD_INDEPENDENT_VISUAL_PENDING",
+          "seed": 2026114603,
+          "prompt_sha256": "31fa6e09aa7e3712edeeda2d79e382d324fda44e25a5bc57f263cc4195f80303",
+          "job_id": "915f87d0-5271-4e7a-9dab-2bc4ae348655",
+          "status": "PROVIDER_FRAMES_SAVED",
+          "zip_sha256": "0c655790fb1ff7111bc382098802c1c7384b1235e5c9605f4184f1d78e79fc8a",
+          "bytes": 25354,
+          "archive": "1qbDtTRp8EMqbGrQ07CsrDL9CkvhiwWtr",
+          "issue": 574,
+          "receipt": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/574#issuecomment-7246872512"
+        }
+      },
+      "wind": {
+        "derivedCycles": 2,
+        "framesPerCycle": 16,
+        "pack": "1aVxB0jLAooNqptoRHTDSmJraS_dRnxOP",
+        "sha256": "4086b2d72f525e67860c60334254535181d1a66c65c4c467930751a55ee7471d",
+        "bytes": 280708,
+        "sourceStage1": "HOLD_AMBIGUOUS_GUIDE",
+        "seamPixelChanges": {
+          "S2": [
+            0.6957,
+            0.5326
+          ],
+          "S3": [
+            0.7664,
+            0.7656
+          ]
+        },
+        "status": "HOLD_VISUAL_REVIEW"
+      },
+      "fire": {
+        "newRunCandidates": 3,
+        "pack": "1g2H9orOnymOIHHW2B7m3cM_r_zw1ygER",
+        "sha256": "7c49eb98a7e77fb5662278e8f4d743e924e7998142cd5712aa7145cf396c2827",
+        "bytes": 119304,
+        "status": "HOLD_SOURCE_PROMOTION_AND_VISUAL_REVIEW"
+      },
+      "correctedReviewIssue": 576
+    },
+    "totalProviderUnitsThisRound": 16,
+    "totalProviderFramesThisRound": 144,
+    "totalReportedGenerationsThisRound": 16,
+    "pendingProviderJobs": 0,
+    "objectiveQA": {
+      "pairs": 36,
+      "exactDuplicatePairs": 0,
+      "onlyF00Pairs": 36,
+      "scriptBlob": "e884807f798a0a0c2efdf9d6f5ff72b4c45795b4",
+      "gateTests": 3
     }
   }
 }
