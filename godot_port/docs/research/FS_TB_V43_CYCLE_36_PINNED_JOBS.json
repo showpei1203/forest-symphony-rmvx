@@ -1,0 +1,514 @@
+{
+  "schema": 43,
+  "sourceRulesBlob": "8f8a83d59c552def7fcb289745c655d4e5cdbc51",
+  "ledgerBlob": "efe80ebe1016cd77e9f99a2c41067d7309e89d9b",
+  "provider": "animate-with-text-v3",
+  "maxWave": 3,
+  "autoDispatch": false,
+  "jobs": [
+    {
+      "id": "FIRE_S1_RUN",
+      "identity": "SHJ_FIRE_001/S1",
+      "action": "run",
+      "seed": 2026114301,
+      "prompt": "Same exact sprite. Keep rigid round core, exact face, markings and existing tiny feet; no new limbs. Rapid compact rolling or rocking stride, preserve original short feet. Repeated distinct fast gait, feet or wing joints articulate, not whole-image sliding. Quick juvenile motion. Same facing, 32x40 fixed canvas, full body inside. Return to neutral. Preserve palette. Transparent background. Body only, no added objects or effects.",
+      "sourceSha": "e8b0f5ddb230b9da57b87845af12c09e8c3556b7bed4e52a5f8fb4fc31fc0479",
+      "archiveSha": "797efcabce3c153a6fc571f5653f7de04b2e3db9aa097848e1d57f354ef2becb",
+      "archiveId": "1jirXBxCrvo93ZlbkV2tneXMW4SJls9Oi",
+      "canvas": [
+        32,
+        40
+      ]
+    },
+    {
+      "id": "FIRE_S2_RUN",
+      "identity": "SHJ_FIRE_001/S2",
+      "action": "run",
+      "seed": 2026114302,
+      "prompt": "Same exact sprite. Keep rigid armor, existing horns and four legs; no soft deformation. Heavy bounding charge gait, short stride acceleration, plates do not stretch. Repeated distinct fast gait, feet or wing joints articulate, not whole-image sliding. Controlled intermediate motion. Same facing, 32x32 fixed canvas, full body inside. Return to neutral. Preserve palette. Transparent background. Body only, no added objects or effects.",
+      "sourceSha": "73ef344f44f83642b12cfe9d01dffdf74156bdbaf8fc1665cc5daa1c4517f394",
+      "archiveSha": "797efcabce3c153a6fc571f5653f7de04b2e3db9aa097848e1d57f354ef2becb",
+      "archiveId": "1jirXBxCrvo93ZlbkV2tneXMW4SJls9Oi",
+      "canvas": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": "FIRE_S3_RUN",
+      "identity": "SHJ_FIRE_001/S3",
+      "action": "run",
+      "seed": 2026114303,
+      "prompt": "Same exact sprite. Keep rigid armor, existing horns and four legs; no soft deformation. Heavy bounding charge gait, short stride acceleration, plates do not stretch. Repeated distinct fast gait, feet or wing joints articulate, not whole-image sliding. Restrained heavy mature motion. Same facing, 32x32 fixed canvas, full body inside. Return to neutral. Preserve palette. Transparent background. Body only, no added objects or effects.",
+      "sourceSha": "ac6d3d795338235064d72396d07517c1e0eb9a9d32ab4103f9fbef8a9cbd7749",
+      "archiveSha": "797efcabce3c153a6fc571f5653f7de04b2e3db9aa097848e1d57f354ef2becb",
+      "archiveId": "1jirXBxCrvo93ZlbkV2tneXMW4SJls9Oi",
+      "canvas": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": "EARTH_S1_RUN",
+      "identity": "SHJ_EARTH_001/S1",
+      "action": "run",
+      "seed": 2026114304,
+      "prompt": "Same exact sprite. Keep shell rigid and intact, head and four legs articulate without passing through shell. Short brisk four-foot scurry, same rigid shell; no rolling. Repeated distinct fast gait, feet or wing joints articulate, not whole-image sliding. Quick juvenile motion. Same facing, 32x32 fixed canvas, full body inside. Return to neutral. Preserve palette. Transparent background. Body only, no added objects or effects.",
+      "sourceSha": "cb36815bcf71b6a23887068844cab4762d025a9644ee0f4d95311cd6164939bc",
+      "archiveSha": "4d447ba85a3efaf73b4dff23a4059add786a0e422d2fbb6278b77cc26bb5d7be",
+      "archiveId": "1npm-X1aj75WkRnEgVUZsZUKi-snltIoe",
+      "canvas": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": "EARTH_S2_RUN",
+      "identity": "SHJ_EARTH_001/S2",
+      "action": "run",
+      "seed": 2026114305,
+      "prompt": "Same exact sprite. Keep shell rigid and intact, head and four legs articulate without passing through shell. Short brisk four-foot scurry, same rigid shell; no rolling. Repeated distinct fast gait, feet or wing joints articulate, not whole-image sliding. Controlled intermediate motion. Same facing, 48x48 fixed canvas, full body inside. Return to neutral. Preserve palette. Transparent background. Body only, no added objects or effects.",
+      "sourceSha": "20940b5ead18c7eafd937b9bc6c0b6a1e0b6331b5b6a8a74fdecbd43e5573254",
+      "archiveSha": "4d447ba85a3efaf73b4dff23a4059add786a0e422d2fbb6278b77cc26bb5d7be",
+      "archiveId": "1npm-X1aj75WkRnEgVUZsZUKi-snltIoe",
+      "canvas": [
+        48,
+        48
+      ]
+    },
+    {
+      "id": "EARTH_S3_RUN",
+      "identity": "SHJ_EARTH_001/S3",
+      "action": "run",
+      "seed": 2026114306,
+      "prompt": "Same exact sprite. Keep shell rigid and intact, head and four legs articulate without passing through shell. Short brisk four-foot scurry, same rigid shell; no rolling. Repeated distinct fast gait, feet or wing joints articulate, not whole-image sliding. Restrained heavy mature motion. Same facing, 64x64 fixed canvas, full body inside. Return to neutral. Preserve palette. Transparent background. Body only, no added objects or effects.",
+      "sourceSha": "179b895046ab8b9ec4706df8ad4470375d5e2fc39968329d80e48bde77134754",
+      "archiveSha": "4d447ba85a3efaf73b4dff23a4059add786a0e422d2fbb6278b77cc26bb5d7be",
+      "archiveId": "1npm-X1aj75WkRnEgVUZsZUKi-snltIoe",
+      "canvas": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "WIND_S1_RUN",
+      "identity": "SHJ_WIND_001/S1",
+      "action": "run",
+      "seed": 2026114307,
+      "prompt": "Same exact sprite. Keep two attached membrane wings, existing hind feet and tail; no new limbs. Fast travel flight with deeper wing stroke and forward pitch, distinguish from walking. Repeated distinct fast gait, feet or wing joints articulate, not whole-image sliding. Quick juvenile motion. Same facing, 32x32 fixed canvas, full body inside. Return to neutral. Preserve palette. Transparent background. Body only, no added objects or effects.",
+      "sourceSha": "345cab928834f7d3bdd26e7ca6560150ca64853a73640ebc534ef0cc918b2b7b",
+      "archiveSha": "8cd97e046d3acaa21e29c25aefc06a906e0748d7be3b4725f881a9ce403bf26c",
+      "archiveId": "1PxHNtVmcL5wn701IDmkTqSGUB3RtZBJq",
+      "canvas": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": "WIND_S2_RUN",
+      "identity": "SHJ_WIND_001/S2",
+      "action": "run",
+      "seed": 2026114308,
+      "prompt": "Same exact sprite. Keep two attached membrane wings, existing hind feet and tail; no new limbs. Fast travel flight with deeper wing stroke and forward pitch, distinguish from walking. Repeated distinct fast gait, feet or wing joints articulate, not whole-image sliding. Controlled intermediate motion. Same facing, 48x48 fixed canvas, full body inside. Return to neutral. Preserve palette. Transparent background. Body only, no added objects or effects.",
+      "sourceSha": "5198adb72707e7a8dc6e35a18948566fa0b2d34a5aceb05f47afbb722229da3d",
+      "archiveSha": "8cd97e046d3acaa21e29c25aefc06a906e0748d7be3b4725f881a9ce403bf26c",
+      "archiveId": "1PxHNtVmcL5wn701IDmkTqSGUB3RtZBJq",
+      "canvas": [
+        48,
+        48
+      ]
+    },
+    {
+      "id": "WIND_S3_RUN",
+      "identity": "SHJ_WIND_001/S3",
+      "action": "run",
+      "seed": 2026114309,
+      "prompt": "Same exact sprite. Keep two attached membrane wings, existing hind feet and tail; no new limbs. Fast travel flight with deeper wing stroke and forward pitch, distinguish from walking. Repeated distinct fast gait, feet or wing joints articulate, not whole-image sliding. Restrained heavy mature motion. Same facing, 64x64 fixed canvas, full body inside. Return to neutral. Preserve palette. Transparent background. Body only, no added objects or effects.",
+      "sourceSha": "f57048e646adf744f5f7ed4e9797d119ed3b35ef32b7b0afead19bbac8d00a87",
+      "archiveSha": "8cd97e046d3acaa21e29c25aefc06a906e0748d7be3b4725f881a9ce403bf26c",
+      "archiveId": "1PxHNtVmcL5wn701IDmkTqSGUB3RtZBJq",
+      "canvas": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "FIRE_S1_SKILL",
+      "identity": "SHJ_FIRE_001/S1",
+      "action": "skill",
+      "seed": 2026114311,
+      "prompt": "Same exact sprite. Keep rigid round core, exact face, markings and existing tiny feet; no new limbs. Tilt core forward and open existing facial stance in a focused casting gesture. Deliberate body casting gesture distinct from attack, no magic visible. Quick juvenile motion. Same facing, 32x40 fixed canvas, full body inside. Return to neutral. Preserve palette. Transparent background. Body only, no added objects or effects.",
+      "sourceSha": "e8b0f5ddb230b9da57b87845af12c09e8c3556b7bed4e52a5f8fb4fc31fc0479",
+      "archiveSha": "797efcabce3c153a6fc571f5653f7de04b2e3db9aa097848e1d57f354ef2becb",
+      "archiveId": "1jirXBxCrvo93ZlbkV2tneXMW4SJls9Oi",
+      "canvas": [
+        32,
+        40
+      ]
+    },
+    {
+      "id": "FIRE_S2_SKILL",
+      "identity": "SHJ_FIRE_001/S2",
+      "action": "skill",
+      "seed": 2026114312,
+      "prompt": "Same exact sprite. Keep rigid armor, existing horns and four legs; no soft deformation. Raise horned head and tense shoulder plates, deliberate casting stance. Deliberate body casting gesture distinct from attack, no magic visible. Controlled intermediate motion. Same facing, 32x32 fixed canvas, full body inside. Return to neutral. Preserve palette. Transparent background. Body only, no added objects or effects.",
+      "sourceSha": "73ef344f44f83642b12cfe9d01dffdf74156bdbaf8fc1665cc5daa1c4517f394",
+      "archiveSha": "797efcabce3c153a6fc571f5653f7de04b2e3db9aa097848e1d57f354ef2becb",
+      "archiveId": "1jirXBxCrvo93ZlbkV2tneXMW4SJls9Oi",
+      "canvas": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": "FIRE_S3_SKILL",
+      "identity": "SHJ_FIRE_001/S3",
+      "action": "skill",
+      "seed": 2026114313,
+      "prompt": "Same exact sprite. Keep rigid armor, existing horns and four legs; no soft deformation. Raise horned head and tense shoulder plates, deliberate casting stance. Deliberate body casting gesture distinct from attack, no magic visible. Restrained heavy mature motion. Same facing, 32x32 fixed canvas, full body inside. Return to neutral. Preserve palette. Transparent background. Body only, no added objects or effects.",
+      "sourceSha": "ac6d3d795338235064d72396d07517c1e0eb9a9d32ab4103f9fbef8a9cbd7749",
+      "archiveSha": "797efcabce3c153a6fc571f5653f7de04b2e3db9aa097848e1d57f354ef2becb",
+      "archiveId": "1jirXBxCrvo93ZlbkV2tneXMW4SJls9Oi",
+      "canvas": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": "EARTH_S1_SKILL",
+      "identity": "SHJ_EARTH_001/S1",
+      "action": "skill",
+      "seed": 2026114314,
+      "prompt": "Same exact sprite. Keep shell rigid and intact, head and four legs articulate without passing through shell. Extend neck and raise head in deliberate summoning posture, shell remains still. Deliberate body casting gesture distinct from attack, no magic visible. Quick juvenile motion. Same facing, 32x32 fixed canvas, full body inside. Return to neutral. Preserve palette. Transparent background. Body only, no added objects or effects.",
+      "sourceSha": "cb36815bcf71b6a23887068844cab4762d025a9644ee0f4d95311cd6164939bc",
+      "archiveSha": "4d447ba85a3efaf73b4dff23a4059add786a0e422d2fbb6278b77cc26bb5d7be",
+      "archiveId": "1npm-X1aj75WkRnEgVUZsZUKi-snltIoe",
+      "canvas": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": "EARTH_S2_SKILL",
+      "identity": "SHJ_EARTH_001/S2",
+      "action": "skill",
+      "seed": 2026114315,
+      "prompt": "Same exact sprite. Keep shell rigid and intact, head and four legs articulate without passing through shell. Extend neck and raise head in deliberate summoning posture, shell remains still. Deliberate body casting gesture distinct from attack, no magic visible. Controlled intermediate motion. Same facing, 48x48 fixed canvas, full body inside. Return to neutral. Preserve palette. Transparent background. Body only, no added objects or effects.",
+      "sourceSha": "20940b5ead18c7eafd937b9bc6c0b6a1e0b6331b5b6a8a74fdecbd43e5573254",
+      "archiveSha": "4d447ba85a3efaf73b4dff23a4059add786a0e422d2fbb6278b77cc26bb5d7be",
+      "archiveId": "1npm-X1aj75WkRnEgVUZsZUKi-snltIoe",
+      "canvas": [
+        48,
+        48
+      ]
+    },
+    {
+      "id": "EARTH_S3_SKILL",
+      "identity": "SHJ_EARTH_001/S3",
+      "action": "skill",
+      "seed": 2026114316,
+      "prompt": "Same exact sprite. Keep shell rigid and intact, head and four legs articulate without passing through shell. Extend neck and raise head in deliberate summoning posture, shell remains still. Deliberate body casting gesture distinct from attack, no magic visible. Restrained heavy mature motion. Same facing, 64x64 fixed canvas, full body inside. Return to neutral. Preserve palette. Transparent background. Body only, no added objects or effects.",
+      "sourceSha": "179b895046ab8b9ec4706df8ad4470375d5e2fc39968329d80e48bde77134754",
+      "archiveSha": "4d447ba85a3efaf73b4dff23a4059add786a0e422d2fbb6278b77cc26bb5d7be",
+      "archiveId": "1npm-X1aj75WkRnEgVUZsZUKi-snltIoe",
+      "canvas": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "WIND_S1_SKILL",
+      "identity": "SHJ_WIND_001/S1",
+      "action": "skill",
+      "seed": 2026114317,
+      "prompt": "Same exact sprite. Keep two attached membrane wings, existing hind feet and tail; no new limbs. Hold hovering body while spreading membranes in a deliberate casting gesture. Deliberate body casting gesture distinct from attack, no magic visible. Quick juvenile motion. Same facing, 32x32 fixed canvas, full body inside. Return to neutral. Preserve palette. Transparent background. Body only, no added objects or effects.",
+      "sourceSha": "345cab928834f7d3bdd26e7ca6560150ca64853a73640ebc534ef0cc918b2b7b",
+      "archiveSha": "8cd97e046d3acaa21e29c25aefc06a906e0748d7be3b4725f881a9ce403bf26c",
+      "archiveId": "1PxHNtVmcL5wn701IDmkTqSGUB3RtZBJq",
+      "canvas": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": "WIND_S2_SKILL",
+      "identity": "SHJ_WIND_001/S2",
+      "action": "skill",
+      "seed": 2026114318,
+      "prompt": "Same exact sprite. Keep two attached membrane wings, existing hind feet and tail; no new limbs. Hold hovering body while spreading membranes in a deliberate casting gesture. Deliberate body casting gesture distinct from attack, no magic visible. Controlled intermediate motion. Same facing, 48x48 fixed canvas, full body inside. Return to neutral. Preserve palette. Transparent background. Body only, no added objects or effects.",
+      "sourceSha": "5198adb72707e7a8dc6e35a18948566fa0b2d34a5aceb05f47afbb722229da3d",
+      "archiveSha": "8cd97e046d3acaa21e29c25aefc06a906e0748d7be3b4725f881a9ce403bf26c",
+      "archiveId": "1PxHNtVmcL5wn701IDmkTqSGUB3RtZBJq",
+      "canvas": [
+        48,
+        48
+      ]
+    },
+    {
+      "id": "WIND_S3_SKILL",
+      "identity": "SHJ_WIND_001/S3",
+      "action": "skill",
+      "seed": 2026114319,
+      "prompt": "Same exact sprite. Keep two attached membrane wings, existing hind feet and tail; no new limbs. Hold hovering body while spreading membranes in a deliberate casting gesture. Deliberate body casting gesture distinct from attack, no magic visible. Restrained heavy mature motion. Same facing, 64x64 fixed canvas, full body inside. Return to neutral. Preserve palette. Transparent background. Body only, no added objects or effects.",
+      "sourceSha": "f57048e646adf744f5f7ed4e9797d119ed3b35ef32b7b0afead19bbac8d00a87",
+      "archiveSha": "8cd97e046d3acaa21e29c25aefc06a906e0748d7be3b4725f881a9ce403bf26c",
+      "archiveId": "1PxHNtVmcL5wn701IDmkTqSGUB3RtZBJq",
+      "canvas": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "FIRE_S1_STUN",
+      "identity": "SHJ_FIRE_001/S1",
+      "action": "stun",
+      "seed": 2026114321,
+      "prompt": "Same exact sprite. Keep rigid round core, exact face, markings and existing tiny feet; no new limbs. Small irregular rigid-body rocking, do not liquefy. Irregular unstable posture, no travel or ordinary breathing. Quick juvenile motion. Same facing, 32x40 fixed canvas, full body inside. Return to neutral. Preserve palette. Transparent background. Body only, no added objects or effects.",
+      "sourceSha": "e8b0f5ddb230b9da57b87845af12c09e8c3556b7bed4e52a5f8fb4fc31fc0479",
+      "archiveSha": "797efcabce3c153a6fc571f5653f7de04b2e3db9aa097848e1d57f354ef2becb",
+      "archiveId": "1jirXBxCrvo93ZlbkV2tneXMW4SJls9Oi",
+      "canvas": [
+        32,
+        40
+      ]
+    },
+    {
+      "id": "FIRE_S2_STUN",
+      "identity": "SHJ_FIRE_001/S2",
+      "action": "stun",
+      "seed": 2026114322,
+      "prompt": "Same exact sprite. Keep rigid armor, existing horns and four legs; no soft deformation. Brief uneven head sway and weight shift, armor stays rigid. Irregular unstable posture, no travel or ordinary breathing. Controlled intermediate motion. Same facing, 32x32 fixed canvas, full body inside. Return to neutral. Preserve palette. Transparent background. Body only, no added objects or effects.",
+      "sourceSha": "73ef344f44f83642b12cfe9d01dffdf74156bdbaf8fc1665cc5daa1c4517f394",
+      "archiveSha": "797efcabce3c153a6fc571f5653f7de04b2e3db9aa097848e1d57f354ef2becb",
+      "archiveId": "1jirXBxCrvo93ZlbkV2tneXMW4SJls9Oi",
+      "canvas": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": "FIRE_S3_STUN",
+      "identity": "SHJ_FIRE_001/S3",
+      "action": "stun",
+      "seed": 2026114323,
+      "prompt": "Same exact sprite. Keep rigid armor, existing horns and four legs; no soft deformation. Brief uneven head sway and weight shift, armor stays rigid. Irregular unstable posture, no travel or ordinary breathing. Restrained heavy mature motion. Same facing, 32x32 fixed canvas, full body inside. Return to neutral. Preserve palette. Transparent background. Body only, no added objects or effects.",
+      "sourceSha": "ac6d3d795338235064d72396d07517c1e0eb9a9d32ab4103f9fbef8a9cbd7749",
+      "archiveSha": "797efcabce3c153a6fc571f5653f7de04b2e3db9aa097848e1d57f354ef2becb",
+      "archiveId": "1jirXBxCrvo93ZlbkV2tneXMW4SJls9Oi",
+      "canvas": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": "EARTH_S1_STUN",
+      "identity": "SHJ_EARTH_001/S1",
+      "action": "stun",
+      "seed": 2026114324,
+      "prompt": "Same exact sprite. Keep shell rigid and intact, head and four legs articulate without passing through shell. Head droops and sways slightly with unsteady legs, shell rigid. Irregular unstable posture, no travel or ordinary breathing. Quick juvenile motion. Same facing, 32x32 fixed canvas, full body inside. Return to neutral. Preserve palette. Transparent background. Body only, no added objects or effects.",
+      "sourceSha": "cb36815bcf71b6a23887068844cab4762d025a9644ee0f4d95311cd6164939bc",
+      "archiveSha": "4d447ba85a3efaf73b4dff23a4059add786a0e422d2fbb6278b77cc26bb5d7be",
+      "archiveId": "1npm-X1aj75WkRnEgVUZsZUKi-snltIoe",
+      "canvas": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": "EARTH_S2_STUN",
+      "identity": "SHJ_EARTH_001/S2",
+      "action": "stun",
+      "seed": 2026114325,
+      "prompt": "Same exact sprite. Keep shell rigid and intact, head and four legs articulate without passing through shell. Head droops and sways slightly with unsteady legs, shell rigid. Irregular unstable posture, no travel or ordinary breathing. Controlled intermediate motion. Same facing, 48x48 fixed canvas, full body inside. Return to neutral. Preserve palette. Transparent background. Body only, no added objects or effects.",
+      "sourceSha": "20940b5ead18c7eafd937b9bc6c0b6a1e0b6331b5b6a8a74fdecbd43e5573254",
+      "archiveSha": "4d447ba85a3efaf73b4dff23a4059add786a0e422d2fbb6278b77cc26bb5d7be",
+      "archiveId": "1npm-X1aj75WkRnEgVUZsZUKi-snltIoe",
+      "canvas": [
+        48,
+        48
+      ]
+    },
+    {
+      "id": "EARTH_S3_STUN",
+      "identity": "SHJ_EARTH_001/S3",
+      "action": "stun",
+      "seed": 2026114326,
+      "prompt": "Same exact sprite. Keep shell rigid and intact, head and four legs articulate without passing through shell. Head droops and sways slightly with unsteady legs, shell rigid. Irregular unstable posture, no travel or ordinary breathing. Restrained heavy mature motion. Same facing, 64x64 fixed canvas, full body inside. Return to neutral. Preserve palette. Transparent background. Body only, no added objects or effects.",
+      "sourceSha": "179b895046ab8b9ec4706df8ad4470375d5e2fc39968329d80e48bde77134754",
+      "archiveSha": "4d447ba85a3efaf73b4dff23a4059add786a0e422d2fbb6278b77cc26bb5d7be",
+      "archiveId": "1npm-X1aj75WkRnEgVUZsZUKi-snltIoe",
+      "canvas": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "WIND_S1_STUN",
+      "identity": "SHJ_WIND_001/S1",
+      "action": "stun",
+      "seed": 2026114327,
+      "prompt": "Same exact sprite. Keep two attached membrane wings, existing hind feet and tail; no new limbs. Uneven wingbeat, brief tilt and tail wobble, maintain position. Irregular unstable posture, no travel or ordinary breathing. Quick juvenile motion. Same facing, 32x32 fixed canvas, full body inside. Return to neutral. Preserve palette. Transparent background. Body only, no added objects or effects.",
+      "sourceSha": "345cab928834f7d3bdd26e7ca6560150ca64853a73640ebc534ef0cc918b2b7b",
+      "archiveSha": "8cd97e046d3acaa21e29c25aefc06a906e0748d7be3b4725f881a9ce403bf26c",
+      "archiveId": "1PxHNtVmcL5wn701IDmkTqSGUB3RtZBJq",
+      "canvas": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": "WIND_S2_STUN",
+      "identity": "SHJ_WIND_001/S2",
+      "action": "stun",
+      "seed": 2026114328,
+      "prompt": "Same exact sprite. Keep two attached membrane wings, existing hind feet and tail; no new limbs. Uneven wingbeat, brief tilt and tail wobble, maintain position. Irregular unstable posture, no travel or ordinary breathing. Controlled intermediate motion. Same facing, 48x48 fixed canvas, full body inside. Return to neutral. Preserve palette. Transparent background. Body only, no added objects or effects.",
+      "sourceSha": "5198adb72707e7a8dc6e35a18948566fa0b2d34a5aceb05f47afbb722229da3d",
+      "archiveSha": "8cd97e046d3acaa21e29c25aefc06a906e0748d7be3b4725f881a9ce403bf26c",
+      "archiveId": "1PxHNtVmcL5wn701IDmkTqSGUB3RtZBJq",
+      "canvas": [
+        48,
+        48
+      ]
+    },
+    {
+      "id": "WIND_S3_STUN",
+      "identity": "SHJ_WIND_001/S3",
+      "action": "stun",
+      "seed": 2026114329,
+      "prompt": "Same exact sprite. Keep two attached membrane wings, existing hind feet and tail; no new limbs. Uneven wingbeat, brief tilt and tail wobble, maintain position. Irregular unstable posture, no travel or ordinary breathing. Restrained heavy mature motion. Same facing, 64x64 fixed canvas, full body inside. Return to neutral. Preserve palette. Transparent background. Body only, no added objects or effects.",
+      "sourceSha": "f57048e646adf744f5f7ed4e9797d119ed3b35ef32b7b0afead19bbac8d00a87",
+      "archiveSha": "8cd97e046d3acaa21e29c25aefc06a906e0748d7be3b4725f881a9ce403bf26c",
+      "archiveId": "1PxHNtVmcL5wn701IDmkTqSGUB3RtZBJq",
+      "canvas": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "FIRE_S1_TAUNT",
+      "identity": "SHJ_FIRE_001/S1",
+      "action": "taunt",
+      "seed": 2026114331,
+      "prompt": "Same exact sprite. Keep rigid round core, exact face, markings and existing tiny feet; no new limbs. Rock upright and present cracked armor in a challenge. Readable challenge, then settle; no strike or ordinary idle. Quick juvenile motion. Same facing, 32x40 fixed canvas, full body inside. Return to neutral. Preserve palette. Transparent background. Body only, no added objects or effects.",
+      "sourceSha": "e8b0f5ddb230b9da57b87845af12c09e8c3556b7bed4e52a5f8fb4fc31fc0479",
+      "archiveSha": "797efcabce3c153a6fc571f5653f7de04b2e3db9aa097848e1d57f354ef2becb",
+      "archiveId": "1jirXBxCrvo93ZlbkV2tneXMW4SJls9Oi",
+      "canvas": [
+        32,
+        40
+      ]
+    },
+    {
+      "id": "FIRE_S2_TAUNT",
+      "identity": "SHJ_FIRE_001/S2",
+      "action": "taunt",
+      "seed": 2026114332,
+      "prompt": "Same exact sprite. Keep rigid armor, existing horns and four legs; no soft deformation. Raise muzzle, expose horns and stamp forefoot. Readable challenge, then settle; no strike or ordinary idle. Controlled intermediate motion. Same facing, 32x32 fixed canvas, full body inside. Return to neutral. Preserve palette. Transparent background. Body only, no added objects or effects.",
+      "sourceSha": "73ef344f44f83642b12cfe9d01dffdf74156bdbaf8fc1665cc5daa1c4517f394",
+      "archiveSha": "797efcabce3c153a6fc571f5653f7de04b2e3db9aa097848e1d57f354ef2becb",
+      "archiveId": "1jirXBxCrvo93ZlbkV2tneXMW4SJls9Oi",
+      "canvas": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": "FIRE_S3_TAUNT",
+      "identity": "SHJ_FIRE_001/S3",
+      "action": "taunt",
+      "seed": 2026114333,
+      "prompt": "Same exact sprite. Keep rigid armor, existing horns and four legs; no soft deformation. Raise muzzle, expose horns and stamp forefoot. Readable challenge, then settle; no strike or ordinary idle. Restrained heavy mature motion. Same facing, 32x32 fixed canvas, full body inside. Return to neutral. Preserve palette. Transparent background. Body only, no added objects or effects.",
+      "sourceSha": "ac6d3d795338235064d72396d07517c1e0eb9a9d32ab4103f9fbef8a9cbd7749",
+      "archiveSha": "797efcabce3c153a6fc571f5653f7de04b2e3db9aa097848e1d57f354ef2becb",
+      "archiveId": "1jirXBxCrvo93ZlbkV2tneXMW4SJls9Oi",
+      "canvas": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": "EARTH_S1_TAUNT",
+      "identity": "SHJ_EARTH_001/S1",
+      "action": "taunt",
+      "seed": 2026114334,
+      "prompt": "Same exact sprite. Keep shell rigid and intact, head and four legs articulate without passing through shell. Extend neck high and stamp a forefoot, no shell deformation. Readable challenge, then settle; no strike or ordinary idle. Quick juvenile motion. Same facing, 32x32 fixed canvas, full body inside. Return to neutral. Preserve palette. Transparent background. Body only, no added objects or effects.",
+      "sourceSha": "cb36815bcf71b6a23887068844cab4762d025a9644ee0f4d95311cd6164939bc",
+      "archiveSha": "4d447ba85a3efaf73b4dff23a4059add786a0e422d2fbb6278b77cc26bb5d7be",
+      "archiveId": "1npm-X1aj75WkRnEgVUZsZUKi-snltIoe",
+      "canvas": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": "EARTH_S2_TAUNT",
+      "identity": "SHJ_EARTH_001/S2",
+      "action": "taunt",
+      "seed": 2026114335,
+      "prompt": "Same exact sprite. Keep shell rigid and intact, head and four legs articulate without passing through shell. Extend neck high and stamp a forefoot, no shell deformation. Readable challenge, then settle; no strike or ordinary idle. Controlled intermediate motion. Same facing, 48x48 fixed canvas, full body inside. Return to neutral. Preserve palette. Transparent background. Body only, no added objects or effects.",
+      "sourceSha": "20940b5ead18c7eafd937b9bc6c0b6a1e0b6331b5b6a8a74fdecbd43e5573254",
+      "archiveSha": "4d447ba85a3efaf73b4dff23a4059add786a0e422d2fbb6278b77cc26bb5d7be",
+      "archiveId": "1npm-X1aj75WkRnEgVUZsZUKi-snltIoe",
+      "canvas": [
+        48,
+        48
+      ]
+    },
+    {
+      "id": "EARTH_S3_TAUNT",
+      "identity": "SHJ_EARTH_001/S3",
+      "action": "taunt",
+      "seed": 2026114336,
+      "prompt": "Same exact sprite. Keep shell rigid and intact, head and four legs articulate without passing through shell. Extend neck high and stamp a forefoot, no shell deformation. Readable challenge, then settle; no strike or ordinary idle. Restrained heavy mature motion. Same facing, 64x64 fixed canvas, full body inside. Return to neutral. Preserve palette. Transparent background. Body only, no added objects or effects.",
+      "sourceSha": "179b895046ab8b9ec4706df8ad4470375d5e2fc39968329d80e48bde77134754",
+      "archiveSha": "4d447ba85a3efaf73b4dff23a4059add786a0e422d2fbb6278b77cc26bb5d7be",
+      "archiveId": "1npm-X1aj75WkRnEgVUZsZUKi-snltIoe",
+      "canvas": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": "WIND_S1_TAUNT",
+      "identity": "SHJ_WIND_001/S1",
+      "action": "taunt",
+      "seed": 2026114337,
+      "prompt": "Same exact sprite. Keep two attached membrane wings, existing hind feet and tail; no new limbs. Spread wings in a challenge display and lift head. Readable challenge, then settle; no strike or ordinary idle. Quick juvenile motion. Same facing, 32x32 fixed canvas, full body inside. Return to neutral. Preserve palette. Transparent background. Body only, no added objects or effects.",
+      "sourceSha": "345cab928834f7d3bdd26e7ca6560150ca64853a73640ebc534ef0cc918b2b7b",
+      "archiveSha": "8cd97e046d3acaa21e29c25aefc06a906e0748d7be3b4725f881a9ce403bf26c",
+      "archiveId": "1PxHNtVmcL5wn701IDmkTqSGUB3RtZBJq",
+      "canvas": [
+        32,
+        32
+      ]
+    },
+    {
+      "id": "WIND_S2_TAUNT",
+      "identity": "SHJ_WIND_001/S2",
+      "action": "taunt",
+      "seed": 2026114338,
+      "prompt": "Same exact sprite. Keep two attached membrane wings, existing hind feet and tail; no new limbs. Spread wings in a challenge display and lift head. Readable challenge, then settle; no strike or ordinary idle. Controlled intermediate motion. Same facing, 48x48 fixed canvas, full body inside. Return to neutral. Preserve palette. Transparent background. Body only, no added objects or effects.",
+      "sourceSha": "5198adb72707e7a8dc6e35a18948566fa0b2d34a5aceb05f47afbb722229da3d",
+      "archiveSha": "8cd97e046d3acaa21e29c25aefc06a906e0748d7be3b4725f881a9ce403bf26c",
+      "archiveId": "1PxHNtVmcL5wn701IDmkTqSGUB3RtZBJq",
+      "canvas": [
+        48,
+        48
+      ]
+    },
+    {
+      "id": "WIND_S3_TAUNT",
+      "identity": "SHJ_WIND_001/S3",
+      "action": "taunt",
+      "seed": 2026114339,
+      "prompt": "Same exact sprite. Keep two attached membrane wings, existing hind feet and tail; no new limbs. Spread wings in a challenge display and lift head. Readable challenge, then settle; no strike or ordinary idle. Restrained heavy mature motion. Same facing, 64x64 fixed canvas, full body inside. Return to neutral. Preserve palette. Transparent background. Body only, no added objects or effects.",
+      "sourceSha": "f57048e646adf744f5f7ed4e9797d119ed3b35ef32b7b0afead19bbac8d00a87",
+      "archiveSha": "8cd97e046d3acaa21e29c25aefc06a906e0748d7be3b4725f881a9ce403bf26c",
+      "archiveId": "1PxHNtVmcL5wn701IDmkTqSGUB3RtZBJq",
+      "canvas": [
+        64,
+        64
+      ]
+    }
+  ]
+}
