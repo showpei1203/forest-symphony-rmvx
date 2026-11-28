@@ -1,0 +1,72 @@
+{
+  "schema": 45,
+  "receipt": {
+    "uploadHttp": 201,
+    "http": 202,
+    "rootCompleted": true,
+    "sendId": "pcbridge-fs-v45-wind-review-20261129-v1",
+    "elapsedSeconds": 45,
+    "messageId": "b4279939-4475-47bd-a376-391180aaf064",
+    "credentialExport": false,
+    "sourceArchiveSHA": "816343a20ff11f9b6e73ebf272931e4112277dc423285914bb910b3ac18a5fd1",
+    "reviewMode": "CONTACT_SEQUENCE_NATIVE_INSET_NOT_VIDEO",
+    "jobState": "completed",
+    "model": "gemini-3.8-flash",
+    "threadId": "98a382c6-cd24-466e-b236-e9c7fcda3058",
+    "messageBound": true,
+    "attachmentBytes": 119318,
+    "oracleMatched": false,
+    "providerUsage": "UNKNOWN",
+    "since": 1795903229938,
+    "dispatch": true,
+    "referenceArchiveSHA": "8cd97e046d3acaa21e29c25aefc06a906e0748d7be3b4725f881a9ce403bf26c",
+    "nodeCount": 1,
+    "status": "COMPLETED_RECEIPT_INCOMPLETE",
+    "noOtherAssignments": true,
+    "frameCount": 54,
+    "attachmentSha": "a8f1815e8d337b5617a33051811306a2e0dc899d801d85f97805cda2bc14b49e",
+    "instance": "antigravity"
+  },
+  "readback": {
+    "dispatch": false,
+    "providerUsage": "NO_NEW_MODEL_CALL",
+    "sourceIssue": 549,
+    "replySHA": "58bd1c10b0ed633eb44858c5aed5d7008953a5a36cc390eab2c851f2a80c1c64",
+    "reviewText": "S1|REJECT|F03-F05 loses anatomical structure; F04 has noisy detached pixel artifacts and broken head/wing silhouette, while F05 collapses into an unarticulated clump, failing membrane integrity and identity stability.\nS2|REJECT|Wings remain static and elevated across all frames F00-F08 with no downward stroke, unlike S2 WALK F04 downstroke; lacks full articulated wingbeat cycle and fails to produce a distinct faster-travel propulsion gait.\nS3|REJECT|Wings are locked in a raised V-pose through F00-F08 with negligible displacement and zero downstroke, directly contrasting S3 WALK F04 deep downbeat; lacks articulated flapping cycle and faster travel dynamics.",
+    "replyMessageId": "71bbdc73-f841-43f6-abb6-eab790bee017",
+    "messageBound": true,
+    "credentialExport": false,
+    "inputMessageId": "b4279939-4475-47bd-a376-391180aaf064",
+    "status": "EXACT_REVIEW_GET_ONLY",
+    "jobState": "completed"
+  },
+  "result": {
+    "status": "VISUAL_PILOT_DECISIONS_RECORDED",
+    "errors": [],
+    "decisions": [
+      {
+        "stage": 1,
+        "decision": "REJECT",
+        "reason": "F03-F05 loses anatomical structure; F04 has noisy detached pixel artifacts and broken head/wing silhouette, while F05 collapses into an unarticulated clump, failing membrane integrity and identity stability."
+      },
+      {
+        "stage": 2,
+        "decision": "REJECT",
+        "reason": "Wings remain static and elevated across all frames F00-F08 with no downward stroke, unlike S2 WALK F04 downstroke; lacks full articulated wingbeat cycle and fails to produce a distinct faster-travel propulsion gait."
+      },
+      {
+        "stage": 3,
+        "decision": "REJECT",
+        "reason": "Wings are locked in a raised V-pose through F00-F08 with negligible displacement and zero downstroke, directly contrasting S3 WALK F04 deep downbeat; lacks articulated flapping cycle and faster travel dynamics."
+      }
+    ],
+    "fullVisualApproval": false,
+    "ownerApproval": false,
+    "autoDispatch": false
+  },
+  "tests": {
+    "passed": 8,
+    "total": 8
+  },
+  "limitation": "same function in JS isolate; no full semantic pass, contact sequence not video; earlier wrapper reason cap 210 conflicted with total line cap 230; recovered exact response, no replay"
+}
