@@ -38,18 +38,18 @@
     "selectedIdentities": 15,
     "unassigned": 85,
     "plannedSlots": 1300,
-    "existingBaselineSlots": 72,
-    "missingBaselineSlots": 1228,
-    "missingWithinSelected": 123,
+    "existingBaselineSlots": 75,
+    "missingBaselineSlots": 1225,
+    "missingWithinSelected": 120,
     "fullMotionSetsVerified": 0,
     "alternativeAttackClips": 11,
-    "rawBaselineFrames": 621,
+    "rawBaselineFrames": 648,
     "alternateRawFrames": 126,
     "latestL8Holds": 3,
     "latestL8Keep": 5,
     "latestL8Review": 1,
     "derivedMotionSlots": 3,
-    "distinctProviderMotionSlots": 69,
+    "distinctProviderMotionSlots": 72,
     "alternateKOClips": 3,
     "latestL9ProviderFrames": 27,
     "latestL9DerivedPlaybackSlots": 26,
@@ -62,7 +62,7 @@
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
     "throughput": "Whole-family and cross-family batches, each provider wave max 3 initially, use proven paths. Prioritize filling distinct missing slots and new family identities over marginal cosmetic revisions, cap retries, maintain two parallel planning lanes but no unattended paid dispatch.",
-    "next": "Inspect exact #500 FIRE GUARD run first, no replay. Continue earth and wind GUARD sequentially after each preceding job returns. Repair only evidence-backed HOLD/REVIEW.",
+    "next": "Inspect exact #503 EARTH GUARD first, no replay. Then WIND GUARD; use distinct protective key poses to repair weak guard, not blind retries.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
     "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types."
   },
@@ -228,7 +228,7 @@
         "hurt": "V41_REVIEW_WEAK_RECOIL",
         "ko": "MISSING",
         "revive": "MISSING",
-        "guard": "MISSING",
+        "guard": "V41_REVIEW_WEAK_GUARD",
         "skill": "MISSING",
         "stun": "MISSING",
         "taunt": "MISSING",
@@ -236,7 +236,8 @@
         "release": "MISSING"
       },
       "complete": false,
-      "v41HurtArchive": "1kPwt3hbiW56YaV06Jm67FlGalzahYPzX"
+      "v41HurtArchive": "1kPwt3hbiW56YaV06Jm67FlGalzahYPzX",
+      "v41GuardArchive": "1u9Z0FkC9x1UUdcax3HSnJcfY7zEGMfB8"
     },
     {
       "slot": 8,
@@ -252,7 +253,7 @@
         "hurt": "V41_KEEP_CANDIDATE",
         "ko": "MISSING",
         "revive": "MISSING",
-        "guard": "MISSING",
+        "guard": "V41_REVIEW_WRONG_GUARD_POSTURE",
         "skill": "MISSING",
         "stun": "MISSING",
         "taunt": "MISSING",
@@ -260,7 +261,8 @@
         "release": "MISSING"
       },
       "complete": false,
-      "v41HurtArchive": "1kPwt3hbiW56YaV06Jm67FlGalzahYPzX"
+      "v41HurtArchive": "1kPwt3hbiW56YaV06Jm67FlGalzahYPzX",
+      "v41GuardArchive": "1u9Z0FkC9x1UUdcax3HSnJcfY7zEGMfB8"
     },
     {
       "slot": 9,
@@ -276,7 +278,7 @@
         "hurt": "V41_HOLD_EDGE_AND_SHAPE",
         "ko": "MISSING",
         "revive": "MISSING",
-        "guard": "MISSING",
+        "guard": "V41_REVIEW_WRONG_GUARD_POSTURE",
         "skill": "MISSING",
         "stun": "MISSING",
         "taunt": "MISSING",
@@ -284,7 +286,8 @@
         "release": "MISSING"
       },
       "complete": false,
-      "v41HurtArchive": "1kPwt3hbiW56YaV06Jm67FlGalzahYPzX"
+      "v41HurtArchive": "1kPwt3hbiW56YaV06Jm67FlGalzahYPzX",
+      "v41GuardArchive": "1u9Z0FkC9x1UUdcax3HSnJcfY7zEGMfB8"
     },
     {
       "slot": 10,
@@ -2433,11 +2436,11 @@
     "ownerArt": "PENDING"
   },
   "latestV41": {
-    "confirmedGenerations": 9,
-    "providerClips": 9,
-    "providerFrames": 81,
+    "confirmedGenerations": 12,
+    "providerClips": 12,
+    "providerFrames": 108,
     "keep": 4,
-    "review": 3,
+    "review": 6,
     "hold": 2,
     "archive": "1kPwt3hbiW56YaV06Jm67FlGalzahYPzX",
     "issue": 497,
@@ -2452,6 +2455,9 @@
     "windArchive": "1G3XjN_ps_gPmQ489j7cLJH-LNfWmEWzK",
     "fireGuardIssue": 500,
     "fireGuardRun": 46150425827,
-    "fireGuardStatus": "IN_PROGRESS_NOT_REVIEWED"
+    "fireGuardStatus": "COMPLETED_REVIEWED",
+    "fireGuardArchive": "1u9Z0FkC9x1UUdcax3HSnJcfY7zEGMfB8",
+    "earthGuardIssue": 503,
+    "earthGuardStatus": "SUBMITTED_NOT_REVIEWED"
   }
 }
