@@ -38,26 +38,31 @@
     "selectedIdentities": 15,
     "unassigned": 85,
     "plannedSlots": 1300,
-    "existingBaselineSlots": 57,
-    "missingBaselineSlots": 1243,
-    "missingWithinSelected": 138,
+    "existingBaselineSlots": 63,
+    "missingBaselineSlots": 1237,
+    "missingWithinSelected": 132,
     "fullMotionSetsVerified": 0,
     "alternativeAttackClips": 11,
-    "rawBaselineFrames": 486,
+    "rawBaselineFrames": 540,
     "alternateRawFrames": 126,
     "latestL8Holds": 3,
     "latestL8Keep": 5,
     "latestL8Review": 1,
     "derivedMotionSlots": 3,
-    "distinctProviderMotionSlots": 54,
+    "distinctProviderMotionSlots": 60,
     "alternateKOClips": 3,
     "latestL9ProviderFrames": 27,
-    "latestL9DerivedPlaybackSlots": 26
+    "latestL9DerivedPlaybackSlots": 26,
+    "latestV4ProviderClips": 6,
+    "latestV4ProviderFrames": 54,
+    "latestV4Keep": 4,
+    "latestV4Review": 1,
+    "latestV4Hold": 1
   },
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
     "throughput": "Whole-family and cross-family batches, each provider wave max 3 initially, use proven paths. Prioritize filling distinct missing slots and new family identities over marginal cosmetic revisions, cap retries, maintain two parallel planning lanes but no unattended paid dispatch.",
-    "next": "Use L9 distinct terminal KO and derived REVIVE route for other four families; produce HURT/GUARD with exact identity, no repeat L8 same-neutral KO. Then remaining RUN/SKILL/STUN/TAUNT/CHARGE/RELEASE. Advance new family lane in parallel.",
+    "next": "Apply V4.1 body-only prompts to next fresh missing slots (fire/earth/wind HURT/GUARD); prepare morphology-specific pinned KO endpoints, water S3 guide HOLD; no same-neutral KO. Conditional REVIVE from accepted KO. Build bounded manifest compiler -> existing exact API dispatch, not unattended paid automation. Continue new-family lane. Recompile latest ledger, distinguish raw coverage, holds, and owner-approved completion.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
     "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types."
   },
@@ -148,17 +153,18 @@
         "walk": "CANDIDATE",
         "run": "MISSING",
         "attack": "C3_OR_C4_KEEP_CANDIDATE",
-        "hurt": "MISSING",
+        "hurt": "V4_KEEP_CANDIDATE",
         "ko": "MISSING",
         "revive": "MISSING",
-        "guard": "MISSING",
+        "guard": "V4_KEEP_CANDIDATE",
         "skill": "MISSING",
         "stun": "MISSING",
         "taunt": "MISSING",
         "charge": "MISSING",
         "release": "MISSING"
       },
-      "complete": false
+      "complete": false,
+      "defenseArchive": "1b8tAoqC5nqICCMP211tqMRI9hyQxVYHG"
     },
     {
       "slot": 5,
@@ -171,17 +177,18 @@
         "walk": "CANDIDATE",
         "run": "MISSING",
         "attack": "C3_OR_C4_KEEP_CANDIDATE",
-        "hurt": "MISSING",
+        "hurt": "V4_HOLD_BAKED_CYAN_MUZZLE",
         "ko": "MISSING",
         "revive": "MISSING",
-        "guard": "MISSING",
+        "guard": "V4_KEEP_CANDIDATE",
         "skill": "MISSING",
         "stun": "MISSING",
         "taunt": "MISSING",
         "charge": "MISSING",
         "release": "MISSING"
       },
-      "complete": false
+      "complete": false,
+      "defenseArchive": "1b8tAoqC5nqICCMP211tqMRI9hyQxVYHG"
     },
     {
       "slot": 6,
@@ -194,17 +201,18 @@
         "walk": "CANDIDATE",
         "run": "MISSING",
         "attack": "C4_SAFE_SELECTION_REVIEW",
-        "hurt": "MISSING",
+        "hurt": "V4_REVIEW_RECOIL_READABILITY",
         "ko": "MISSING",
         "revive": "MISSING",
-        "guard": "MISSING",
+        "guard": "V4_KEEP_CANDIDATE",
         "skill": "MISSING",
         "stun": "MISSING",
         "taunt": "MISSING",
         "charge": "MISSING",
         "release": "MISSING"
       },
-      "complete": false
+      "complete": false,
+      "defenseArchive": "1b8tAoqC5nqICCMP211tqMRI9hyQxVYHG"
     },
     {
       "slot": 7,
@@ -2396,6 +2404,23 @@
     "s2EdgeExcluded": [
       7
     ],
+    "ownerArt": "PENDING"
+  },
+  "latestV4": {
+    "archive": "1b8tAoqC5nqICCMP211tqMRI9hyQxVYHG",
+    "sha256": "5dbe7d6fc79bb36d4d0d7ad6b087f47906c9eb1ed7c1a4db60528dd709f7f696",
+    "newGenerations": 6,
+    "clips": 6,
+    "frames": 54,
+    "issues": [
+      482,
+      492
+    ],
+    "botTextReviewIssue": 489,
+    "koGuides": "PROTOTYPES_ONLY_NOT_COUNTED",
+    "compilerRules": "8f8a83d59c552def7fcb289745c655d4e5cdbc51",
+    "compiler": "e4f664200eefe316bc0eae60ac09b7c025c30c61",
+    "compilerProviderValidation": "V4_1_UNTESTED",
     "ownerArt": "PENDING"
   }
 }
