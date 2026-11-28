@@ -38,18 +38,18 @@
     "selectedIdentities": 15,
     "unassigned": 85,
     "plannedSlots": 1300,
-    "existingBaselineSlots": 81,
-    "missingBaselineSlots": 1219,
-    "missingWithinSelected": 114,
+    "existingBaselineSlots": 90,
+    "missingBaselineSlots": 1210,
+    "missingWithinSelected": 105,
     "fullMotionSetsVerified": 0,
     "alternativeAttackClips": 11,
-    "rawBaselineFrames": 702,
+    "rawBaselineFrames": 783,
     "alternateRawFrames": 126,
     "latestL8Holds": 3,
     "latestL8Keep": 5,
     "latestL8Review": 1,
     "derivedMotionSlots": 3,
-    "distinctProviderMotionSlots": 78,
+    "distinctProviderMotionSlots": 87,
     "alternateKOClips": 3,
     "latestL9ProviderFrames": 27,
     "latestL9DerivedPlaybackSlots": 26,
@@ -62,7 +62,7 @@
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
     "throughput": "Whole-family and cross-family batches, each provider wave max 3 initially, use proven paths. Prioritize filling distinct missing slots and new family identities over marginal cosmetic revisions, cap retries, maintain two parallel planning lanes but no unattended paid dispatch.",
-    "next": "All six V4.1 defense waves consumed; no replay. New generation priority: exact source-pinned, visual-reviewed KO endpoint guides then bounded provider transitions; targeted GUARD endpoint conditioning using protective pose, source-preserving playback hold when appropriate. Continue new family identity lane. Keep original raw/derived/ART counts separate.",
+    "next": "Inspect #511 moon M1 static batch first, no replay. Continue V43 SKILL, STUN, TAUNT fixed waves; KO guide lane stays separate.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
     "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types."
   },
@@ -223,7 +223,7 @@
       "motions": {
         "idle": "CANDIDATE",
         "walk": "CANDIDATE",
-        "run": "MISSING",
+        "run": "V43_REVIEW",
         "attack": "C3_OR_C4_KEEP_CANDIDATE",
         "hurt": "V41_REVIEW_WEAK_RECOIL",
         "ko": "MISSING",
@@ -237,7 +237,8 @@
       },
       "complete": false,
       "v41HurtArchive": "1kPwt3hbiW56YaV06Jm67FlGalzahYPzX",
-      "v41GuardArchive": "1u9Z0FkC9x1UUdcax3HSnJcfY7zEGMfB8"
+      "v41GuardArchive": "1u9Z0FkC9x1UUdcax3HSnJcfY7zEGMfB8",
+      "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo"
     },
     {
       "slot": 8,
@@ -248,7 +249,7 @@
       "motions": {
         "idle": "CANDIDATE",
         "walk": "CANDIDATE",
-        "run": "MISSING",
+        "run": "V43_KEEP_CANDIDATE",
         "attack": "C3_OR_C4_KEEP_CANDIDATE",
         "hurt": "V41_KEEP_CANDIDATE",
         "ko": "MISSING",
@@ -262,7 +263,8 @@
       },
       "complete": false,
       "v41HurtArchive": "1kPwt3hbiW56YaV06Jm67FlGalzahYPzX",
-      "v41GuardArchive": "1u9Z0FkC9x1UUdcax3HSnJcfY7zEGMfB8"
+      "v41GuardArchive": "1u9Z0FkC9x1UUdcax3HSnJcfY7zEGMfB8",
+      "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo"
     },
     {
       "slot": 9,
@@ -273,7 +275,7 @@
       "motions": {
         "idle": "CANDIDATE",
         "walk": "CANDIDATE",
-        "run": "MISSING",
+        "run": "V43_REVIEW",
         "attack": "C4_SAFE_SELECTION_REVIEW",
         "hurt": "V41_HOLD_EDGE_AND_SHAPE",
         "ko": "MISSING",
@@ -287,7 +289,8 @@
       },
       "complete": false,
       "v41HurtArchive": "1kPwt3hbiW56YaV06Jm67FlGalzahYPzX",
-      "v41GuardArchive": "1u9Z0FkC9x1UUdcax3HSnJcfY7zEGMfB8"
+      "v41GuardArchive": "1u9Z0FkC9x1UUdcax3HSnJcfY7zEGMfB8",
+      "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo"
     },
     {
       "slot": 10,
@@ -298,7 +301,7 @@
       "motions": {
         "idle": "CANDIDATE",
         "walk": "CANDIDATE",
-        "run": "MISSING",
+        "run": "V43_KEEP_CANDIDATE",
         "attack": "C3_OR_C4_KEEP_CANDIDATE",
         "hurt": "V41_REVIEW_WEAK_RECOIL",
         "ko": "MISSING",
@@ -312,7 +315,8 @@
       },
       "complete": false,
       "v41HurtArchive": "1xY7RBU6YxOP7vmmjZ8OIHwn0JPoL5i_e",
-      "v41GuardArchive": "1eeeIBrM2jmPSJPVuPpltbKfLFwkflS78"
+      "v41GuardArchive": "1eeeIBrM2jmPSJPVuPpltbKfLFwkflS78",
+      "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo"
     },
     {
       "slot": 11,
@@ -323,7 +327,7 @@
       "motions": {
         "idle": "CANDIDATE",
         "walk": "CANDIDATE",
-        "run": "MISSING",
+        "run": "V43_KEEP_CANDIDATE",
         "attack": "C3_OR_C4_KEEP_CANDIDATE",
         "hurt": "V41_KEEP_CANDIDATE",
         "ko": "MISSING",
@@ -337,7 +341,8 @@
       },
       "complete": false,
       "v41HurtArchive": "1xY7RBU6YxOP7vmmjZ8OIHwn0JPoL5i_e",
-      "v41GuardArchive": "1eeeIBrM2jmPSJPVuPpltbKfLFwkflS78"
+      "v41GuardArchive": "1eeeIBrM2jmPSJPVuPpltbKfLFwkflS78",
+      "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo"
     },
     {
       "slot": 12,
@@ -348,7 +353,7 @@
       "motions": {
         "idle": "CANDIDATE",
         "walk": "CANDIDATE",
-        "run": "MISSING",
+        "run": "V43_KEEP_CANDIDATE",
         "attack": "C4_SAFE_SELECTION_REVIEW",
         "hurt": "V41_KEEP_CANDIDATE",
         "ko": "MISSING",
@@ -362,7 +367,8 @@
       },
       "complete": false,
       "v41HurtArchive": "1xY7RBU6YxOP7vmmjZ8OIHwn0JPoL5i_e",
-      "v41GuardArchive": "1eeeIBrM2jmPSJPVuPpltbKfLFwkflS78"
+      "v41GuardArchive": "1eeeIBrM2jmPSJPVuPpltbKfLFwkflS78",
+      "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo"
     },
     {
       "slot": 13,
@@ -373,7 +379,7 @@
       "motions": {
         "idle": "CANDIDATE",
         "walk": "CANDIDATE",
-        "run": "MISSING",
+        "run": "V43_HOLD",
         "attack": "C3_OR_C4_KEEP_CANDIDATE",
         "hurt": "V41_KEEP_CANDIDATE",
         "ko": "MISSING",
@@ -387,7 +393,8 @@
       },
       "complete": false,
       "v41HurtArchive": "1G3XjN_ps_gPmQ489j7cLJH-LNfWmEWzK",
-      "v41GuardArchive": "1WECtNdkj1g-Dk0MN5QiO4tiXLkaGTAzJ"
+      "v41GuardArchive": "1WECtNdkj1g-Dk0MN5QiO4tiXLkaGTAzJ",
+      "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo"
     },
     {
       "slot": 14,
@@ -398,7 +405,7 @@
       "motions": {
         "idle": "CANDIDATE",
         "walk": "CANDIDATE",
-        "run": "MISSING",
+        "run": "V43_REVIEW",
         "attack": "BASELINE_REVIEW_C4_429_NO_REPLAY",
         "hurt": "V41_REVIEW_WEAK_RECOIL",
         "ko": "MISSING",
@@ -412,7 +419,8 @@
       },
       "complete": false,
       "v41HurtArchive": "1G3XjN_ps_gPmQ489j7cLJH-LNfWmEWzK",
-      "v41GuardArchive": "1WECtNdkj1g-Dk0MN5QiO4tiXLkaGTAzJ"
+      "v41GuardArchive": "1WECtNdkj1g-Dk0MN5QiO4tiXLkaGTAzJ",
+      "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo"
     },
     {
       "slot": 15,
@@ -423,7 +431,7 @@
       "motions": {
         "idle": "CANDIDATE",
         "walk": "CANDIDATE",
-        "run": "MISSING",
+        "run": "V43_REVIEW",
         "attack": "C3_OR_C4_KEEP_CANDIDATE",
         "hurt": "V41_HOLD_EDGE_AND_SHAPE",
         "ko": "MISSING",
@@ -437,7 +445,8 @@
       },
       "complete": false,
       "v41HurtArchive": "1G3XjN_ps_gPmQ489j7cLJH-LNfWmEWzK",
-      "v41GuardArchive": "1WECtNdkj1g-Dk0MN5QiO4tiXLkaGTAzJ"
+      "v41GuardArchive": "1WECtNdkj1g-Dk0MN5QiO4tiXLkaGTAzJ",
+      "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo"
     },
     {
       "slot": 16,
@@ -2472,5 +2481,31 @@
     "windGuardStatus": "COMPLETED_REVIEWED",
     "windGuardArchive": "1WECtNdkj1g-Dk0MN5QiO4tiXLkaGTAzJ",
     "allSixWavesComplete": true
+  },
+  "latestV43": {
+    "providerClips": 9,
+    "providerFrames": 81,
+    "providerReportedGenerations": 9,
+    "keep": 4,
+    "review": 4,
+    "hold": 1,
+    "run": {
+      "issues": [
+        507,
+        508,
+        509
+      ],
+      "runs": [
+        46151734427,
+        46151884256,
+        46152049976
+      ],
+      "archive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo",
+      "status": "COMPLETE_REVIEWED"
+    },
+    "moon": {
+      "issue": 511,
+      "status": "SUBMITTED_NOT_VERIFIED"
+    }
   }
 }
