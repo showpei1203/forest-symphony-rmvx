@@ -38,18 +38,18 @@
     "selectedIdentities": 15,
     "unassigned": 85,
     "plannedSlots": 1300,
-    "existingBaselineSlots": 75,
-    "missingBaselineSlots": 1225,
-    "missingWithinSelected": 120,
+    "existingBaselineSlots": 78,
+    "missingBaselineSlots": 1222,
+    "missingWithinSelected": 117,
     "fullMotionSetsVerified": 0,
     "alternativeAttackClips": 11,
-    "rawBaselineFrames": 648,
+    "rawBaselineFrames": 675,
     "alternateRawFrames": 126,
     "latestL8Holds": 3,
     "latestL8Keep": 5,
     "latestL8Review": 1,
     "derivedMotionSlots": 3,
-    "distinctProviderMotionSlots": 72,
+    "distinctProviderMotionSlots": 75,
     "alternateKOClips": 3,
     "latestL9ProviderFrames": 27,
     "latestL9DerivedPlaybackSlots": 26,
@@ -62,7 +62,7 @@
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
     "throughput": "Whole-family and cross-family batches, each provider wave max 3 initially, use proven paths. Prioritize filling distinct missing slots and new family identities over marginal cosmetic revisions, cap retries, maintain two parallel planning lanes but no unattended paid dispatch.",
-    "next": "Inspect exact #503 EARTH GUARD first, no replay. Then WIND GUARD; use distinct protective key poses to repair weak guard, not blind retries.",
+    "next": "Inspect #504 WIND GUARD, no replay. Then source-pinned key pose conditioning for weak guard, KO, and REVIVE. Maintain new identity lane.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
     "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types."
   },
@@ -303,7 +303,7 @@
         "hurt": "V41_REVIEW_WEAK_RECOIL",
         "ko": "MISSING",
         "revive": "MISSING",
-        "guard": "MISSING",
+        "guard": "V41_KEEP_CANDIDATE",
         "skill": "MISSING",
         "stun": "MISSING",
         "taunt": "MISSING",
@@ -311,7 +311,8 @@
         "release": "MISSING"
       },
       "complete": false,
-      "v41HurtArchive": "1xY7RBU6YxOP7vmmjZ8OIHwn0JPoL5i_e"
+      "v41HurtArchive": "1xY7RBU6YxOP7vmmjZ8OIHwn0JPoL5i_e",
+      "v41GuardArchive": "1eeeIBrM2jmPSJPVuPpltbKfLFwkflS78"
     },
     {
       "slot": 11,
@@ -327,7 +328,7 @@
         "hurt": "V41_KEEP_CANDIDATE",
         "ko": "MISSING",
         "revive": "MISSING",
-        "guard": "MISSING",
+        "guard": "V41_REVIEW_WEAK_GUARD",
         "skill": "MISSING",
         "stun": "MISSING",
         "taunt": "MISSING",
@@ -335,7 +336,8 @@
         "release": "MISSING"
       },
       "complete": false,
-      "v41HurtArchive": "1xY7RBU6YxOP7vmmjZ8OIHwn0JPoL5i_e"
+      "v41HurtArchive": "1xY7RBU6YxOP7vmmjZ8OIHwn0JPoL5i_e",
+      "v41GuardArchive": "1eeeIBrM2jmPSJPVuPpltbKfLFwkflS78"
     },
     {
       "slot": 12,
@@ -351,7 +353,7 @@
         "hurt": "V41_KEEP_CANDIDATE",
         "ko": "MISSING",
         "revive": "MISSING",
-        "guard": "MISSING",
+        "guard": "V41_REVIEW_WEAK_GUARD",
         "skill": "MISSING",
         "stun": "MISSING",
         "taunt": "MISSING",
@@ -359,7 +361,8 @@
         "release": "MISSING"
       },
       "complete": false,
-      "v41HurtArchive": "1xY7RBU6YxOP7vmmjZ8OIHwn0JPoL5i_e"
+      "v41HurtArchive": "1xY7RBU6YxOP7vmmjZ8OIHwn0JPoL5i_e",
+      "v41GuardArchive": "1eeeIBrM2jmPSJPVuPpltbKfLFwkflS78"
     },
     {
       "slot": 13,
@@ -2436,11 +2439,11 @@
     "ownerArt": "PENDING"
   },
   "latestV41": {
-    "confirmedGenerations": 12,
-    "providerClips": 12,
-    "providerFrames": 108,
-    "keep": 4,
-    "review": 6,
+    "confirmedGenerations": 15,
+    "providerClips": 15,
+    "providerFrames": 135,
+    "keep": 5,
+    "review": 8,
     "hold": 2,
     "archive": "1kPwt3hbiW56YaV06Jm67FlGalzahYPzX",
     "issue": 497,
@@ -2458,6 +2461,11 @@
     "fireGuardStatus": "COMPLETED_REVIEWED",
     "fireGuardArchive": "1u9Z0FkC9x1UUdcax3HSnJcfY7zEGMfB8",
     "earthGuardIssue": 503,
-    "earthGuardStatus": "SUBMITTED_NOT_REVIEWED"
+    "earthGuardStatus": "COMPLETED_REVIEWED",
+    "earthGuardArchive": "1eeeIBrM2jmPSJPVuPpltbKfLFwkflS78",
+    "earthGuardRun": 46150629024,
+    "windGuardIssue": 504,
+    "windGuardRun": 46150848643,
+    "windGuardStatus": "IN_PROGRESS_NOT_REVIEWED"
   }
 }
