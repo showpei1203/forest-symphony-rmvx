@@ -31,7 +31,9 @@ export function compileScene(s, frozen=null){
  const par=frozen?`${common}\nCreate a single standalone transparent RGBA object layer conditioned on the attached accepted terrain image and matching layout guide. Keep the exact canvas and origin, do not redraw the terrain. Place complete objects at these footprints: ${objects}. Keep exits and corridors clear at ground level: ${exitText}; ${pathText}; clear regions: ${clear}. Trees include canopy, trunk and roots; buildings include entire standing structure; interior walls, furniture and props are complete objects. Bridge endpoints must land exactly at the specified anchors. Preserve the camera and pixel scale. All areas outside objects must be truly transparent, including spaces between objects. No ground, water, flat floor texture, opaque background, painted checkerboard, labels, text, frames, panels, interface or separate views.`:null;
  const esc=x=>x.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
  const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}"><rect width="${w}" height="${h}" fill="#e4dfc9"/>${s.zones.map(z=>`<rect x="${z.rect[0]}" y="${z.rect[1]}" width="${z.rect[2]}" height="${z.rect[3]}" fill="#8bb6ba"><title>${esc(z.kind)}</title></rect>`).join("")}${s.paths.map(p=>`<polyline points="${p.points.map(xy).join(" ")}" fill="none" stroke="#d0a56e" stroke-width="${p.width}" stroke-linejoin="round" stroke-linecap="round"/>`).join("")}${s.clear.map(r=>`<rect x="${r[0]}" y="${r[1]}" width="${r[2]}" height="${r[3]}" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="8 5"/>`).join("")}${s.objects.map(o=>`<rect x="${o.footprint[0]}" y="${o.footprint[1]}" width="${o.footprint[2]}" height="${o.footprint[3]}" fill="#436b43" fill-opacity="0.6" stroke="#304d30" stroke-width="2"><title>${esc(o.kind)}</title></rect>${(o.endpoints||[]).map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="7" fill="#eb4e32"/>`).join("")}${o.door?`<circle cx="${o.door[0]}" cy="${o.door[1]}" r="7" fill="#eb4e32"/>`:""}`).join("")}${s.exits.map(e=>`<circle cx="${e.xy[0]}" cy="${e.xy[1]}" r="7" fill="#eb4e32"><title>${esc(e.name)}</title></circle>`).join("")}</svg>`;
- const groundSVG=svg.replace(/<rect[^>]*fill="#436b43"[^>]*>[\s\S]*?<\/rect>/g,"").replace(/<circle[^>]*fill="#eb4e32"\/>/g,"");
+ const waterZones=s.zones.filter(z=>/river|water|stream|lake|pond|lava/i.test(z.kind));
+ const waterOverlay=waterZones.map(z=>`<rect x="${z.rect[0]}" y="${z.rect[1]}" width="${z.rect[2]}" height="${z.rect[3]}" fill="#8bb6ba"/>`).join("");
+ const groundSVG=svg.replace(/<rect[^>]*fill="#436b43"[^>]*>[\s\S]*?<\/rect>/g,"").replace(/<circle[^>]*fill="#eb4e32"\/>/g,"").replace("</svg>",waterOverlay+"</svg>");
  return {schema:1,sceneId:s.id,scenePlan:plan,groundPrompt:ground,parPrompt:par,layoutSVG:svg,groundGuideSVG:groundSVG,sourcePin:frozen?.sha256||null};
 }
 export const fixtures = [
@@ -84,7 +86,7 @@ export const fixtures = [
             150
           ],
           [
-            900,
+            590,
             150
           ]
         ]
@@ -213,6 +215,34 @@ export const fixtures = [
           ],
           [
             1180,
+            460
+          ]
+        ]
+      },
+      {
+        "kind": "inn approach",
+        "width": 48,
+        "points": [
+          [
+            296,
+            400
+          ],
+          [
+            296,
+            460
+          ]
+        ]
+      },
+      {
+        "kind": "smithy approach",
+        "width": 48,
+        "points": [
+          [
+            1016,
+            400
+          ],
+          [
+            1016,
             460
           ]
         ]
