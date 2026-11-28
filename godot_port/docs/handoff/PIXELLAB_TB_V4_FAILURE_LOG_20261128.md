@@ -6,3 +6,6 @@
 
 ## V4.2 queue integrity
 V4.1 planMissingV41 filters only exact MISSING, so existing HOLD/REVIEW never enter its output; existence of dependency can be mistaken for readiness if a later caller relaxes key holds. Add separate repair/review lanes and conservative exact-accepted-key waits; no auto retry. V4.2 candidate JS isolate checks 16/16 on live ledger; six source-verified defense waves staged offline, not dispatched. No direct PixelLab action available in this session; existing fixed water submit scopes consumed, new FIRE scope not qualified. No new charge or provider output. 
+
+## V4.1 live fire feedback
+#497 actual 3 clips/27 raw frames. S1 primarily vertical translation despite rigid recoil prompt: REVIEW, consider distinct impact/recoil key only if repeated failure. S2 KEEP candidate, no new FX. S3 F04 right edge and pronounced shape change HOLD; native bbox margins tight, test guide/restrained pose rather than blindly retry. Palette distance heuristic misses historical localized water S2 muzzle FX; visual review mandatory. #496 exact malformed scope denied. Drive search missed exact filenames; root listing recovered IDs. #498 queued no verified provider charge, no replay.
