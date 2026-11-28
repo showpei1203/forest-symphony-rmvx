@@ -1,0 +1,242 @@
+{
+  "schema": 46,
+  "status": "LIMITED_VISUAL_REVIEW_WITH_FACTUAL_CONFLICTS",
+  "receipts": {
+    "564": {
+      "url": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/564#issuecomment-7246720200",
+      "receipt": {
+        "uploadHttp": 201,
+        "http": 202,
+        "rootCompleted": true,
+        "sendId": "pcbridge-fs-v46-repair-review-20261129-v1",
+        "elapsedSeconds": 66,
+        "credentialExport": false,
+        "observed": "FIRE_S1|KEEP|White eye pixel separates gaze from snout highlight, restoring 1x native readability. Snout block remains slightly chunky.\nFIRE_S2|KEEP|White eye dot clears ambiguous dorsal glow, fixing facing angle in 1x inset. Horn and plate cluster remains visually dense.\nFIRE_S3|KEEP|High-contrast white eye glint cuts through dark facial plates, restoring head focus. Torso mass dominates native view.\nEARTH_S1|KEEP|Locks 2px dark eye slit across all F00-F08 frames, eliminating prior jitter; simple reptile slit reads cleanly at 1x.\nEARTH_S2|KEEP|Fixes F04-F05 eye collapse; maintains uniform yellow ring and centered pupil across F00-F08. Head silhouette is stable.\nEARTH_S3|KEEP|Removes F04 orange flare blowout; locks stable pupil and white specular glint across F00-F08 without popping.\nWIND_S1|KEEP|5-phase guide articulates full downstroke and recovery, fixing clump glitch; midstroke thins but membrane stays intact.\nWIND_S2|KEEP|Provides viable downstroke below spine and wide midstroke, solving frozen wing defect; intact membrane and clean loop.\nWIND_S3|KEEP|Broad midstroke and deep downstroke resolve static V-pose defect; preserves dragon anatomy, head crest, and wing membrane.",
+        "messageBound": true,
+        "nodeCount": 1,
+        "jobState": "completed",
+        "model": "gemini-3.8-flash",
+        "threadId": "98a382c6-cd24-466e-b236-e9c7fcda3058",
+        "reviewMode": "EXACT_PINNED_CONTACT_SHEETS_NOT_VIDEO",
+        "oracleMatched": true,
+        "providerUsage": "UNKNOWN",
+        "since": 1795904630855,
+        "dispatch": true,
+        "attachments": [
+          {
+            "name": "fire.png",
+            "bytes": 18093,
+            "sha": "99a36196983e0060c0689d945f8884b50096bff23a44b7d00d04e3e63bece186"
+          },
+          {
+            "name": "earth.png",
+            "bytes": 23270,
+            "sha": "40c89d8a58143d3744f59117660e930d686ab99398152d633a4061eb71977f72"
+          },
+          {
+            "name": "wind.png",
+            "bytes": 22479,
+            "sha": "8012ebfea71cb35a7a29ba792dc1f9df60362ae24d7a1ccdc7c67be280b97b04"
+          }
+        ],
+        "status": "VISUAL_REVIEW_RECEIPT_SCHEMA_PASS",
+        "noOtherAssignments": true,
+        "messageId": "04f9c6d8-92fb-427e-a9a1-0875a3ba74a5",
+        "instance": "antigravity"
+      }
+    },
+    "567": {
+      "url": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/567#issuecomment-7246766732",
+      "receipt": {
+        "uploadHttp": 201,
+        "http": 202,
+        "rootCompleted": true,
+        "sendId": "pcbridge-fs-v46-cycle-review-20261129-v1",
+        "elapsedSeconds": 66,
+        "credentialExport": false,
+        "observed": "WATER_RUN_S1|KEEP|Bipedal run cycle with alternating foot strides and natural bob; head, horn, and eye remain stable across F00-F08; no FX.\nWATER_RUN_S2|KEEP|Quadrupedal bounding gallop; 4-paw push and landing phases are distinct; ear fins, eye slit, and tail orb remain anchored.\nWATER_RUN_S3|KEEP|Serpentine quadrupedal trot with undulating spine and alternating steps; antlers, head gaze, and tail fin are rock-solid.\nWATER_SKILL_S1|KEEP|Distinct breath-casting motion; cranes neck back and roars with open mouth F02-F05 before recovery; body-only, no FX.\nWATER_SKILL_S2|REJECT|Violates no-effects rule: F02-F06 bakes bright cyan energy burst and spikes directly onto chest/snout silhouette.\nWATER_SKILL_S3|KEEP|Distinct lunging bite attack; coils neck back into deep charge then snaps head forward with open mouth F04-F05; clean, no FX.\nWOOD_RUN_S1|KEEP|Readable chick hopping run with alternating foot strides; green sprout crest and head silhouette remain stable F00-F08.\nWOOD_RUN_S2|KEEP|Owl forward dash gait; pitches torso forward with trailing foot-kick F03-F05; brow horns, facial disc, and eye are stable.\nWOOD_RUN_S3|KEEP|Grounded running gait with alternating heavy talon steps; antler crown, bulbous canopy, and beak geometry remain stable.\nWOOD_SKILL_S1|REJECT|Fails casting distinction; F00-F08 frames are 100% identical duplicates of WOOD_RUN_S1 with zero skill or attack motion.\nWOOD_SKILL_S2|REJECT|Fails casting distinction; F00-F08 frames are 100% identical duplicates of WOOD_RUN_S2 with zero skill or attack motion.\nWOOD_SKILL_S3|REJECT|Fails casting distinction; F00-F08 frames are 100% identical duplicates of WOOD_RUN_S3 with zero skill or attack motion.\nWOOD_STUN_S1|REJECT|Fails stun distinction; F00-F08 frames are identical duplicates of WOOD_RUN_S1 with no dizzy, wobble, or collapsed pose.\nWOOD_STUN_S2|REJECT|Fails stun distinction; F00-F08 frames are identical duplicates of WOOD_RUN_S2 with no dizzy, wobble, or collapsed pose.\nWOOD_STUN_S3|REJECT|Fails stun distinction; F00-F08 frames are identical duplicates of WOOD_RUN_S3 with no dizzy, wobble, or collapsed pose.",
+        "messageBound": true,
+        "nodeCount": 1,
+        "jobState": "completed",
+        "model": "gemini-3.8-flash",
+        "threadId": "98a382c6-cd24-466e-b236-e9c7fcda3058",
+        "reviewMode": "EXACT_PINNED_CONTACT_SHEETS_NOT_VIDEO",
+        "oracleMatched": true,
+        "providerUsage": "UNKNOWN",
+        "since": 1795904875192,
+        "dispatch": true,
+        "attachments": [
+          {
+            "name": "WATER_RUN.png",
+            "bytes": 32816,
+            "sha": "b6cd27049d682212845c2cced7d34a806fd64a37659ce09bd061432633143da1"
+          },
+          {
+            "name": "WATER_SKILL.png",
+            "bytes": 36695,
+            "sha": "d58293f870790d75f5256b7f88200479805e15a4d91f6457acdef384fe94260f"
+          },
+          {
+            "name": "WOOD_RUN.png",
+            "bytes": 34372,
+            "sha": "d387d752b69406d645fde21c664ae98db1ed7362f1d87156e465bd3dad59a722"
+          },
+          {
+            "name": "WOOD_SKILL.png",
+            "bytes": 35924,
+            "sha": "f01157cc7d9073659023620820c6a6a93c947b5de3ed0c734834040ff55080b0"
+          },
+          {
+            "name": "WOOD_STUN.png",
+            "bytes": 36945,
+            "sha": "6bacb74c555808b7e66c5c60a78125b1c3b4fefc677228b34f577c793e9b3e71"
+          }
+        ],
+        "status": "VISUAL_REVIEW_RECEIPT_SCHEMA_PASS",
+        "noOtherAssignments": true,
+        "messageId": "b73b9246-5370-4769-b535-d50980d8edde",
+        "instance": "antigravity"
+      }
+    }
+  },
+  "independentVisual": {
+    "repairCandidates": 9,
+    "cycleKeep": 8,
+    "cycleReject": 7,
+    "fullApproval": false
+  },
+  "objectiveConflicts": {
+    "woodPairs": [
+      {
+        "stage": 1,
+        "pair": [
+          "RUN",
+          "SKILL"
+        ],
+        "sameIndexByteFrames": [
+          0
+        ],
+        "sameIndexDecodedPixelFrames": [
+          0
+        ],
+        "crossPairEqualCount": 1
+      },
+      {
+        "stage": 1,
+        "pair": [
+          "RUN",
+          "STUN"
+        ],
+        "sameIndexByteFrames": [
+          0
+        ],
+        "sameIndexDecodedPixelFrames": [
+          0
+        ],
+        "crossPairEqualCount": 1
+      },
+      {
+        "stage": 1,
+        "pair": [
+          "SKILL",
+          "STUN"
+        ],
+        "sameIndexByteFrames": [
+          0
+        ],
+        "sameIndexDecodedPixelFrames": [
+          0
+        ],
+        "crossPairEqualCount": 1
+      },
+      {
+        "stage": 2,
+        "pair": [
+          "RUN",
+          "SKILL"
+        ],
+        "sameIndexByteFrames": [
+          0
+        ],
+        "sameIndexDecodedPixelFrames": [
+          0
+        ],
+        "crossPairEqualCount": 1
+      },
+      {
+        "stage": 2,
+        "pair": [
+          "RUN",
+          "STUN"
+        ],
+        "sameIndexByteFrames": [
+          0
+        ],
+        "sameIndexDecodedPixelFrames": [
+          0
+        ],
+        "crossPairEqualCount": 1
+      },
+      {
+        "stage": 2,
+        "pair": [
+          "SKILL",
+          "STUN"
+        ],
+        "sameIndexByteFrames": [
+          0
+        ],
+        "sameIndexDecodedPixelFrames": [
+          0
+        ],
+        "crossPairEqualCount": 1
+      },
+      {
+        "stage": 3,
+        "pair": [
+          "RUN",
+          "SKILL"
+        ],
+        "sameIndexByteFrames": [
+          0
+        ],
+        "sameIndexDecodedPixelFrames": [
+          0
+        ],
+        "crossPairEqualCount": 1
+      },
+      {
+        "stage": 3,
+        "pair": [
+          "RUN",
+          "STUN"
+        ],
+        "sameIndexByteFrames": [
+          0
+        ],
+        "sameIndexDecodedPixelFrames": [
+          0
+        ],
+        "crossPairEqualCount": 1
+      },
+      {
+        "stage": 3,
+        "pair": [
+          "SKILL",
+          "STUN"
+        ],
+        "sameIndexByteFrames": [
+          0
+        ],
+        "sameIndexDecodedPixelFrames": [
+          0
+        ],
+        "crossPairEqualCount": 1
+      }
+    ],
+    "waterS1Run": "F02/F03 cyan eye flash missed by BOT; derivative 28 pixels",
+    "waterS3Skill": "BOT describes bite/attack despite KEEP; semantic conflict",
+    "waterS2Skill": "BOT agrees visible cyan effect F02-F06"
+  },
+  "policy": "Do not use visual reviewer numerical assertions as objective measurements. Compare per-clip decoded pixels before duplicate claims; retain semantic HOLD independently. Limit future review to one action/family or explicitly numbered packet and separately verify frame-level evidence. No automatic promotion."
+}
