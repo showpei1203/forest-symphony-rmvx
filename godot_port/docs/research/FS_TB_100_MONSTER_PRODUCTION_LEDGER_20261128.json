@@ -3493,7 +3493,7 @@
     }
   },
   "latestV48": {
-    "status": "SEVEN_PROVIDER_UNITS_COMPLETE_ALL_ART_HOLD",
+    "status": "SEVEN_PROVIDER_UNITS_AND_REAL_BOT_REVIEW_COMPLETE_ART_HOLD",
     "newBaselineClips": 3,
     "newProviderFrames": 27,
     "reportedGenerations": 3,
@@ -3595,7 +3595,8 @@
       581,
       585,
       587,
-      588
+      588,
+      590
     ],
     "preflight": 583,
     "negative": 584,
@@ -3700,6 +3701,60 @@
       "bytes": 324461,
       "notes": "4 repair clips only, no new baseline counts; S2 SKILL no visible FX, novel color pixels max 54->5; S2 TAUNT still detached F04/F05; S3 SKILL edge contact F01-03; S3 TAUNT cleaner but motion distinction uncertain. Same-position exact matching only F00 for both same-stage pairs."
     },
-    "pendingProviderJobs": 0
+    "pendingProviderJobs": 0,
+    "review": {
+      "issue": 590,
+      "url": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/590#issuecomment-7247349816",
+      "receipt": {
+        "uploadHttp": 201,
+        "http": 202,
+        "phase": "SEND",
+        "rootCompleted": true,
+        "sendId": "pcbridge-fs-v48-repair-review-20261129-v1",
+        "elapsedSeconds": 54,
+        "credentialExport": false,
+        "observed": "EARTH_KO_S1|KEEP|Rigid shell drops vertically F01-F05; legs splay flat on floor; eye finishes fully closed in F07-F08, matching target resting pose.\nEARTH_KO_S2|KEEP|Plastron drops flush to ground by F05; rigid carapace; limbs sprawl limp; terminal eye closed in F07-F08, matching target resting pose.\nEARTH_KO_S3|KEEP|Heavy vertical collapse F01-F05; rock shell scutes never bend; 4 legs limp; terminal eye closed in F07-F08, matching target pose.\nWATER_SKILL_S2|KEEP|S2 new removes all cyan burst FX; distinct open-mouth casting roar F02-F06; 4 paws planted; zero floating muzzle particles.\nWATER_SKILL_S3|KEEP|S3 new replaces bite with elevated neck-coil casting roar F02-F05; 4 legs firmly grounded; zero stray particles or mouth drift.\nWATER_TAUNT_S2|REJECT|Violates muzzle particle rule: S2 new retains detached cyan/white pixels floating 1-2px in front of snout in F02-F05.\nWATER_TAUNT_S3|KEEP|S3 new maintains grounded 4-leg stance while posturing neck/chest high F03-F05; expressive challenge; zero muzzle particles.",
+        "messageBound": true,
+        "nodeCount": 1,
+        "attachments": [
+          {
+            "name": "EARTH_KO.png",
+            "bytes": 27074,
+            "sha": "30fc33519aca5433d95b9d42c6f6929f8fb5f0a6b4fe8158165df127b0b5a3ae"
+          },
+          {
+            "name": "WATER_SKILL.png",
+            "bytes": 35977,
+            "sha": "28521b86909a5dddfeb5c4783c237fe1b7b0c0bccf722ae9c0c5d1d6a95bdbc9"
+          },
+          {
+            "name": "WATER_TAUNT.png",
+            "bytes": 38073,
+            "sha": "1768bed05d6f45a3af2017ad4124b1cced28761ba17366c1f9d3355438a028a8"
+          }
+        ],
+        "jobState": "completed",
+        "model": "gemini-3.8-flash",
+        "threadId": "98a382c6-cd24-466e-b236-e9c7fcda3058",
+        "reviewMode": "EXACT_PINNED_CONTACT_SHEETS_NOT_VIDEO",
+        "oracleMatched": true,
+        "providerUsage": "UNKNOWN",
+        "since": 1795907891489,
+        "dispatch": true,
+        "uploadCount": 3,
+        "status": "VISUAL_REVIEW_RECEIPT_SCHEMA_PASS",
+        "noOtherAssignments": true,
+        "messageId": "1c6dbd64-7269-4168-93c3-0f7bbe91588f",
+        "instance": "antigravity"
+      },
+      "keeps": 6,
+      "rejects": 1,
+      "art": "HOLD",
+      "conflicts": [
+        "S3 SKILL edge contact F01-03 missed by BOT",
+        "S2 SKILL open-mouth roar claim conflicts with intended closed-mouth ritual; primary subtle casting, no FX",
+        "Contact sheets cannot establish playback"
+      ]
+    }
   }
 }
