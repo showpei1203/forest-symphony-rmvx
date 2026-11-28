@@ -38,18 +38,18 @@
     "selectedIdentities": 16,
     "unassigned": 84,
     "plannedSlots": 1300,
-    "existingBaselineSlots": 144,
-    "missingBaselineSlots": 1156,
-    "missingWithinSelected": 64,
+    "existingBaselineSlots": 150,
+    "missingBaselineSlots": 1150,
+    "missingWithinSelected": 58,
     "fullMotionSetsVerified": 0,
     "alternativeAttackClips": 11,
-    "rawBaselineFrames": 1269,
+    "rawBaselineFrames": 1323,
     "alternateRawFrames": 126,
     "latestL8Holds": 3,
     "latestL8Keep": 5,
     "latestL8Review": 1,
     "derivedMotionSlots": 3,
-    "distinctProviderMotionSlots": 141,
+    "distinctProviderMotionSlots": 147,
     "alternateKOClips": 3,
     "latestL9ProviderFrames": 27,
     "latestL9DerivedPlaybackSlots": 26,
@@ -85,14 +85,15 @@
         "skill": "V45_HOLD_INDEPENDENT_VISUAL_PENDING",
         "stun": "V45_HOLD_INDEPENDENT_VISUAL_PENDING",
         "taunt": "V46_HOLD_INDEPENDENT_VISUAL_PENDING",
-        "charge": "MISSING",
-        "release": "MISSING"
+        "charge": "V49_RAW_CANDIDATE_HOLD",
+        "release": "V49_RAW_CANDIDATE_HOLD"
       },
       "complete": false,
       "defenseArchive": "1JFbHDVijpl7rt9UbeWLqDeF6Xuv3AAmL",
       "koReviveArchive": "1N4VNnshHsYF3b_pADHM2HbbfjBkeNA6g",
       "v45Archive": "1NsS0aHNW9whVvsgfbCLIzITEg6de36rm",
-      "v46Archive": "1EXIYFhB_f3xLe2CkuHL_CimbYfEH2IWL"
+      "v46Archive": "1EXIYFhB_f3xLe2CkuHL_CimbYfEH2IWL",
+      "chargeReleaseCandidateArchive": "1wexpy-tRsEoJsNrBrvY6bR3ToUaiW3qc"
     },
     {
       "slot": 2,
@@ -112,14 +113,15 @@
         "skill": "V45_HOLD_INDEPENDENT_VISUAL_PENDING",
         "stun": "V45_HOLD_INDEPENDENT_VISUAL_PENDING",
         "taunt": "V46_HOLD_INDEPENDENT_VISUAL_PENDING",
-        "charge": "MISSING",
-        "release": "MISSING"
+        "charge": "V49_RAW_CANDIDATE_HOLD",
+        "release": "V49_RAW_CANDIDATE_HOLD"
       },
       "complete": false,
       "defenseArchive": "1JFbHDVijpl7rt9UbeWLqDeF6Xuv3AAmL",
       "koReviveArchive": "1N4VNnshHsYF3b_pADHM2HbbfjBkeNA6g",
       "v45Archive": "1NsS0aHNW9whVvsgfbCLIzITEg6de36rm",
-      "v46Archive": "1EXIYFhB_f3xLe2CkuHL_CimbYfEH2IWL"
+      "v46Archive": "1EXIYFhB_f3xLe2CkuHL_CimbYfEH2IWL",
+      "chargeReleaseCandidateArchive": "1wexpy-tRsEoJsNrBrvY6bR3ToUaiW3qc"
     },
     {
       "slot": 3,
@@ -139,14 +141,15 @@
         "skill": "V45_HOLD_INDEPENDENT_VISUAL_PENDING",
         "stun": "V45_HOLD_INDEPENDENT_VISUAL_PENDING",
         "taunt": "V46_HOLD_INDEPENDENT_VISUAL_PENDING",
-        "charge": "MISSING",
-        "release": "MISSING"
+        "charge": "V49_RAW_CANDIDATE_HOLD",
+        "release": "V49_RAW_CANDIDATE_HOLD"
       },
       "complete": false,
       "defenseArchive": "1JFbHDVijpl7rt9UbeWLqDeF6Xuv3AAmL",
       "koReviveArchive": "1N4VNnshHsYF3b_pADHM2HbbfjBkeNA6g",
       "v45Archive": "1NsS0aHNW9whVvsgfbCLIzITEg6de36rm",
-      "v46Archive": "1EXIYFhB_f3xLe2CkuHL_CimbYfEH2IWL"
+      "v46Archive": "1EXIYFhB_f3xLe2CkuHL_CimbYfEH2IWL",
+      "chargeReleaseCandidateArchive": "1wexpy-tRsEoJsNrBrvY6bR3ToUaiW3qc"
     },
     {
       "slot": 4,
@@ -3756,5 +3759,197 @@
         "Contact sheets cannot establish playback"
       ]
     }
+  },
+  "latestV49": {
+    "status": "WOOD_SIX_PROVIDER_UNITS_COMPLETE_WATER_CHARGE_SUBMITTED",
+    "totalProviderUnits": 6,
+    "totalProviderFrames": 54,
+    "totalReportedGenerations": 6,
+    "newBaselineClips": 6,
+    "records": {
+      "WOOD_S1_CHARGE": {
+        "source_sha256": "af237a70b0888f80ccd926730d069fecb509db681cd6318c5850be5efa5373ad",
+        "motion": "CHARGE",
+        "endpoint_sha256": "6a7706c77ce47a01a4e05b6cc096ae42da7c8bf5ac5a93d4f21f147741252e17",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          32,
+          32
+        ],
+        "generations": 1,
+        "art": "V49_HOLD_INDEPENDENT_VISUAL_PENDING",
+        "seed": 2026114901,
+        "prompt_sha256": "bcd3d4423e690bc779e6f62b325ab0d7d581dc0dc0aa39ad7f1d8ac91aedca62",
+        "job_id": "c7ff04e4-5f01-4f68-b612-2019dd08fe5c",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "71329fc1f585f0c8b46a4aba29f0acb7aa4bfc60e41879f3973ba33349d40570",
+        "bytes": 16283,
+        "archive": "1yWheoDbOtWgYZpFKXdg9YApssONdGBCD",
+        "issue": 593,
+        "receipt": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/593#issuecomment-7247518374"
+      },
+      "WOOD_S2_CHARGE": {
+        "source_sha256": "cbc4a3de327c657b417f26c82f90203ccc32a3c01ae3725ae0698cda22379f48",
+        "motion": "CHARGE",
+        "endpoint_sha256": "31ccf072b1c412a01b0ccd7a3d490bbd87b6f71248559f2f2609ffe87b1f40de",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          48,
+          48
+        ],
+        "generations": 1,
+        "art": "V49_HOLD_INDEPENDENT_VISUAL_PENDING",
+        "seed": 2026114902,
+        "prompt_sha256": "c30495c82ade116376efcea5e03a8ecb2fa8cc24216946b8880f03f81a523d85",
+        "job_id": "e8334409-252f-458c-839e-90954905b8b0",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "1f6c034b614ba3f281f438b325b3e83cd9d5267ffd31ece6ac701cfd30bccf50",
+        "bytes": 30698,
+        "archive": "1w8CJ5Zq941wKM_etA-y898akjrOgKcdu",
+        "issue": 593,
+        "receipt": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/593#issuecomment-7247518374"
+      },
+      "WOOD_S3_CHARGE": {
+        "source_sha256": "2164ee1d7fdebc1c5423dd4fb1f680fb077da198e334d99614dc4c0f13625af1",
+        "motion": "CHARGE",
+        "endpoint_sha256": "e95f4ae019b6cc696543509a5c27ad00cee10eaab076362629211de96ab06f2d",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          64,
+          64
+        ],
+        "generations": 1,
+        "art": "V49_HOLD_INDEPENDENT_VISUAL_PENDING",
+        "seed": 2026114903,
+        "prompt_sha256": "580fda2a2fcbd9d77c049be28240f5d5a3530609c2eb39bc59d3ebce36ea68fe",
+        "job_id": "cdf74259-58d8-4a81-b1f2-5ed250615944",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "56cf8b5561e83bf2c3046631c4d17d2b33adbf12e5a4f84003eae2dd3a36fb1b",
+        "bytes": 26508,
+        "archive": "1_vOIQ_B4yP4jWGqYoQd1Rhlg2mnRAeVV",
+        "issue": 593,
+        "receipt": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/593#issuecomment-7247518374"
+      },
+      "WOOD_S1_RELEASE": {
+        "source_sha256": "6a7706c77ce47a01a4e05b6cc096ae42da7c8bf5ac5a93d4f21f147741252e17",
+        "motion": "RELEASE",
+        "endpoint_sha256": "af237a70b0888f80ccd926730d069fecb509db681cd6318c5850be5efa5373ad",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          32,
+          32
+        ],
+        "generations": 1,
+        "art": "V49_HOLD_INDEPENDENT_VISUAL_PENDING",
+        "seed": 2026114904,
+        "prompt_sha256": "9722342080008c987e9dae4fd244942f0064ecdf83e6b8c9f83f6a7bbe1ffab4",
+        "job_id": "53a80ef2-5be2-4815-b0d3-238667e23792",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "a676cad032de1c574367825e38d65e81e90d4d5fcc6e1bb60016f1f92d746cf8",
+        "bytes": 16237,
+        "archive": "176AVJxG7frVgIA5ctDfeGQ_rXn-OGG4Z",
+        "issue": 594,
+        "receipt": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/594#issuecomment-7247537940"
+      },
+      "WOOD_S2_RELEASE": {
+        "source_sha256": "31ccf072b1c412a01b0ccd7a3d490bbd87b6f71248559f2f2609ffe87b1f40de",
+        "motion": "RELEASE",
+        "endpoint_sha256": "cbc4a3de327c657b417f26c82f90203ccc32a3c01ae3725ae0698cda22379f48",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          48,
+          48
+        ],
+        "generations": 1,
+        "art": "V49_HOLD_INDEPENDENT_VISUAL_PENDING",
+        "seed": 2026114905,
+        "prompt_sha256": "13f74fee722829ef8d67d8fca121b1aa853d8450f74e1e0d358b7ea1343eaff4",
+        "job_id": "c76a03c5-6499-44d5-8ea9-375ae0e19a45",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "f21e7df136cec8c3ac62afddc33681578c11e9d236bbb04430ea99797efe8a94",
+        "bytes": 30627,
+        "archive": "1HSQJXQvjg0Q4-nB0IEsEoryOXB0WvwbW",
+        "issue": 594,
+        "receipt": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/594#issuecomment-7247537940"
+      },
+      "WOOD_S3_RELEASE": {
+        "source_sha256": "e95f4ae019b6cc696543509a5c27ad00cee10eaab076362629211de96ab06f2d",
+        "motion": "RELEASE",
+        "endpoint_sha256": "2164ee1d7fdebc1c5423dd4fb1f680fb077da198e334d99614dc4c0f13625af1",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          64,
+          64
+        ],
+        "generations": 1,
+        "art": "V49_HOLD_INDEPENDENT_VISUAL_PENDING",
+        "seed": 2026114906,
+        "prompt_sha256": "b317918b499af5a30a8dfb763382a004bba0267e45ba0965a9a7bbcb7990ba81",
+        "job_id": "c93e7984-567f-4c59-8c3b-94b645846bf8",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "5d3c24ff83355f48efad2a654b64ddd10ae3952add9c4d780779abd29999ceef",
+        "bytes": 25070,
+        "archive": "1yTwFgU6qoEhilfHGl9EFL36QKG7i2bOz",
+        "issue": 594,
+        "receipt": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/594#issuecomment-7247537940"
+      }
+    },
+    "ownerApprovedNew": 0,
+    "noReplayIssues": [
+      593,
+      594
+    ],
+    "preflight": 591,
+    "negative": 592,
+    "pack": {
+      "id": "1wexpy-tRsEoJsNrBrvY6bR3ToUaiW3qc",
+      "sha256": "1a71aca3b4e959dbd6c01ee33429e85f68c40ed59da6e52689609a270ca58ad7",
+      "bytes": 356581
+    },
+    "guidePack": {
+      "id": "1uWNBFINejVUk_7u7u-UjnG_EyUx5Dl09",
+      "sha256": "69bdde827351b200441903a3c995855b9e20d85c63bce9caf44087c0fa24e410",
+      "bytes": 55112
+    },
+    "waterKOGuide": {
+      "id": "1mEbzokusVod6jO45R11olQie1gVB7t_c",
+      "sha256": "21acaf4cb60b8c45c22a160289919cd879e707cf3338f8dc3606ff6287fcfc99",
+      "bytes": 31724,
+      "status": "DERIVED_GUIDE_HOLD"
+    },
+    "woodSeams": [
+      {
+        "stage": 1,
+        "chargeToRelease": 0.021978,
+        "returnToIdle": 0.016713
+      },
+      {
+        "stage": 2,
+        "chargeToRelease": 0.06015,
+        "returnToIdle": 0.075402
+      },
+      {
+        "stage": 3,
+        "chargeToRelease": 0.032689,
+        "returnToIdle": 0.035115
+      }
+    ],
+    "woodWarnings": [
+      "S3 CHARGE F05 18 detached pixels and F06 2 detached pixels; visible white FX",
+      "S1/S2 paired gesture semantics still HOLD; not playback-approved"
+    ],
+    "pendingIssue": 595,
+    "remainingScopes": [
+      "water_release",
+      "moon_locomotion",
+      "moon_combat",
+      "moon_expression"
+    ]
   }
 }
