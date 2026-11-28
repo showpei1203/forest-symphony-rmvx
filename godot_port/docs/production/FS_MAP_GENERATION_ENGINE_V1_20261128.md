@@ -1,6 +1,11 @@
 # 綠曲 Forest Symphony｜通用地圖生成引擎 v1 研發契約
 日期 2026-11-28；T-C 專屬分支；OWNER 最新方向：先成熟通用技術與 Prompt，暫不追求十二圖數量。狀態 COMPILER_CANDIDATE / ART_PIPELINE_NOT_QUALIFIED。不是已成熟的量產系統。
 
+## 2026-11-28 — OWNER: ChatGPT 主創作，外部模型審查與反證
+使用者明示：FS 地圖美術與 Prompt 由 ChatGPT 主導；MausBot、Antigravity、Cherry 等其他模型主要審查 ChatGPT 的實際成果、Prompt 與問題，而不是接管主美術。此為 T-C 最新分工，覆蓋舊版「Flow 作為下一個主要生成入口」的優先順序，不影響其他專案工具調度。保留 D35/D37/D39 失敗與 D38B/D40 候選證據，不重播完全相同的失敗請求，不重裝工具。先讓審查者看明確版本的 Prompt、可分享的實際生成圖（只有模型已驗證能接收圖像且資料允許時）或精確的實測缺陷摘要；要求區分觀察、假說、可驗證的最小改動與可證偽條件。文字模型不得宣稱看過圖；不傳授權未明的 SAMPLE MAPS 原像素或憑證。ChatGPT 整合與選擇修改，負責下一張純 Ground 實際創作；在新的隔離創作上下文或其他可控的 ChatGPT 圖像生成路徑測試，不把工程報告與圖像指令混入；若仍無法取得獨立原畫，明示 HOLD，而非冒充成功。Ground 合格後鎖定尺寸/原點/SHA，依同藍圖生成完整透明 PAR，合成只做檢視；不反切、不假透明、不改成拼貼工廠。其他生成工具只作有限對照或技術備援，不接管美術方向。每次評審記錄實際模型、輸入版本、回覆、採納/拒絕原因與新圖證據；只看 Prompt 的審查不等於視覺驗收。先成熟迷宮、城鎮、室內通用技術，再量產 12 圖；逐圖 Godot 原生測試仍依使用者指示省略。此輪為使用者指示同步，沒有新圖或新模型派工；原 0/12 美術核准狀態不變。
+ 
+---
+
 ## 2026-11-28 continued: artwork-only payload V2 (candidate)
 Actual text-only MausBot research #480 completed, 36s, Gemini via Antigravity. Findings are hypotheses. D39 rejected status poster again; current-chat image tool not suitable for explicit isolated payload in observed attempts. New source `godot_port/tc_factory/biomes/fs_scene_image_payload_v2.mjs` commit c8bbe2609657137f909c16dad429b7d360886752, 18 final offline checks. Only `providerPayload.prompt` is submitted as artwork text; never send metadata envelope, job history, Handoff, status, example comparisons, or entire conversation. References handled separately only through a qualified provider. Ground prompt excludes raised object names; terrain cues depend on archetype; Complete PAR prompt still requires accepted source and true transparent PNG. These are unvalidated candidate prompts, not a mature image engine. Details in CURRENT_HANDOFF. No live provider proof of revised payload.
 
