@@ -35,12 +35,12 @@
   ],
   "totals": {
     "targetMonsters": 100,
-    "selectedIdentities": 15,
-    "unassigned": 85,
+    "selectedIdentities": 16,
+    "unassigned": 84,
     "plannedSlots": 1300,
     "existingBaselineSlots": 90,
     "missingBaselineSlots": 1210,
-    "missingWithinSelected": 105,
+    "missingWithinSelected": 118,
     "fullMotionSetsVerified": 0,
     "alternativeAttackClips": 11,
     "rawBaselineFrames": 783,
@@ -62,7 +62,7 @@
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
     "throughput": "Whole-family and cross-family batches, each provider wave max 3 initially, use proven paths. Prioritize filling distinct missing slots and new family identities over marginal cosmetic revisions, cap retries, maintain two parallel planning lanes but no unattended paid dispatch.",
-    "next": "Inspect #511 moon M1 static batch first, no replay. Continue V43 SKILL, STUN, TAUNT fixed waves; KO guide lane stays separate.",
+    "next": "Continue fixed V43 SKILL/STUN/TAUNT. S1 moon selected candidate; S2/S3 HOLD. KO key guide candidates are not provider motion slots.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
     "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types."
   },
@@ -450,10 +450,10 @@
     },
     {
       "slot": 16,
-      "identity": null,
-      "family": null,
-      "sourceArchive": null,
-      "identityStatus": "UNASSIGNED",
+      "identity": "SHJ_MOON_001/S1",
+      "family": "月狐",
+      "sourceArchive": "133KQ957_Y_mxbqUYJ6FcumVJ7G-BNd8G",
+      "identityStatus": "SELECTED_CANDIDATE_PENDING_OWNER_ART",
       "motions": {
         "idle": "MISSING",
         "walk": "MISSING",
@@ -469,7 +469,8 @@
         "charge": "MISSING",
         "release": "MISSING"
       },
-      "complete": false
+      "complete": false,
+      "sourceSha256": "91e33ac9c8f8d33b86faaf841a46add2777f7b20a1644f390ed328a58e3014a1"
     },
     {
       "slot": 17,
@@ -2505,7 +2506,19 @@
     },
     "moon": {
       "issue": 511,
-      "status": "SUBMITTED_NOT_VERIFIED"
+      "run": 46152282637,
+      "archive": "133KQ957_Y_mxbqUYJ6FcumVJ7G-BNd8G",
+      "status": "COMPLETE_REVIEWED",
+      "providerStatics": 3,
+      "providerReportedGenerations": 3,
+      "selected": 1,
+      "hold": 2
+    },
+    "koKeys": {
+      "archive": "1DB9KIGQofRe7eeETEYRrl4Ti1w9pcZ9O",
+      "earthCandidateKeys": 3,
+      "otherHold": 6,
+      "motionSlotsAdded": 0
     }
   }
 }
