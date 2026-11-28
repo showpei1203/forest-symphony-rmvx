@@ -38,18 +38,21 @@
     "selectedIdentities": 15,
     "unassigned": 85,
     "plannedSlots": 1300,
-    "existingBaselineSlots": 45,
-    "missingBaselineSlots": 1255,
-    "missingWithinSelected": 150,
+    "existingBaselineSlots": 54,
+    "missingBaselineSlots": 1246,
+    "missingWithinSelected": 141,
     "fullMotionSetsVerified": 0,
     "alternativeAttackClips": 11,
-    "rawBaselineFrames": 405,
-    "alternateRawFrames": 99
+    "rawBaselineFrames": 486,
+    "alternateRawFrames": 99,
+    "latestL8Holds": 3,
+    "latestL8Keep": 5,
+    "latestL8Review": 1
   },
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
     "throughput": "Whole-family and cross-family batches, each provider wave max 3 initially, use proven paths. Prioritize filling distinct missing slots and new family identities over marginal cosmetic revisions, cap retries, maintain two parallel planning lanes but no unattended paid dispatch.",
-    "next": "Generate HURT/KO/GUARD for existing families, then remaining motions; add next families once standard complete-set pipeline validated, do not block all new identities on isolated HOLD. Record complete sets per monster and missing slots per action each turn.",
+    "next": "L9 distinct KO terminal pose batch #478, only GET/retrieve already submitted jobs; validate KO then derive REVIVE from exact frame order if reasonable. Continue HURT/KO/GUARD other families; no replay.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
     "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types."
   },
@@ -65,17 +68,18 @@
         "walk": "OWNER_ACCEPTED",
         "run": "MISSING",
         "attack": "OWNER_ACCEPTED",
-        "hurt": "MISSING",
-        "ko": "MISSING",
+        "hurt": "L8_KEEP_CANDIDATE",
+        "ko": "L8_HOLD_NOT_COLLAPSED",
         "revive": "MISSING",
-        "guard": "MISSING",
+        "guard": "L8_KEEP_CANDIDATE",
         "skill": "MISSING",
         "stun": "MISSING",
         "taunt": "MISSING",
         "charge": "MISSING",
         "release": "MISSING"
       },
-      "complete": false
+      "complete": false,
+      "defenseArchive": "1JFbHDVijpl7rt9UbeWLqDeF6Xuv3AAmL"
     },
     {
       "slot": 2,
@@ -88,17 +92,18 @@
         "walk": "OWNER_ACCEPTED",
         "run": "MISSING",
         "attack": "OWNER_ACCEPTED",
-        "hurt": "MISSING",
-        "ko": "MISSING",
+        "hurt": "L8_KEEP_CANDIDATE",
+        "ko": "L8_HOLD_NOT_COLLAPSED",
         "revive": "MISSING",
-        "guard": "MISSING",
+        "guard": "L8_KEEP_CANDIDATE",
         "skill": "MISSING",
         "stun": "MISSING",
         "taunt": "MISSING",
         "charge": "MISSING",
         "release": "MISSING"
       },
-      "complete": false
+      "complete": false,
+      "defenseArchive": "1JFbHDVijpl7rt9UbeWLqDeF6Xuv3AAmL"
     },
     {
       "slot": 3,
@@ -111,17 +116,18 @@
         "walk": "OWNER_ACCEPTED",
         "run": "MISSING",
         "attack": "OWNER_ACCEPTED",
-        "hurt": "MISSING",
-        "ko": "MISSING",
+        "hurt": "L8_REVIEW_WEAK_RECOIL",
+        "ko": "L8_HOLD_NOT_COLLAPSED",
         "revive": "MISSING",
-        "guard": "MISSING",
+        "guard": "L8_KEEP_CANDIDATE",
         "skill": "MISSING",
         "stun": "MISSING",
         "taunt": "MISSING",
         "charge": "MISSING",
         "release": "MISSING"
       },
-      "complete": false
+      "complete": false,
+      "defenseArchive": "1JFbHDVijpl7rt9UbeWLqDeF6Xuv3AAmL"
     },
     {
       "slot": 4,
@@ -2354,5 +2360,20 @@
       },
       "complete": false
     }
-  ]
+  ],
+  "latestL8": {
+    "archive": "1JFbHDVijpl7rt9UbeWLqDeF6Xuv3AAmL",
+    "sha256": "5768b4a749d6aa13460fd32510ea09239af9627e734c7d113fb39f8d7b18b501",
+    "frames": 81,
+    "clips": 9,
+    "issues": [
+      474,
+      475,
+      476
+    ],
+    "newGenerations": 9,
+    "ko": "HOLD_NOT_COLLAPSED",
+    "l9Issue": 478,
+    "l9Status": "JOB_IDS_PRESENT_NOT_YET_VERIFIED_FRAMES"
+  }
 }
