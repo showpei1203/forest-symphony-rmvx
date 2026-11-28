@@ -1,0 +1,135 @@
+{
+  "status": "SHADOW_ONLY",
+  "method": "full-pixel mask IoU with translation alignment; no clipping or wrap; never art approval",
+  "source": "actual six reviewed V4.1 packs, isolated Python execution",
+  "threshold": "min aligned IoU >=0.90 and max Manhattan shift >=3",
+  "clips": [
+    {
+      "clip": "FIRE_S1_HURT",
+      "art": "REVIEW_WEAK_RECOIL",
+      "min_translation_aligned_iou": 0.92638,
+      "max_manhattan_shift": 4,
+      "warning": "TRANSLATION_DOMINANT_REVIEW"
+    },
+    {
+      "clip": "FIRE_S2_HURT",
+      "art": "KEEP_CANDIDATE",
+      "min_translation_aligned_iou": 0.8627,
+      "max_manhattan_shift": 3,
+      "warning": null
+    },
+    {
+      "clip": "FIRE_S3_HURT",
+      "art": "HOLD_EDGE_AND_SHAPE",
+      "min_translation_aligned_iou": 0.716524,
+      "max_manhattan_shift": 3,
+      "warning": null
+    },
+    {
+      "clip": "EARTH_S1_HURT",
+      "art": "REVIEW_WEAK_RECOIL",
+      "min_translation_aligned_iou": 0.872197,
+      "max_manhattan_shift": 0,
+      "warning": null
+    },
+    {
+      "clip": "EARTH_S2_HURT",
+      "art": "KEEP_CANDIDATE",
+      "min_translation_aligned_iou": 0.765677,
+      "max_manhattan_shift": 1,
+      "warning": null
+    },
+    {
+      "clip": "EARTH_S3_HURT",
+      "art": "KEEP_CANDIDATE",
+      "min_translation_aligned_iou": 0.864756,
+      "max_manhattan_shift": 4,
+      "warning": null
+    },
+    {
+      "clip": "WIND_S1_HURT",
+      "art": "KEEP_CANDIDATE",
+      "min_translation_aligned_iou": 0.414634,
+      "max_manhattan_shift": 3,
+      "warning": null
+    },
+    {
+      "clip": "WIND_S2_HURT",
+      "art": "REVIEW_WEAK_RECOIL",
+      "min_translation_aligned_iou": 0.472857,
+      "max_manhattan_shift": 3,
+      "warning": null
+    },
+    {
+      "clip": "WIND_S3_HURT",
+      "art": "HOLD_EDGE_AND_SHAPE",
+      "min_translation_aligned_iou": 0.369792,
+      "max_manhattan_shift": 10,
+      "warning": null
+    },
+    {
+      "clip": "FIRE_S1_GUARD",
+      "art": "REVIEW_WEAK_GUARD",
+      "min_translation_aligned_iou": 0.911854,
+      "max_manhattan_shift": 4,
+      "warning": "TRANSLATION_DOMINANT_REVIEW"
+    },
+    {
+      "clip": "FIRE_S2_GUARD",
+      "art": "REVIEW_WRONG_GUARD_POSTURE",
+      "min_translation_aligned_iou": 0.784394,
+      "max_manhattan_shift": 1,
+      "warning": null
+    },
+    {
+      "clip": "FIRE_S3_GUARD",
+      "art": "REVIEW_WRONG_GUARD_POSTURE",
+      "min_translation_aligned_iou": 0.768882,
+      "max_manhattan_shift": 3,
+      "warning": null
+    },
+    {
+      "clip": "EARTH_S1_GUARD",
+      "art": "KEEP_CANDIDATE",
+      "min_translation_aligned_iou": 0.813747,
+      "max_manhattan_shift": 2,
+      "warning": null
+    },
+    {
+      "clip": "EARTH_S2_GUARD",
+      "art": "REVIEW_WEAK_GUARD",
+      "min_translation_aligned_iou": 0.831906,
+      "max_manhattan_shift": 1,
+      "warning": null
+    },
+    {
+      "clip": "EARTH_S3_GUARD",
+      "art": "REVIEW_WEAK_GUARD",
+      "min_translation_aligned_iou": 0.89341,
+      "max_manhattan_shift": 2,
+      "warning": null
+    },
+    {
+      "clip": "WIND_S1_GUARD",
+      "art": "KEEP_CANDIDATE",
+      "min_translation_aligned_iou": 0.347368,
+      "max_manhattan_shift": 3,
+      "warning": null
+    },
+    {
+      "clip": "WIND_S2_GUARD",
+      "art": "REVIEW_WEAK_GUARD",
+      "min_translation_aligned_iou": 0.523538,
+      "max_manhattan_shift": 2,
+      "warning": null
+    },
+    {
+      "clip": "WIND_S3_GUARD",
+      "art": "HOLD_WING_SHAPE",
+      "min_translation_aligned_iou": 0.305976,
+      "max_manhattan_shift": 9,
+      "warning": null
+    }
+  ],
+  "limitations": "2 flagged known translation-dominant review; other 10 review/HOLD clips not flagged. This is a warning, not a classifier of all art failure."
+}
