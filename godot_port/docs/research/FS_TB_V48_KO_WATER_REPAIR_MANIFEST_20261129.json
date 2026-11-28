@@ -1,0 +1,148 @@
+{
+  "version": 48,
+  "scope": "Candidate-only, no owner art promotion, 7 units maximum, 3 new KO and 4 repairs. No automatic revive until verified terminal.",
+  "specs": [
+    {
+      "key": "EARTH_S1_KO",
+      "source": [
+        "FS_EARTH_E3_COMPLETE_ASSET_PACK.zip",
+        "4d447ba85a3efaf73b4dff23a4059add786a0e422d2fbb6278b77cc26bb5d7be",
+        "S1/identity.png",
+        "cb36815bcf71b6a23887068844cab4762d025a9644ee0f4d95311cd6164939bc",
+        [
+          32,
+          32
+        ],
+        "FS_V43_EARTH_S1_KO_KEY_V2.png",
+        "b17ffcb387abdaff01919d6479d28c514bd09bdba7525b878667ab8c4bc00492"
+      ],
+      "endArchive": [
+        "FS_V43_KO_KEY_CANDIDATES.zip",
+        "e3a938e2e754b6fc325812c1213264c12c08901931c5e3d0c9157621b882e4ab"
+      ],
+      "seed": 2026114801,
+      "prompt": "Same exact stone tortoise. One terminal collapse, legs buckle and shell lowers toward supplied exact end pose, head droops, eye closes only at the end. Rigid shell unchanged, keep head on same side and legs intact, no roll or bounce, no rise or recovery. Ground contact at end. Preserve original palette, native 32x32 canvas, transparent background. Body only, no added objects or effects.",
+      "kind": "MISSING_KO_GUIDE_TRIAL_OWNER_PENDING"
+    },
+    {
+      "key": "EARTH_S2_KO",
+      "source": [
+        "FS_EARTH_E3_COMPLETE_ASSET_PACK.zip",
+        "4d447ba85a3efaf73b4dff23a4059add786a0e422d2fbb6278b77cc26bb5d7be",
+        "S2/identity.png",
+        "20940b5ead18c7eafd937b9bc6c0b6a1e0b6331b5b6a8a74fdecbd43e5573254",
+        [
+          48,
+          48
+        ],
+        "FS_V43_EARTH_S2_KO_KEY_V2.png",
+        "2fcc573ee8d50f19bcf04a118b534f6239f8585ae3574e6ad60945cd4cbfbac4"
+      ],
+      "endArchive": [
+        "FS_V43_KO_KEY_CANDIDATES.zip",
+        "e3a938e2e754b6fc325812c1213264c12c08901931c5e3d0c9157621b882e4ab"
+      ],
+      "seed": 2026114802,
+      "prompt": "Same exact stone tortoise. One terminal collapse, legs buckle and shell lowers toward supplied exact end pose, head droops, eye closes only at the end. Rigid shell unchanged, keep head on same side and legs intact, no roll or bounce, no rise or recovery. Ground contact at end. Preserve original palette, native 48x48 canvas, transparent background. Body only, no added objects or effects.",
+      "kind": "MISSING_KO_GUIDE_TRIAL_OWNER_PENDING"
+    },
+    {
+      "key": "EARTH_S3_KO",
+      "source": [
+        "FS_EARTH_E3_COMPLETE_ASSET_PACK.zip",
+        "4d447ba85a3efaf73b4dff23a4059add786a0e422d2fbb6278b77cc26bb5d7be",
+        "S3/identity.png",
+        "179b895046ab8b9ec4706df8ad4470375d5e2fc39968329d80e48bde77134754",
+        [
+          64,
+          64
+        ],
+        "FS_V43_EARTH_S3_KO_KEY_V2.png",
+        "212532e20151a52332db23ecb5410ec50a54dda9a33f665049ce2fe43aac9e36"
+      ],
+      "endArchive": [
+        "FS_V43_KO_KEY_CANDIDATES.zip",
+        "e3a938e2e754b6fc325812c1213264c12c08901931c5e3d0c9157621b882e4ab"
+      ],
+      "seed": 2026114803,
+      "prompt": "Same exact stone tortoise. One terminal collapse, legs buckle and shell lowers toward supplied exact end pose, head droops, eye closes only at the end. Rigid shell unchanged, keep head on same side and legs intact, no roll or bounce, no rise or recovery. Ground contact at end. Preserve original palette, native 64x64 canvas, transparent background. Body only, no added objects or effects.",
+      "kind": "MISSING_KO_GUIDE_TRIAL_OWNER_PENDING"
+    },
+    {
+      "key": "WATER_S2_SKILL",
+      "source": [
+        "FS_WATER_W9_REVIEWED_ASSET_PACK.zip",
+        "2ef1046854133cb0a01986375f64b0592f7f67d0a91923a4fe1babc2dc6947ed",
+        "S2/identity.png",
+        "de59595a68e73b217cbbcd830e00a9cf9d9209deb61fc0c6f0154a8cb122d0f0",
+        [
+          64,
+          64
+        ],
+        "S2/identity.png",
+        "de59595a68e73b217cbbcd830e00a9cf9d9209deb61fc0c6f0154a8cb122d0f0"
+      ],
+      "endArchive": null,
+      "seed": 2026114804,
+      "prompt": "Same exact four-legged creature. Stationary deliberate ritual: plant all four paws, draw neck inward and raise chin, gently fan existing fins, hold, return. Closed mouth, no bite or attack lunge. Preserve head shape, eyes, horns, fins and tail. Original pigment colors only, no cyan glow, sparks, slash, aura, water, projectile, particles or visual FX. Same facing, native 64x64 canvas, transparent background. Body only, no added objects or effects.",
+      "kind": "REPAIR_TRIAL"
+    },
+    {
+      "key": "WATER_S3_SKILL",
+      "source": [
+        "FS_WATER_W9_REVIEWED_ASSET_PACK.zip",
+        "2ef1046854133cb0a01986375f64b0592f7f67d0a91923a4fe1babc2dc6947ed",
+        "S3/identity.png",
+        "96b99a49bd8f27d727d7dcdc2c5651117b06338d24d822b6c64256f4d00e7760",
+        [
+          48,
+          48
+        ],
+        "S3/identity.png",
+        "96b99a49bd8f27d727d7dcdc2c5651117b06338d24d822b6c64256f4d00e7760"
+      ],
+      "endArchive": null,
+      "seed": 2026114805,
+      "prompt": "Same exact four-legged creature. Stationary deliberate ritual: plant all four paws, draw neck inward and raise chin, gently fan existing fins, hold, return. Closed mouth, no bite or attack lunge. Preserve head shape, eyes, horns, fins and tail. Original pigment colors only, no cyan glow, sparks, slash, aura, water, projectile, particles or visual FX. Same facing, native 48x48 canvas, transparent background. Body only, no added objects or effects.",
+      "kind": "REPAIR_TRIAL"
+    },
+    {
+      "key": "WATER_S2_TAUNT",
+      "source": [
+        "FS_WATER_W9_REVIEWED_ASSET_PACK.zip",
+        "2ef1046854133cb0a01986375f64b0592f7f67d0a91923a4fe1babc2dc6947ed",
+        "S2/identity.png",
+        "de59595a68e73b217cbbcd830e00a9cf9d9209deb61fc0c6f0154a8cb122d0f0",
+        [
+          64,
+          64
+        ],
+        "S2/identity.png",
+        "de59595a68e73b217cbbcd830e00a9cf9d9209deb61fc0c6f0154a8cb122d0f0"
+      ],
+      "endArchive": null,
+      "seed": 2026114806,
+      "prompt": "Same exact four-legged creature. Stationary challenge: plant all four paws, lift chin and flare existing fins, one slow head nod, return. No rearing, no two-legged posture, no leap, no attack. Preserve head shape, eyes, horns, fins and tail. Original pigment colors only, no cyan glow, sparks, slash, aura, water, projectile, particles or visual FX. Same facing, native 64x64 canvas, transparent background. Body only, no added objects or effects.",
+      "kind": "REPAIR_TRIAL"
+    },
+    {
+      "key": "WATER_S3_TAUNT",
+      "source": [
+        "FS_WATER_W9_REVIEWED_ASSET_PACK.zip",
+        "2ef1046854133cb0a01986375f64b0592f7f67d0a91923a4fe1babc2dc6947ed",
+        "S3/identity.png",
+        "96b99a49bd8f27d727d7dcdc2c5651117b06338d24d822b6c64256f4d00e7760",
+        [
+          48,
+          48
+        ],
+        "S3/identity.png",
+        "96b99a49bd8f27d727d7dcdc2c5651117b06338d24d822b6c64256f4d00e7760"
+      ],
+      "endArchive": null,
+      "seed": 2026114807,
+      "prompt": "Same exact four-legged creature. Stationary challenge: plant all four paws, lift chin and flare existing fins, one slow head nod, return. No rearing, no two-legged posture, no leap, no attack. Preserve head shape, eyes, horns, fins and tail. Original pigment colors only, no cyan glow, sparks, slash, aura, water, projectile, particles or visual FX. Same facing, native 48x48 canvas, transparent background. Body only, no added objects or effects.",
+      "kind": "REPAIR_TRIAL"
+    }
+  ]
+}
