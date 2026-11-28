@@ -9,3 +9,6 @@ V4.1 planMissingV41 filters only exact MISSING, so existing HOLD/REVIEW never en
 
 ## V4.1 live fire feedback
 #497 actual 3 clips/27 raw frames. S1 primarily vertical translation despite rigid recoil prompt: REVIEW, consider distinct impact/recoil key only if repeated failure. S2 KEEP candidate, no new FX. S3 F04 right edge and pronounced shape change HOLD; native bbox margins tight, test guide/restrained pose rather than blindly retry. Palette distance heuristic misses historical localized water S2 muzzle FX; visual review mandatory. #496 exact malformed scope denied. Drive search missed exact filenames; root listing recovered IDs. #498 queued no verified provider charge, no replay.
+
+## V4.1 continued live batch feedback
+#498 EARTH HURT S1 weak neck recoil REVIEW; S2/S3 KEEP candidate. #499 WIND HURT S1 KEEP, S2 resembles flight REVIEW, S3 F02/F07 edge and large shape change HOLD. #500 FIRE GUARD three REVIEW (weak lowering / legs extend rather than brace), no major extra FX. Raw PNG integrity and alpha are insufficient to establish correct motion. For GUARD prioritize actual protective key pose with sustained hold segment, no generic idle-to-idle retry; for wind S3 constrain wing extents. No paid replay of consumed jobs. #503 queued/pending, no verified new charge. Three source-verified Drive packages and exact ledger update in current Handoff.
