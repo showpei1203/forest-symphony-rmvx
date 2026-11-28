@@ -1,0 +1,5 @@
+# C4 failure and disposition
+- #472 completed eight source-locked transitions; WIND_S2 HTTP429, exclusive reservation but no job ID; charge unknown. Do not replay. Use proven smaller batches for later candidates; rate limit cause not fully established.
+- Eight archive pins, job/reservation and raw provider bytes matched, 72 native RGBA original frames, all 9 distinct per clip. End mask IoU .99404–1.0; not pixel exact. Source start EARTH_S2 decoded pixel-equal but different PNG bytes.
+- WATER_S3 F04/F06 and FIRE_S3 F06 edge touch; possible clipping not certified absent. EARTH_S3 F06/F07 white baked FX. Full clips remain review/hold. Separate safe-selection previews omit flagged frames, retain original PNGs and original total duration, 13/15/13 playback slots. No invented frame or automatic art release.
+- Five KEEP candidates, three raw clips review/HOLD, one generation HOLD. Owner approval pending. C4 final Drive exact SHA/CRC verified; no BOT or Godot or production merge. Preserve wood L7, C3 and all baseline motion assets.
