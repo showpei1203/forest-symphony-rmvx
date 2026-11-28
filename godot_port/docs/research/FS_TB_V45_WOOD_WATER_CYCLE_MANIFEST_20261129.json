@@ -1,0 +1,622 @@
+{
+  "version": "4.5",
+  "sourceLedgerBlob": "8b3c87a56783651ee0a4522a9f344702d5d31140",
+  "rulesBlob": "8f8a83d59c552def7fcb289745c655d4e5cdbc51",
+  "sourceArchives": {
+    "WOOD_S1": [
+      "FS_WOOD_L6_ASSET_PACK.zip",
+      "5ffbb8d1b30bf47a139c19d0436323658d7d99045507c59f76ab5465e6e2c4f7",
+      "S1/identity.png",
+      "af237a70b0888f80ccd926730d069fecb509db681cd6318c5850be5efa5373ad",
+      [
+        32,
+        32
+      ]
+    ],
+    "WOOD_S2": [
+      "FS_WOOD_L6_ASSET_PACK.zip",
+      "5ffbb8d1b30bf47a139c19d0436323658d7d99045507c59f76ab5465e6e2c4f7",
+      "S2/identity.png",
+      "cbc4a3de327c657b417f26c82f90203ccc32a3c01ae3725ae0698cda22379f48",
+      [
+        48,
+        48
+      ]
+    ],
+    "WOOD_S3": [
+      "FS_WOOD_L6_ASSET_PACK.zip",
+      "5ffbb8d1b30bf47a139c19d0436323658d7d99045507c59f76ab5465e6e2c4f7",
+      "S3/identity.png",
+      "2164ee1d7fdebc1c5423dd4fb1f680fb077da198e334d99614dc4c0f13625af1",
+      [
+        64,
+        64
+      ]
+    ],
+    "WATER_S1": [
+      "FS_WATER_W9_REVIEWED_ASSET_PACK.zip",
+      "2ef1046854133cb0a01986375f64b0592f7f67d0a91923a4fe1babc2dc6947ed",
+      "S1/identity.png",
+      "dd5edc42c2a526493fa49a722d6dc733cb8039b470ae2fd85ee1ab9acac7138f",
+      [
+        32,
+        40
+      ]
+    ],
+    "WATER_S2": [
+      "FS_WATER_W9_REVIEWED_ASSET_PACK.zip",
+      "2ef1046854133cb0a01986375f64b0592f7f67d0a91923a4fe1babc2dc6947ed",
+      "S2/identity.png",
+      "de59595a68e73b217cbbcd830e00a9cf9d9209deb61fc0c6f0154a8cb122d0f0",
+      [
+        64,
+        64
+      ]
+    ],
+    "WATER_S3": [
+      "FS_WATER_W9_REVIEWED_ASSET_PACK.zip",
+      "2ef1046854133cb0a01986375f64b0592f7f67d0a91923a4fe1babc2dc6947ed",
+      "S3/identity.png",
+      "96b99a49bd8f27d727d7dcdc2c5651117b06338d24d822b6c64256f4d00e7760",
+      [
+        48,
+        48
+      ]
+    ]
+  },
+  "specs": [
+    {
+      "key": "WOOD_S1_RUN",
+      "id": "SHJ_WOOD_LIGHTNING_001/S1",
+      "action": "run",
+      "seed": 2026114501,
+      "prompt": "Same exact sprite. Keep crest, beak, exactly two wings and two talons. Quick talon bounds with forward lean and partially tucked wings; no takeoff. Clearly show alternating grounded steps, extension and recovery in a complete fast gait; no whole-body sliding or rigid bob; never fly. Keep original eye and pupil anchored to skull, head clearly readable in every frame; no extra eyes, no eye flicker, no palette drift. Small agile motion. Preserve exact facing, 32x32 fixed canvas, no edge clipping, return to neutral. Transparent background. Body only, no added objects or effects.",
+      "profile": "avian_ground",
+      "sourceSha": "af237a70b0888f80ccd926730d069fecb509db681cd6318c5850be5efa5373ad",
+      "archiveSha": "5ffbb8d1b30bf47a139c19d0436323658d7d99045507c59f76ab5465e6e2c4f7",
+      "archiveId": "1B_S7qNqqUJ_PALjc3JKjxFb75n--BfW4",
+      "member": "S1/identity.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "displaySize": [
+        15,
+        20
+      ],
+      "sourceState": "SELECTED_CANDIDATE_OR_APPROVED_SEPARATE",
+      "requiresIndependentVisual": true,
+      "dispatch": "FIXED_SCOPE_CANDIDATE"
+    },
+    {
+      "key": "WOOD_S1_SKILL",
+      "id": "SHJ_WOOD_LIGHTNING_001/S1",
+      "action": "skill",
+      "seed": 2026114502,
+      "prompt": "Same exact sprite. Keep crest, beak, exactly two wings and two talons. Raise crest and fan wing quills in a distinct ritual casting gesture. Distinct intentional casting posture: prepare, open or raise existing anatomical feature, hold briefly, settle. No visible magic, no gait or attack. Keep original eye and pupil anchored to skull, head clearly readable in every frame; no extra eyes, no eye flicker, no palette drift. Small agile motion. Preserve exact facing, 32x32 fixed canvas, no edge clipping, return to neutral. Transparent background. Body only, no added objects or effects.",
+      "profile": "avian_ground",
+      "sourceSha": "af237a70b0888f80ccd926730d069fecb509db681cd6318c5850be5efa5373ad",
+      "archiveSha": "5ffbb8d1b30bf47a139c19d0436323658d7d99045507c59f76ab5465e6e2c4f7",
+      "archiveId": "1B_S7qNqqUJ_PALjc3JKjxFb75n--BfW4",
+      "member": "S1/identity.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "displaySize": [
+        15,
+        20
+      ],
+      "sourceState": "SELECTED_CANDIDATE_OR_APPROVED_SEPARATE",
+      "requiresIndependentVisual": true,
+      "dispatch": "FIXED_SCOPE_CANDIDATE"
+    },
+    {
+      "key": "WOOD_S1_STUN",
+      "id": "SHJ_WOOD_LIGHTNING_001/S1",
+      "action": "stun",
+      "seed": 2026114503,
+      "prompt": "Same exact sprite. Keep crest, beak, exactly two wings and two talons. Unsteady head wobble, wing counterbalance, feet remain in place. Stationary imbalance: irregular head tilt and wobble, supporting feet regain balance, recover. Not travel, attack, taunt, or KO. Keep original eye and pupil anchored to skull, head clearly readable in every frame; no extra eyes, no eye flicker, no palette drift. Small agile motion. Preserve exact facing, 32x32 fixed canvas, no edge clipping, return to neutral. Transparent background. Body only, no added objects or effects.",
+      "profile": "avian_ground",
+      "sourceSha": "af237a70b0888f80ccd926730d069fecb509db681cd6318c5850be5efa5373ad",
+      "archiveSha": "5ffbb8d1b30bf47a139c19d0436323658d7d99045507c59f76ab5465e6e2c4f7",
+      "archiveId": "1B_S7qNqqUJ_PALjc3JKjxFb75n--BfW4",
+      "member": "S1/identity.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "displaySize": [
+        15,
+        20
+      ],
+      "sourceState": "SELECTED_CANDIDATE_OR_APPROVED_SEPARATE",
+      "requiresIndependentVisual": true,
+      "dispatch": "FIXED_SCOPE_CANDIDATE"
+    },
+    {
+      "key": "WOOD_S1_TAUNT",
+      "id": "SHJ_WOOD_LIGHTNING_001/S1",
+      "action": "taunt",
+      "seed": 2026114504,
+      "prompt": "Same exact sprite. Keep crest, beak, exactly two wings and two talons. Puff chest, flare crest and flick wings in challenge. Stationary challenge: lift chest or muzzle, show crest or fins, single expressive stamp, return. Not repetitive travel, attack, or stun. Keep original eye and pupil anchored to skull, head clearly readable in every frame; no extra eyes, no eye flicker, no palette drift. Small agile motion. Preserve exact facing, 32x32 fixed canvas, no edge clipping, return to neutral. Transparent background. Body only, no added objects or effects.",
+      "profile": "avian_ground",
+      "sourceSha": "af237a70b0888f80ccd926730d069fecb509db681cd6318c5850be5efa5373ad",
+      "archiveSha": "5ffbb8d1b30bf47a139c19d0436323658d7d99045507c59f76ab5465e6e2c4f7",
+      "archiveId": "1B_S7qNqqUJ_PALjc3JKjxFb75n--BfW4",
+      "member": "S1/identity.png",
+      "canvas": [
+        32,
+        32
+      ],
+      "displaySize": [
+        15,
+        20
+      ],
+      "sourceState": "SELECTED_CANDIDATE_OR_APPROVED_SEPARATE",
+      "requiresIndependentVisual": true,
+      "dispatch": "FIXED_SCOPE_CANDIDATE"
+    },
+    {
+      "key": "WOOD_S2_RUN",
+      "id": "SHJ_WOOD_LIGHTNING_001/S2",
+      "action": "run",
+      "seed": 2026114505,
+      "prompt": "Same exact sprite. Keep crest, beak, exactly two wings and two talons. Quick talon bounds with forward lean and partially tucked wings; no takeoff. Clearly show alternating grounded steps, extension and recovery in a complete fast gait; no whole-body sliding or rigid bob; never fly. Keep original eye and pupil anchored to skull, head clearly readable in every frame; no extra eyes, no eye flicker, no palette drift. Controlled intermediate motion. Preserve exact facing, 48x48 fixed canvas, no edge clipping, return to neutral. Transparent background. Body only, no added objects or effects.",
+      "profile": "avian_ground",
+      "sourceSha": "cbc4a3de327c657b417f26c82f90203ccc32a3c01ae3725ae0698cda22379f48",
+      "archiveSha": "5ffbb8d1b30bf47a139c19d0436323658d7d99045507c59f76ab5465e6e2c4f7",
+      "archiveId": "1B_S7qNqqUJ_PALjc3JKjxFb75n--BfW4",
+      "member": "S2/identity.png",
+      "canvas": [
+        48,
+        48
+      ],
+      "displaySize": [
+        24,
+        34
+      ],
+      "sourceState": "SELECTED_CANDIDATE_OR_APPROVED_SEPARATE",
+      "requiresIndependentVisual": true,
+      "dispatch": "FIXED_SCOPE_CANDIDATE"
+    },
+    {
+      "key": "WOOD_S2_SKILL",
+      "id": "SHJ_WOOD_LIGHTNING_001/S2",
+      "action": "skill",
+      "seed": 2026114506,
+      "prompt": "Same exact sprite. Keep crest, beak, exactly two wings and two talons. Raise crest and fan wing quills in a distinct ritual casting gesture. Distinct intentional casting posture: prepare, open or raise existing anatomical feature, hold briefly, settle. No visible magic, no gait or attack. Keep original eye and pupil anchored to skull, head clearly readable in every frame; no extra eyes, no eye flicker, no palette drift. Controlled intermediate motion. Preserve exact facing, 48x48 fixed canvas, no edge clipping, return to neutral. Transparent background. Body only, no added objects or effects.",
+      "profile": "avian_ground",
+      "sourceSha": "cbc4a3de327c657b417f26c82f90203ccc32a3c01ae3725ae0698cda22379f48",
+      "archiveSha": "5ffbb8d1b30bf47a139c19d0436323658d7d99045507c59f76ab5465e6e2c4f7",
+      "archiveId": "1B_S7qNqqUJ_PALjc3JKjxFb75n--BfW4",
+      "member": "S2/identity.png",
+      "canvas": [
+        48,
+        48
+      ],
+      "displaySize": [
+        24,
+        34
+      ],
+      "sourceState": "SELECTED_CANDIDATE_OR_APPROVED_SEPARATE",
+      "requiresIndependentVisual": true,
+      "dispatch": "FIXED_SCOPE_CANDIDATE"
+    },
+    {
+      "key": "WOOD_S2_STUN",
+      "id": "SHJ_WOOD_LIGHTNING_001/S2",
+      "action": "stun",
+      "seed": 2026114507,
+      "prompt": "Same exact sprite. Keep crest, beak, exactly two wings and two talons. Unsteady head wobble, wing counterbalance, feet remain in place. Stationary imbalance: irregular head tilt and wobble, supporting feet regain balance, recover. Not travel, attack, taunt, or KO. Keep original eye and pupil anchored to skull, head clearly readable in every frame; no extra eyes, no eye flicker, no palette drift. Controlled intermediate motion. Preserve exact facing, 48x48 fixed canvas, no edge clipping, return to neutral. Transparent background. Body only, no added objects or effects.",
+      "profile": "avian_ground",
+      "sourceSha": "cbc4a3de327c657b417f26c82f90203ccc32a3c01ae3725ae0698cda22379f48",
+      "archiveSha": "5ffbb8d1b30bf47a139c19d0436323658d7d99045507c59f76ab5465e6e2c4f7",
+      "archiveId": "1B_S7qNqqUJ_PALjc3JKjxFb75n--BfW4",
+      "member": "S2/identity.png",
+      "canvas": [
+        48,
+        48
+      ],
+      "displaySize": [
+        24,
+        34
+      ],
+      "sourceState": "SELECTED_CANDIDATE_OR_APPROVED_SEPARATE",
+      "requiresIndependentVisual": true,
+      "dispatch": "FIXED_SCOPE_CANDIDATE"
+    },
+    {
+      "key": "WOOD_S2_TAUNT",
+      "id": "SHJ_WOOD_LIGHTNING_001/S2",
+      "action": "taunt",
+      "seed": 2026114508,
+      "prompt": "Same exact sprite. Keep crest, beak, exactly two wings and two talons. Puff chest, flare crest and flick wings in challenge. Stationary challenge: lift chest or muzzle, show crest or fins, single expressive stamp, return. Not repetitive travel, attack, or stun. Keep original eye and pupil anchored to skull, head clearly readable in every frame; no extra eyes, no eye flicker, no palette drift. Controlled intermediate motion. Preserve exact facing, 48x48 fixed canvas, no edge clipping, return to neutral. Transparent background. Body only, no added objects or effects.",
+      "profile": "avian_ground",
+      "sourceSha": "cbc4a3de327c657b417f26c82f90203ccc32a3c01ae3725ae0698cda22379f48",
+      "archiveSha": "5ffbb8d1b30bf47a139c19d0436323658d7d99045507c59f76ab5465e6e2c4f7",
+      "archiveId": "1B_S7qNqqUJ_PALjc3JKjxFb75n--BfW4",
+      "member": "S2/identity.png",
+      "canvas": [
+        48,
+        48
+      ],
+      "displaySize": [
+        24,
+        34
+      ],
+      "sourceState": "SELECTED_CANDIDATE_OR_APPROVED_SEPARATE",
+      "requiresIndependentVisual": true,
+      "dispatch": "FIXED_SCOPE_CANDIDATE"
+    },
+    {
+      "key": "WOOD_S3_RUN",
+      "id": "SHJ_WOOD_LIGHTNING_001/S3",
+      "action": "run",
+      "seed": 2026114509,
+      "prompt": "Same exact sprite. Keep crest, beak, exactly two wings and two talons. Quick talon bounds with forward lean and partially tucked wings; no takeoff. Clearly show alternating grounded steps, extension and recovery in a complete fast gait; no whole-body sliding or rigid bob; never fly. Keep original eye and pupil anchored to skull, head clearly readable in every frame; no extra eyes, no eye flicker, no palette drift. Mature clear movement with stable body proportions. Preserve exact facing, 64x64 fixed canvas, no edge clipping, return to neutral. Transparent background. Body only, no added objects or effects.",
+      "profile": "avian_ground",
+      "sourceSha": "2164ee1d7fdebc1c5423dd4fb1f680fb077da198e334d99614dc4c0f13625af1",
+      "archiveSha": "5ffbb8d1b30bf47a139c19d0436323658d7d99045507c59f76ab5465e6e2c4f7",
+      "archiveId": "1B_S7qNqqUJ_PALjc3JKjxFb75n--BfW4",
+      "member": "S3/identity.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "displaySize": [
+        38,
+        50
+      ],
+      "sourceState": "SELECTED_CANDIDATE_OR_APPROVED_SEPARATE",
+      "requiresIndependentVisual": true,
+      "dispatch": "FIXED_SCOPE_CANDIDATE"
+    },
+    {
+      "key": "WOOD_S3_SKILL",
+      "id": "SHJ_WOOD_LIGHTNING_001/S3",
+      "action": "skill",
+      "seed": 2026114510,
+      "prompt": "Same exact sprite. Keep crest, beak, exactly two wings and two talons. Raise crest and fan wing quills in a distinct ritual casting gesture. Distinct intentional casting posture: prepare, open or raise existing anatomical feature, hold briefly, settle. No visible magic, no gait or attack. Keep original eye and pupil anchored to skull, head clearly readable in every frame; no extra eyes, no eye flicker, no palette drift. Mature clear movement with stable body proportions. Preserve exact facing, 64x64 fixed canvas, no edge clipping, return to neutral. Transparent background. Body only, no added objects or effects.",
+      "profile": "avian_ground",
+      "sourceSha": "2164ee1d7fdebc1c5423dd4fb1f680fb077da198e334d99614dc4c0f13625af1",
+      "archiveSha": "5ffbb8d1b30bf47a139c19d0436323658d7d99045507c59f76ab5465e6e2c4f7",
+      "archiveId": "1B_S7qNqqUJ_PALjc3JKjxFb75n--BfW4",
+      "member": "S3/identity.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "displaySize": [
+        38,
+        50
+      ],
+      "sourceState": "SELECTED_CANDIDATE_OR_APPROVED_SEPARATE",
+      "requiresIndependentVisual": true,
+      "dispatch": "FIXED_SCOPE_CANDIDATE"
+    },
+    {
+      "key": "WOOD_S3_STUN",
+      "id": "SHJ_WOOD_LIGHTNING_001/S3",
+      "action": "stun",
+      "seed": 2026114511,
+      "prompt": "Same exact sprite. Keep crest, beak, exactly two wings and two talons. Unsteady head wobble, wing counterbalance, feet remain in place. Stationary imbalance: irregular head tilt and wobble, supporting feet regain balance, recover. Not travel, attack, taunt, or KO. Keep original eye and pupil anchored to skull, head clearly readable in every frame; no extra eyes, no eye flicker, no palette drift. Mature clear movement with stable body proportions. Preserve exact facing, 64x64 fixed canvas, no edge clipping, return to neutral. Transparent background. Body only, no added objects or effects.",
+      "profile": "avian_ground",
+      "sourceSha": "2164ee1d7fdebc1c5423dd4fb1f680fb077da198e334d99614dc4c0f13625af1",
+      "archiveSha": "5ffbb8d1b30bf47a139c19d0436323658d7d99045507c59f76ab5465e6e2c4f7",
+      "archiveId": "1B_S7qNqqUJ_PALjc3JKjxFb75n--BfW4",
+      "member": "S3/identity.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "displaySize": [
+        38,
+        50
+      ],
+      "sourceState": "SELECTED_CANDIDATE_OR_APPROVED_SEPARATE",
+      "requiresIndependentVisual": true,
+      "dispatch": "FIXED_SCOPE_CANDIDATE"
+    },
+    {
+      "key": "WOOD_S3_TAUNT",
+      "id": "SHJ_WOOD_LIGHTNING_001/S3",
+      "action": "taunt",
+      "seed": 2026114512,
+      "prompt": "Same exact sprite. Keep crest, beak, exactly two wings and two talons. Puff chest, flare crest and flick wings in challenge. Stationary challenge: lift chest or muzzle, show crest or fins, single expressive stamp, return. Not repetitive travel, attack, or stun. Keep original eye and pupil anchored to skull, head clearly readable in every frame; no extra eyes, no eye flicker, no palette drift. Mature clear movement with stable body proportions. Preserve exact facing, 64x64 fixed canvas, no edge clipping, return to neutral. Transparent background. Body only, no added objects or effects.",
+      "profile": "avian_ground",
+      "sourceSha": "2164ee1d7fdebc1c5423dd4fb1f680fb077da198e334d99614dc4c0f13625af1",
+      "archiveSha": "5ffbb8d1b30bf47a139c19d0436323658d7d99045507c59f76ab5465e6e2c4f7",
+      "archiveId": "1B_S7qNqqUJ_PALjc3JKjxFb75n--BfW4",
+      "member": "S3/identity.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "displaySize": [
+        38,
+        50
+      ],
+      "sourceState": "SELECTED_CANDIDATE_OR_APPROVED_SEPARATE",
+      "requiresIndependentVisual": true,
+      "dispatch": "FIXED_SCOPE_CANDIDATE"
+    },
+    {
+      "key": "WATER_S1_RUN",
+      "id": "SHJ_WATER_001/S1",
+      "action": "run",
+      "seed": 2026114513,
+      "prompt": "Same exact sprite. Keep two hind legs, existing small forelimbs, horns, fins and tail. Fast springing hind-leg steps, body pitches forward, tail trails. Clearly show alternating grounded steps, extension and recovery in a complete fast gait; no whole-body sliding or rigid bob; never fly. Keep original eye and pupil anchored to skull, head clearly readable in every frame; no extra eyes, no eye flicker, no palette drift. Small agile motion. Preserve exact facing, 32x40 fixed canvas, no edge clipping, return to neutral. Transparent background. Body only, no added objects or effects.",
+      "profile": "biped_reptile",
+      "sourceSha": "dd5edc42c2a526493fa49a722d6dc733cb8039b470ae2fd85ee1ab9acac7138f",
+      "archiveSha": "2ef1046854133cb0a01986375f64b0592f7f67d0a91923a4fe1babc2dc6947ed",
+      "archiveId": "1xORwf6Vbig94TPifHumwRT-4KsQAQUdS",
+      "member": "S1/identity.png",
+      "canvas": [
+        32,
+        40
+      ],
+      "displaySize": [
+        17,
+        24
+      ],
+      "sourceState": "SELECTED_CANDIDATE_OR_APPROVED_SEPARATE",
+      "requiresIndependentVisual": true,
+      "dispatch": "FIXED_SCOPE_CANDIDATE"
+    },
+    {
+      "key": "WATER_S1_SKILL",
+      "id": "SHJ_WATER_001/S1",
+      "action": "skill",
+      "seed": 2026114514,
+      "prompt": "Same exact sprite. Keep two hind legs, existing small forelimbs, horns, fins and tail. Lift muzzle and tilt head in a focused casting gesture, forelimbs open slightly. Distinct intentional casting posture: prepare, open or raise existing anatomical feature, hold briefly, settle. No visible magic, no gait or attack. Keep original eye and pupil anchored to skull, head clearly readable in every frame; no extra eyes, no eye flicker, no palette drift. Small agile motion. Preserve exact facing, 32x40 fixed canvas, no edge clipping, return to neutral. Transparent background. Body only, no added objects or effects.",
+      "profile": "biped_reptile",
+      "sourceSha": "dd5edc42c2a526493fa49a722d6dc733cb8039b470ae2fd85ee1ab9acac7138f",
+      "archiveSha": "2ef1046854133cb0a01986375f64b0592f7f67d0a91923a4fe1babc2dc6947ed",
+      "archiveId": "1xORwf6Vbig94TPifHumwRT-4KsQAQUdS",
+      "member": "S1/identity.png",
+      "canvas": [
+        32,
+        40
+      ],
+      "displaySize": [
+        17,
+        24
+      ],
+      "sourceState": "SELECTED_CANDIDATE_OR_APPROVED_SEPARATE",
+      "requiresIndependentVisual": true,
+      "dispatch": "FIXED_SCOPE_CANDIDATE"
+    },
+    {
+      "key": "WATER_S1_STUN",
+      "id": "SHJ_WATER_001/S1",
+      "action": "stun",
+      "seed": 2026114515,
+      "prompt": "Same exact sprite. Keep two hind legs, existing small forelimbs, horns, fins and tail. Unsteady head and torso wobble, tail catches balance. Stationary imbalance: irregular head tilt and wobble, supporting feet regain balance, recover. Not travel, attack, taunt, or KO. Keep original eye and pupil anchored to skull, head clearly readable in every frame; no extra eyes, no eye flicker, no palette drift. Small agile motion. Preserve exact facing, 32x40 fixed canvas, no edge clipping, return to neutral. Transparent background. Body only, no added objects or effects.",
+      "profile": "biped_reptile",
+      "sourceSha": "dd5edc42c2a526493fa49a722d6dc733cb8039b470ae2fd85ee1ab9acac7138f",
+      "archiveSha": "2ef1046854133cb0a01986375f64b0592f7f67d0a91923a4fe1babc2dc6947ed",
+      "archiveId": "1xORwf6Vbig94TPifHumwRT-4KsQAQUdS",
+      "member": "S1/identity.png",
+      "canvas": [
+        32,
+        40
+      ],
+      "displaySize": [
+        17,
+        24
+      ],
+      "sourceState": "SELECTED_CANDIDATE_OR_APPROVED_SEPARATE",
+      "requiresIndependentVisual": true,
+      "dispatch": "FIXED_SCOPE_CANDIDATE"
+    },
+    {
+      "key": "WATER_S1_TAUNT",
+      "id": "SHJ_WATER_001/S1",
+      "action": "taunt",
+      "seed": 2026114516,
+      "prompt": "Same exact sprite. Keep two hind legs, existing small forelimbs, horns, fins and tail. Lift chin, flare existing fins and stamp one hind foot. Stationary challenge: lift chest or muzzle, show crest or fins, single expressive stamp, return. Not repetitive travel, attack, or stun. Keep original eye and pupil anchored to skull, head clearly readable in every frame; no extra eyes, no eye flicker, no palette drift. Small agile motion. Preserve exact facing, 32x40 fixed canvas, no edge clipping, return to neutral. Transparent background. Body only, no added objects or effects.",
+      "profile": "biped_reptile",
+      "sourceSha": "dd5edc42c2a526493fa49a722d6dc733cb8039b470ae2fd85ee1ab9acac7138f",
+      "archiveSha": "2ef1046854133cb0a01986375f64b0592f7f67d0a91923a4fe1babc2dc6947ed",
+      "archiveId": "1xORwf6Vbig94TPifHumwRT-4KsQAQUdS",
+      "member": "S1/identity.png",
+      "canvas": [
+        32,
+        40
+      ],
+      "displaySize": [
+        17,
+        24
+      ],
+      "sourceState": "SELECTED_CANDIDATE_OR_APPROVED_SEPARATE",
+      "requiresIndependentVisual": true,
+      "dispatch": "FIXED_SCOPE_CANDIDATE"
+    },
+    {
+      "key": "WATER_S2_RUN",
+      "id": "SHJ_WATER_001/S2",
+      "action": "run",
+      "seed": 2026114517,
+      "prompt": "Same exact sprite. Keep four legs, existing horns, fins and long tail; never rear into biped stance. Low bounding quadruped stride, fore and hind pairs cycle; tail trails. Clearly show alternating grounded steps, extension and recovery in a complete fast gait; no whole-body sliding or rigid bob; never fly. Keep original eye and pupil anchored to skull, head clearly readable in every frame; no extra eyes, no eye flicker, no palette drift. Controlled intermediate motion. Preserve exact facing, 64x64 fixed canvas, no edge clipping, return to neutral. Transparent background. Body only, no added objects or effects.",
+      "profile": "quadruped_dragon",
+      "sourceSha": "de59595a68e73b217cbbcd830e00a9cf9d9209deb61fc0c6f0154a8cb122d0f0",
+      "archiveSha": "2ef1046854133cb0a01986375f64b0592f7f67d0a91923a4fe1babc2dc6947ed",
+      "archiveId": "1xORwf6Vbig94TPifHumwRT-4KsQAQUdS",
+      "member": "S2/identity.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "displaySize": [
+        39,
+        30
+      ],
+      "sourceState": "SELECTED_CANDIDATE_OR_APPROVED_SEPARATE",
+      "requiresIndependentVisual": true,
+      "dispatch": "FIXED_SCOPE_CANDIDATE"
+    },
+    {
+      "key": "WATER_S2_SKILL",
+      "id": "SHJ_WATER_001/S2",
+      "action": "skill",
+      "seed": 2026114518,
+      "prompt": "Same exact sprite. Keep four legs, existing horns, fins and long tail; never rear into biped stance. Raise muzzle and fan existing fins in deliberate casting posture. Distinct intentional casting posture: prepare, open or raise existing anatomical feature, hold briefly, settle. No visible magic, no gait or attack. Keep original eye and pupil anchored to skull, head clearly readable in every frame; no extra eyes, no eye flicker, no palette drift. Controlled intermediate motion. Preserve exact facing, 64x64 fixed canvas, no edge clipping, return to neutral. Transparent background. Body only, no added objects or effects.",
+      "profile": "quadruped_dragon",
+      "sourceSha": "de59595a68e73b217cbbcd830e00a9cf9d9209deb61fc0c6f0154a8cb122d0f0",
+      "archiveSha": "2ef1046854133cb0a01986375f64b0592f7f67d0a91923a4fe1babc2dc6947ed",
+      "archiveId": "1xORwf6Vbig94TPifHumwRT-4KsQAQUdS",
+      "member": "S2/identity.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "displaySize": [
+        39,
+        30
+      ],
+      "sourceState": "SELECTED_CANDIDATE_OR_APPROVED_SEPARATE",
+      "requiresIndependentVisual": true,
+      "dispatch": "FIXED_SCOPE_CANDIDATE"
+    },
+    {
+      "key": "WATER_S2_STUN",
+      "id": "SHJ_WATER_001/S2",
+      "action": "stun",
+      "seed": 2026114519,
+      "prompt": "Same exact sprite. Keep four legs, existing horns, fins and long tail; never rear into biped stance. Head sways side to side, knees soften, tail steadies body. Stationary imbalance: irregular head tilt and wobble, supporting feet regain balance, recover. Not travel, attack, taunt, or KO. Keep original eye and pupil anchored to skull, head clearly readable in every frame; no extra eyes, no eye flicker, no palette drift. Controlled intermediate motion. Preserve exact facing, 64x64 fixed canvas, no edge clipping, return to neutral. Transparent background. Body only, no added objects or effects.",
+      "profile": "quadruped_dragon",
+      "sourceSha": "de59595a68e73b217cbbcd830e00a9cf9d9209deb61fc0c6f0154a8cb122d0f0",
+      "archiveSha": "2ef1046854133cb0a01986375f64b0592f7f67d0a91923a4fe1babc2dc6947ed",
+      "archiveId": "1xORwf6Vbig94TPifHumwRT-4KsQAQUdS",
+      "member": "S2/identity.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "displaySize": [
+        39,
+        30
+      ],
+      "sourceState": "SELECTED_CANDIDATE_OR_APPROVED_SEPARATE",
+      "requiresIndependentVisual": true,
+      "dispatch": "FIXED_SCOPE_CANDIDATE"
+    },
+    {
+      "key": "WATER_S2_TAUNT",
+      "id": "SHJ_WATER_001/S2",
+      "action": "taunt",
+      "seed": 2026114520,
+      "prompt": "Same exact sprite. Keep four legs, existing horns, fins and long tail; never rear into biped stance. Lift neck and fan fins or horns, one deliberate forefoot stamp. Stationary challenge: lift chest or muzzle, show crest or fins, single expressive stamp, return. Not repetitive travel, attack, or stun. Keep original eye and pupil anchored to skull, head clearly readable in every frame; no extra eyes, no eye flicker, no palette drift. Controlled intermediate motion. Preserve exact facing, 64x64 fixed canvas, no edge clipping, return to neutral. Transparent background. Body only, no added objects or effects.",
+      "profile": "quadruped_dragon",
+      "sourceSha": "de59595a68e73b217cbbcd830e00a9cf9d9209deb61fc0c6f0154a8cb122d0f0",
+      "archiveSha": "2ef1046854133cb0a01986375f64b0592f7f67d0a91923a4fe1babc2dc6947ed",
+      "archiveId": "1xORwf6Vbig94TPifHumwRT-4KsQAQUdS",
+      "member": "S2/identity.png",
+      "canvas": [
+        64,
+        64
+      ],
+      "displaySize": [
+        39,
+        30
+      ],
+      "sourceState": "SELECTED_CANDIDATE_OR_APPROVED_SEPARATE",
+      "requiresIndependentVisual": true,
+      "dispatch": "FIXED_SCOPE_CANDIDATE"
+    },
+    {
+      "key": "WATER_S3_RUN",
+      "id": "SHJ_WATER_001/S3",
+      "action": "run",
+      "seed": 2026114521,
+      "prompt": "Same exact sprite. Keep four legs, existing horns, fins and long tail; never rear into biped stance. Low bounding quadruped stride, fore and hind pairs cycle; tail trails. Clearly show alternating grounded steps, extension and recovery in a complete fast gait; no whole-body sliding or rigid bob; never fly. Keep original eye and pupil anchored to skull, head clearly readable in every frame; no extra eyes, no eye flicker, no palette drift. Mature clear movement with stable body proportions. Preserve exact facing, 48x48 fixed canvas, no edge clipping, return to neutral. Transparent background. Body only, no added objects or effects.",
+      "profile": "quadruped_dragon",
+      "sourceSha": "96b99a49bd8f27d727d7dcdc2c5651117b06338d24d822b6c64256f4d00e7760",
+      "archiveSha": "2ef1046854133cb0a01986375f64b0592f7f67d0a91923a4fe1babc2dc6947ed",
+      "archiveId": "1xORwf6Vbig94TPifHumwRT-4KsQAQUdS",
+      "member": "S3/identity.png",
+      "canvas": [
+        48,
+        48
+      ],
+      "displaySize": [
+        55,
+        49
+      ],
+      "sourceState": "SELECTED_CANDIDATE_OR_APPROVED_SEPARATE",
+      "requiresIndependentVisual": true,
+      "dispatch": "FIXED_SCOPE_CANDIDATE"
+    },
+    {
+      "key": "WATER_S3_SKILL",
+      "id": "SHJ_WATER_001/S3",
+      "action": "skill",
+      "seed": 2026114522,
+      "prompt": "Same exact sprite. Keep four legs, existing horns, fins and long tail; never rear into biped stance. Raise muzzle and fan existing fins in deliberate casting posture. Distinct intentional casting posture: prepare, open or raise existing anatomical feature, hold briefly, settle. No visible magic, no gait or attack. Keep original eye and pupil anchored to skull, head clearly readable in every frame; no extra eyes, no eye flicker, no palette drift. Mature clear movement with stable body proportions. Preserve exact facing, 48x48 fixed canvas, no edge clipping, return to neutral. Transparent background. Body only, no added objects or effects.",
+      "profile": "quadruped_dragon",
+      "sourceSha": "96b99a49bd8f27d727d7dcdc2c5651117b06338d24d822b6c64256f4d00e7760",
+      "archiveSha": "2ef1046854133cb0a01986375f64b0592f7f67d0a91923a4fe1babc2dc6947ed",
+      "archiveId": "1xORwf6Vbig94TPifHumwRT-4KsQAQUdS",
+      "member": "S3/identity.png",
+      "canvas": [
+        48,
+        48
+      ],
+      "displaySize": [
+        55,
+        49
+      ],
+      "sourceState": "SELECTED_CANDIDATE_OR_APPROVED_SEPARATE",
+      "requiresIndependentVisual": true,
+      "dispatch": "FIXED_SCOPE_CANDIDATE"
+    },
+    {
+      "key": "WATER_S3_STUN",
+      "id": "SHJ_WATER_001/S3",
+      "action": "stun",
+      "seed": 2026114523,
+      "prompt": "Same exact sprite. Keep four legs, existing horns, fins and long tail; never rear into biped stance. Head sways side to side, knees soften, tail steadies body. Stationary imbalance: irregular head tilt and wobble, supporting feet regain balance, recover. Not travel, attack, taunt, or KO. Keep original eye and pupil anchored to skull, head clearly readable in every frame; no extra eyes, no eye flicker, no palette drift. Mature clear movement with stable body proportions. Preserve exact facing, 48x48 fixed canvas, no edge clipping, return to neutral. Transparent background. Body only, no added objects or effects.",
+      "profile": "quadruped_dragon",
+      "sourceSha": "96b99a49bd8f27d727d7dcdc2c5651117b06338d24d822b6c64256f4d00e7760",
+      "archiveSha": "2ef1046854133cb0a01986375f64b0592f7f67d0a91923a4fe1babc2dc6947ed",
+      "archiveId": "1xORwf6Vbig94TPifHumwRT-4KsQAQUdS",
+      "member": "S3/identity.png",
+      "canvas": [
+        48,
+        48
+      ],
+      "displaySize": [
+        55,
+        49
+      ],
+      "sourceState": "SELECTED_CANDIDATE_OR_APPROVED_SEPARATE",
+      "requiresIndependentVisual": true,
+      "dispatch": "FIXED_SCOPE_CANDIDATE"
+    },
+    {
+      "key": "WATER_S3_TAUNT",
+      "id": "SHJ_WATER_001/S3",
+      "action": "taunt",
+      "seed": 2026114524,
+      "prompt": "Same exact sprite. Keep four legs, existing horns, fins and long tail; never rear into biped stance. Lift neck and fan fins or horns, one deliberate forefoot stamp. Stationary challenge: lift chest or muzzle, show crest or fins, single expressive stamp, return. Not repetitive travel, attack, or stun. Keep original eye and pupil anchored to skull, head clearly readable in every frame; no extra eyes, no eye flicker, no palette drift. Mature clear movement with stable body proportions. Preserve exact facing, 48x48 fixed canvas, no edge clipping, return to neutral. Transparent background. Body only, no added objects or effects.",
+      "profile": "quadruped_dragon",
+      "sourceSha": "96b99a49bd8f27d727d7dcdc2c5651117b06338d24d822b6c64256f4d00e7760",
+      "archiveSha": "2ef1046854133cb0a01986375f64b0592f7f67d0a91923a4fe1babc2dc6947ed",
+      "archiveId": "1xORwf6Vbig94TPifHumwRT-4KsQAQUdS",
+      "member": "S3/identity.png",
+      "canvas": [
+        48,
+        48
+      ],
+      "displaySize": [
+        55,
+        49
+      ],
+      "sourceState": "SELECTED_CANDIDATE_OR_APPROVED_SEPARATE",
+      "requiresIndependentVisual": true,
+      "dispatch": "FIXED_SCOPE_CANDIDATE"
+    }
+  ],
+  "policy": "24 genuinely missing slots; 8 bounded 3-clip waves; no old replay; new outputs raw only pending independent visual review; provider balance minimum 40; no extra USD."
+}
