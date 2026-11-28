@@ -1,0 +1,407 @@
+{
+  "version": 49,
+  "maxProviderUnits": 21,
+  "status": "CANDIDATE_TRIAL_ONLY",
+  "notes": "Six ready keyframes from actual existing raw attack anticipation, independent action semantics remain HOLD. RELEASE starts exact ready guide; actual generated CHARGE F08 must be verified against guide and seam checked; never claim seamless from prompt. Moon selected static candidate owner art pending. Wind KO old guide distorted wing membranes; no dispatch. Water KO new terminal guide not yet ready.",
+  "specs": [
+    {
+      "key": "WOOD_S1_CHARGE",
+      "source": [
+        "FS_WOOD_L6_ASSET_PACK.zip",
+        "5ffbb8d1b30bf47a139c19d0436323658d7d99045507c59f76ab5465e6e2c4f7",
+        "S1/identity.png",
+        "af237a70b0888f80ccd926730d069fecb509db681cd6318c5850be5efa5373ad",
+        [
+          32,
+          32
+        ],
+        "S1/attack/F02.png",
+        "6a7706c77ce47a01a4e05b6cc096ae42da7c8bf5ac5a93d4f21f147741252e17"
+      ],
+      "seed": 2026114901,
+      "prompt": "Same exact creature. Slowly build physical tension from exact neutral to supplied ready pose, ease into terminal hold. No strike, travel, jump or return to neutral. Coil neck and flex existing wings, keep two feet planted and beak/crest stable. Preserve eye and original colors, native facing and 32x32 canvas. No particles, glow, aura or projectile. Full silhouette inside. Transparent background. Body only, no added objects or effects.",
+      "kind": "NEW_BASELINE_CANDIDATE",
+      "identitySource": "af237a70b0888f80ccd926730d069fecb509db681cd6318c5850be5efa5373ad"
+    },
+    {
+      "key": "WOOD_S2_CHARGE",
+      "source": [
+        "FS_WOOD_L6_ASSET_PACK.zip",
+        "5ffbb8d1b30bf47a139c19d0436323658d7d99045507c59f76ab5465e6e2c4f7",
+        "S2/identity.png",
+        "cbc4a3de327c657b417f26c82f90203ccc32a3c01ae3725ae0698cda22379f48",
+        [
+          48,
+          48
+        ],
+        "S2/attack/F03.png",
+        "31ccf072b1c412a01b0ccd7a3d490bbd87b6f71248559f2f2609ffe87b1f40de"
+      ],
+      "seed": 2026114902,
+      "prompt": "Same exact creature. Slowly build physical tension from exact neutral to supplied ready pose, ease into terminal hold. No strike, travel, jump or return to neutral. Coil neck and flex existing wings, keep two feet planted and beak/crest stable. Preserve eye and original colors, native facing and 48x48 canvas. No particles, glow, aura or projectile. Full silhouette inside. Transparent background. Body only, no added objects or effects.",
+      "kind": "NEW_BASELINE_CANDIDATE",
+      "identitySource": "cbc4a3de327c657b417f26c82f90203ccc32a3c01ae3725ae0698cda22379f48"
+    },
+    {
+      "key": "WOOD_S3_CHARGE",
+      "source": [
+        "FS_WOOD_L6_ASSET_PACK.zip",
+        "5ffbb8d1b30bf47a139c19d0436323658d7d99045507c59f76ab5465e6e2c4f7",
+        "S3/identity.png",
+        "2164ee1d7fdebc1c5423dd4fb1f680fb077da198e334d99614dc4c0f13625af1",
+        [
+          64,
+          64
+        ],
+        "S3/attack/F02.png",
+        "e95f4ae019b6cc696543509a5c27ad00cee10eaab076362629211de96ab06f2d"
+      ],
+      "seed": 2026114903,
+      "prompt": "Same exact creature. Slowly build physical tension from exact neutral to supplied ready pose, ease into terminal hold. No strike, travel, jump or return to neutral. Draw both existing wings inward then flare back, maintain rooted talons and antler crown. Preserve eye and original colors, native facing and 64x64 canvas. No particles, glow, aura or projectile. Full silhouette inside. Transparent background. Body only, no added objects or effects.",
+      "kind": "NEW_BASELINE_CANDIDATE",
+      "identitySource": "2164ee1d7fdebc1c5423dd4fb1f680fb077da198e334d99614dc4c0f13625af1"
+    },
+    {
+      "key": "WOOD_S1_RELEASE",
+      "source": [
+        "FS_WOOD_L6_ASSET_PACK.zip",
+        "5ffbb8d1b30bf47a139c19d0436323658d7d99045507c59f76ab5465e6e2c4f7",
+        "S1/attack/F02.png",
+        "6a7706c77ce47a01a4e05b6cc096ae42da7c8bf5ac5a93d4f21f147741252e17",
+        [
+          32,
+          32
+        ],
+        "S1/identity.png",
+        "af237a70b0888f80ccd926730d069fecb509db681cd6318c5850be5efa5373ad"
+      ],
+      "seed": 2026114904,
+      "prompt": "Same exact creature. From exact loaded pose perform one short decisive muscular release, extend neck or wings then recover to exact neutral endpoint. Do not charge again or travel. Coil neck and flex existing wings, keep two feet planted and beak/crest stable. Preserve eye and original colors, native facing and 32x32 canvas. No particles, glow, aura or projectile. Full silhouette inside. Transparent background. Body only, no added objects or effects.",
+      "kind": "NEW_BASELINE_CANDIDATE",
+      "identitySource": "af237a70b0888f80ccd926730d069fecb509db681cd6318c5850be5efa5373ad"
+    },
+    {
+      "key": "WOOD_S2_RELEASE",
+      "source": [
+        "FS_WOOD_L6_ASSET_PACK.zip",
+        "5ffbb8d1b30bf47a139c19d0436323658d7d99045507c59f76ab5465e6e2c4f7",
+        "S2/attack/F03.png",
+        "31ccf072b1c412a01b0ccd7a3d490bbd87b6f71248559f2f2609ffe87b1f40de",
+        [
+          48,
+          48
+        ],
+        "S2/identity.png",
+        "cbc4a3de327c657b417f26c82f90203ccc32a3c01ae3725ae0698cda22379f48"
+      ],
+      "seed": 2026114905,
+      "prompt": "Same exact creature. From exact loaded pose perform one short decisive muscular release, extend neck or wings then recover to exact neutral endpoint. Do not charge again or travel. Coil neck and flex existing wings, keep two feet planted and beak/crest stable. Preserve eye and original colors, native facing and 48x48 canvas. No particles, glow, aura or projectile. Full silhouette inside. Transparent background. Body only, no added objects or effects.",
+      "kind": "NEW_BASELINE_CANDIDATE",
+      "identitySource": "cbc4a3de327c657b417f26c82f90203ccc32a3c01ae3725ae0698cda22379f48"
+    },
+    {
+      "key": "WOOD_S3_RELEASE",
+      "source": [
+        "FS_WOOD_L6_ASSET_PACK.zip",
+        "5ffbb8d1b30bf47a139c19d0436323658d7d99045507c59f76ab5465e6e2c4f7",
+        "S3/attack/F02.png",
+        "e95f4ae019b6cc696543509a5c27ad00cee10eaab076362629211de96ab06f2d",
+        [
+          64,
+          64
+        ],
+        "S3/identity.png",
+        "2164ee1d7fdebc1c5423dd4fb1f680fb077da198e334d99614dc4c0f13625af1"
+      ],
+      "seed": 2026114906,
+      "prompt": "Same exact creature. From exact loaded pose perform one short decisive muscular release, extend neck or wings then recover to exact neutral endpoint. Do not charge again or travel. Draw both existing wings inward then flare back, maintain rooted talons and antler crown. Preserve eye and original colors, native facing and 64x64 canvas. No particles, glow, aura or projectile. Full silhouette inside. Transparent background. Body only, no added objects or effects.",
+      "kind": "NEW_BASELINE_CANDIDATE",
+      "identitySource": "2164ee1d7fdebc1c5423dd4fb1f680fb077da198e334d99614dc4c0f13625af1"
+    },
+    {
+      "key": "WATER_S1_CHARGE",
+      "source": [
+        "FS_WATER_W9_REVIEWED_ASSET_PACK.zip",
+        "2ef1046854133cb0a01986375f64b0592f7f67d0a91923a4fe1babc2dc6947ed",
+        "S1/identity.png",
+        "dd5edc42c2a526493fa49a722d6dc733cb8039b470ae2fd85ee1ab9acac7138f",
+        [
+          32,
+          40
+        ],
+        "S1/attack/F02.png",
+        "95c6c7c4382ea22b33b143c94ab12202804d28fb63f7d3aa97ed6b4dfc6ee76d"
+      ],
+      "seed": 2026114907,
+      "prompt": "Same exact creature. Slowly build physical tension from exact neutral to supplied ready pose, ease into terminal hold. No strike, travel, jump or return to neutral. Bend existing knees and draw small forearms toward chest, keep tail and fins. Preserve eye and original colors, native facing and 32x40 canvas. No particles, glow, aura or projectile. Full silhouette inside. Transparent background. Body only, no added objects or effects.",
+      "kind": "NEW_BASELINE_CANDIDATE",
+      "identitySource": "dd5edc42c2a526493fa49a722d6dc733cb8039b470ae2fd85ee1ab9acac7138f"
+    },
+    {
+      "key": "WATER_S2_CHARGE",
+      "source": [
+        "FS_WATER_W9_REVIEWED_ASSET_PACK.zip",
+        "2ef1046854133cb0a01986375f64b0592f7f67d0a91923a4fe1babc2dc6947ed",
+        "S2/identity.png",
+        "de59595a68e73b217cbbcd830e00a9cf9d9209deb61fc0c6f0154a8cb122d0f0",
+        [
+          64,
+          64
+        ],
+        "S2/attack/F02.png",
+        "74f702d4d9527815032d93fcd8865bab42fd1fab7c651269f998f7def908d817"
+      ],
+      "seed": 2026114908,
+      "prompt": "Same exact creature. Slowly build physical tension from exact neutral to supplied ready pose, ease into terminal hold. No strike, travel, jump or return to neutral. Bend all four legs into low braced stance, flex neck and tail, no biped rearing. Preserve eye and original colors, native facing and 64x64 canvas. No particles, glow, aura or projectile. Full silhouette inside. Transparent background. Body only, no added objects or effects.",
+      "kind": "NEW_BASELINE_CANDIDATE",
+      "identitySource": "de59595a68e73b217cbbcd830e00a9cf9d9209deb61fc0c6f0154a8cb122d0f0"
+    },
+    {
+      "key": "WATER_S3_CHARGE",
+      "source": [
+        "FS_WATER_W9_REVIEWED_ASSET_PACK.zip",
+        "2ef1046854133cb0a01986375f64b0592f7f67d0a91923a4fe1babc2dc6947ed",
+        "S3/identity.png",
+        "96b99a49bd8f27d727d7dcdc2c5651117b06338d24d822b6c64256f4d00e7760",
+        [
+          48,
+          48
+        ],
+        "S3/attack/F02.png",
+        "0771c63b61239785969711152f0d62943cc7bd39d112bfba128e6a7332055246"
+      ],
+      "seed": 2026114909,
+      "prompt": "Same exact creature. Slowly build physical tension from exact neutral to supplied ready pose, ease into terminal hold. No strike, travel, jump or return to neutral. Bend all four legs into low braced stance, flex neck and tail, no biped rearing. Preserve eye and original colors, native facing and 48x48 canvas. No particles, glow, aura or projectile. Full silhouette inside. Transparent background. Body only, no added objects or effects.",
+      "kind": "NEW_BASELINE_CANDIDATE",
+      "identitySource": "96b99a49bd8f27d727d7dcdc2c5651117b06338d24d822b6c64256f4d00e7760"
+    },
+    {
+      "key": "WATER_S1_RELEASE",
+      "source": [
+        "FS_WATER_W9_REVIEWED_ASSET_PACK.zip",
+        "2ef1046854133cb0a01986375f64b0592f7f67d0a91923a4fe1babc2dc6947ed",
+        "S1/attack/F02.png",
+        "95c6c7c4382ea22b33b143c94ab12202804d28fb63f7d3aa97ed6b4dfc6ee76d",
+        [
+          32,
+          40
+        ],
+        "S1/identity.png",
+        "dd5edc42c2a526493fa49a722d6dc733cb8039b470ae2fd85ee1ab9acac7138f"
+      ],
+      "seed": 2026114910,
+      "prompt": "Same exact creature. From exact loaded pose perform one short decisive muscular release, extend neck or wings then recover to exact neutral endpoint. Do not charge again or travel. Bend existing knees and draw small forearms toward chest, keep tail and fins. Preserve eye and original colors, native facing and 32x40 canvas. No particles, glow, aura or projectile. Full silhouette inside. Transparent background. Body only, no added objects or effects.",
+      "kind": "NEW_BASELINE_CANDIDATE",
+      "identitySource": "dd5edc42c2a526493fa49a722d6dc733cb8039b470ae2fd85ee1ab9acac7138f"
+    },
+    {
+      "key": "WATER_S2_RELEASE",
+      "source": [
+        "FS_WATER_W9_REVIEWED_ASSET_PACK.zip",
+        "2ef1046854133cb0a01986375f64b0592f7f67d0a91923a4fe1babc2dc6947ed",
+        "S2/attack/F02.png",
+        "74f702d4d9527815032d93fcd8865bab42fd1fab7c651269f998f7def908d817",
+        [
+          64,
+          64
+        ],
+        "S2/identity.png",
+        "de59595a68e73b217cbbcd830e00a9cf9d9209deb61fc0c6f0154a8cb122d0f0"
+      ],
+      "seed": 2026114911,
+      "prompt": "Same exact creature. From exact loaded pose perform one short decisive muscular release, extend neck or wings then recover to exact neutral endpoint. Do not charge again or travel. Bend all four legs into low braced stance, flex neck and tail, no biped rearing. Preserve eye and original colors, native facing and 64x64 canvas. No particles, glow, aura or projectile. Full silhouette inside. Transparent background. Body only, no added objects or effects.",
+      "kind": "NEW_BASELINE_CANDIDATE",
+      "identitySource": "de59595a68e73b217cbbcd830e00a9cf9d9209deb61fc0c6f0154a8cb122d0f0"
+    },
+    {
+      "key": "WATER_S3_RELEASE",
+      "source": [
+        "FS_WATER_W9_REVIEWED_ASSET_PACK.zip",
+        "2ef1046854133cb0a01986375f64b0592f7f67d0a91923a4fe1babc2dc6947ed",
+        "S3/attack/F02.png",
+        "0771c63b61239785969711152f0d62943cc7bd39d112bfba128e6a7332055246",
+        [
+          48,
+          48
+        ],
+        "S3/identity.png",
+        "96b99a49bd8f27d727d7dcdc2c5651117b06338d24d822b6c64256f4d00e7760"
+      ],
+      "seed": 2026114912,
+      "prompt": "Same exact creature. From exact loaded pose perform one short decisive muscular release, extend neck or wings then recover to exact neutral endpoint. Do not charge again or travel. Bend all four legs into low braced stance, flex neck and tail, no biped rearing. Preserve eye and original colors, native facing and 48x48 canvas. No particles, glow, aura or projectile. Full silhouette inside. Transparent background. Body only, no added objects or effects.",
+      "kind": "NEW_BASELINE_CANDIDATE",
+      "identitySource": "96b99a49bd8f27d727d7dcdc2c5651117b06338d24d822b6c64256f4d00e7760"
+    },
+    {
+      "key": "MOON_S1_IDLE",
+      "source": [
+        "FS_MOON_M1_STATIC_REVIEWED.zip",
+        "7405ba6c2c703ee584b605ec3f801d69693b0139e692c8f897cc2aa253865221",
+        "S1/identity.png",
+        "91e33ac9c8f8d33b86faaf841a46add2777f7b20a1644f390ed328a58e3014a1",
+        [
+          32,
+          32
+        ],
+        "S1/identity.png",
+        "91e33ac9c8f8d33b86faaf841a46add2777f7b20a1644f390ed328a58e3014a1"
+      ],
+      "seed": 2026114913,
+      "prompt": "Same exact moon fox. Quiet standing breath, slight chest motion, one natural blink and very small tail motion, no steps. Preserve dark navy coat, white muzzle and tail tip, gold eye, large ears, four legs, native facing, 32x32 transparent canvas. No new markings. Body only, no added objects or effects.",
+      "kind": "NEW_BASELINE_CANDIDATE_OWNER_ART_PENDING",
+      "identitySource": "91e33ac9c8f8d33b86faaf841a46add2777f7b20a1644f390ed328a58e3014a1"
+    },
+    {
+      "key": "MOON_S1_WALK",
+      "source": [
+        "FS_MOON_M1_STATIC_REVIEWED.zip",
+        "7405ba6c2c703ee584b605ec3f801d69693b0139e692c8f897cc2aa253865221",
+        "S1/identity.png",
+        "91e33ac9c8f8d33b86faaf841a46add2777f7b20a1644f390ed328a58e3014a1",
+        [
+          32,
+          32
+        ],
+        "S1/identity.png",
+        "91e33ac9c8f8d33b86faaf841a46add2777f7b20a1644f390ed328a58e3014a1"
+      ],
+      "seed": 2026114914,
+      "prompt": "Same exact moon fox. Slow in-place four-foot walk with alternating fore and hind steps; steady head and tail. Preserve dark navy coat, white muzzle and tail tip, gold eye, large ears, four legs, native facing, 32x32 transparent canvas. No new markings. Body only, no added objects or effects.",
+      "kind": "NEW_BASELINE_CANDIDATE_OWNER_ART_PENDING",
+      "identitySource": "91e33ac9c8f8d33b86faaf841a46add2777f7b20a1644f390ed328a58e3014a1"
+    },
+    {
+      "key": "MOON_S1_RUN",
+      "source": [
+        "FS_MOON_M1_STATIC_REVIEWED.zip",
+        "7405ba6c2c703ee584b605ec3f801d69693b0139e692c8f897cc2aa253865221",
+        "S1/identity.png",
+        "91e33ac9c8f8d33b86faaf841a46add2777f7b20a1644f390ed328a58e3014a1",
+        [
+          32,
+          32
+        ],
+        "S1/identity.png",
+        "91e33ac9c8f8d33b86faaf841a46add2777f7b20a1644f390ed328a58e3014a1"
+      ],
+      "seed": 2026114915,
+      "prompt": "Same exact moon fox. Fast in-place quadruped bound, visibly alternate gathered and extended legs, flexible tail, not walk or bob. Preserve dark navy coat, white muzzle and tail tip, gold eye, large ears, four legs, native facing, 32x32 transparent canvas. No new markings. Body only, no added objects or effects.",
+      "kind": "NEW_BASELINE_CANDIDATE_OWNER_ART_PENDING",
+      "identitySource": "91e33ac9c8f8d33b86faaf841a46add2777f7b20a1644f390ed328a58e3014a1"
+    },
+    {
+      "key": "MOON_S1_ATTACK",
+      "source": [
+        "FS_MOON_M1_STATIC_REVIEWED.zip",
+        "7405ba6c2c703ee584b605ec3f801d69693b0139e692c8f897cc2aa253865221",
+        "S1/identity.png",
+        "91e33ac9c8f8d33b86faaf841a46add2777f7b20a1644f390ed328a58e3014a1",
+        [
+          32,
+          32
+        ],
+        "S1/identity.png",
+        "91e33ac9c8f8d33b86faaf841a46add2777f7b20a1644f390ed328a58e3014a1"
+      ],
+      "seed": 2026114916,
+      "prompt": "Same exact moon fox. One short forward head and forepaw strike then recoil to neutral, no effects, no teleport. Preserve dark navy coat, white muzzle and tail tip, gold eye, large ears, four legs, native facing, 32x32 transparent canvas. No new markings. Body only, no added objects or effects.",
+      "kind": "NEW_BASELINE_CANDIDATE_OWNER_ART_PENDING",
+      "identitySource": "91e33ac9c8f8d33b86faaf841a46add2777f7b20a1644f390ed328a58e3014a1"
+    },
+    {
+      "key": "MOON_S1_HURT",
+      "source": [
+        "FS_MOON_M1_STATIC_REVIEWED.zip",
+        "7405ba6c2c703ee584b605ec3f801d69693b0139e692c8f897cc2aa253865221",
+        "S1/identity.png",
+        "91e33ac9c8f8d33b86faaf841a46add2777f7b20a1644f390ed328a58e3014a1",
+        [
+          32,
+          32
+        ],
+        "S1/identity.png",
+        "91e33ac9c8f8d33b86faaf841a46add2777f7b20a1644f390ed328a58e3014a1"
+      ],
+      "seed": 2026114917,
+      "prompt": "Same exact moon fox. One clear backward flinch with crouched shoulders and ears swept back then regain footing. Preserve dark navy coat, white muzzle and tail tip, gold eye, large ears, four legs, native facing, 32x32 transparent canvas. No new markings. Body only, no added objects or effects.",
+      "kind": "NEW_BASELINE_CANDIDATE_OWNER_ART_PENDING",
+      "identitySource": "91e33ac9c8f8d33b86faaf841a46add2777f7b20a1644f390ed328a58e3014a1"
+    },
+    {
+      "key": "MOON_S1_GUARD",
+      "source": [
+        "FS_MOON_M1_STATIC_REVIEWED.zip",
+        "7405ba6c2c703ee584b605ec3f801d69693b0139e692c8f897cc2aa253865221",
+        "S1/identity.png",
+        "91e33ac9c8f8d33b86faaf841a46add2777f7b20a1644f390ed328a58e3014a1",
+        [
+          32,
+          32
+        ],
+        "S1/identity.png",
+        "91e33ac9c8f8d33b86faaf841a46add2777f7b20a1644f390ed328a58e3014a1"
+      ],
+      "seed": 2026114918,
+      "prompt": "Same exact moon fox. Low defensive crouch, plant four paws, tuck chin, ears back, hold briefly then recover. Preserve dark navy coat, white muzzle and tail tip, gold eye, large ears, four legs, native facing, 32x32 transparent canvas. No new markings. Body only, no added objects or effects.",
+      "kind": "NEW_BASELINE_CANDIDATE_OWNER_ART_PENDING",
+      "identitySource": "91e33ac9c8f8d33b86faaf841a46add2777f7b20a1644f390ed328a58e3014a1"
+    },
+    {
+      "key": "MOON_S1_SKILL",
+      "source": [
+        "FS_MOON_M1_STATIC_REVIEWED.zip",
+        "7405ba6c2c703ee584b605ec3f801d69693b0139e692c8f897cc2aa253865221",
+        "S1/identity.png",
+        "91e33ac9c8f8d33b86faaf841a46add2777f7b20a1644f390ed328a58e3014a1",
+        [
+          32,
+          32
+        ],
+        "S1/identity.png",
+        "91e33ac9c8f8d33b86faaf841a46add2777f7b20a1644f390ed328a58e3014a1"
+      ],
+      "seed": 2026114919,
+      "prompt": "Same exact moon fox. Stationary deliberate ritual, settle four paws, lift chin and flex tail in a controlled arc, not bite. Preserve dark navy coat, white muzzle and tail tip, gold eye, large ears, four legs, native facing, 32x32 transparent canvas. No new markings. Body only, no added objects or effects.",
+      "kind": "NEW_BASELINE_CANDIDATE_OWNER_ART_PENDING",
+      "identitySource": "91e33ac9c8f8d33b86faaf841a46add2777f7b20a1644f390ed328a58e3014a1"
+    },
+    {
+      "key": "MOON_S1_STUN",
+      "source": [
+        "FS_MOON_M1_STATIC_REVIEWED.zip",
+        "7405ba6c2c703ee584b605ec3f801d69693b0139e692c8f897cc2aa253865221",
+        "S1/identity.png",
+        "91e33ac9c8f8d33b86faaf841a46add2777f7b20a1644f390ed328a58e3014a1",
+        [
+          32,
+          32
+        ],
+        "S1/identity.png",
+        "91e33ac9c8f8d33b86faaf841a46add2777f7b20a1644f390ed328a58e3014a1"
+      ],
+      "seed": 2026114920,
+      "prompt": "Same exact moon fox. Dazed stationary wobble and drooping ears, four paws supporting body, no icons or sparks. Preserve dark navy coat, white muzzle and tail tip, gold eye, large ears, four legs, native facing, 32x32 transparent canvas. No new markings. Body only, no added objects or effects.",
+      "kind": "NEW_BASELINE_CANDIDATE_OWNER_ART_PENDING",
+      "identitySource": "91e33ac9c8f8d33b86faaf841a46add2777f7b20a1644f390ed328a58e3014a1"
+    },
+    {
+      "key": "MOON_S1_TAUNT",
+      "source": [
+        "FS_MOON_M1_STATIC_REVIEWED.zip",
+        "7405ba6c2c703ee584b605ec3f801d69693b0139e692c8f897cc2aa253865221",
+        "S1/identity.png",
+        "91e33ac9c8f8d33b86faaf841a46add2777f7b20a1644f390ed328a58e3014a1",
+        [
+          32,
+          32
+        ],
+        "S1/identity.png",
+        "91e33ac9c8f8d33b86faaf841a46add2777f7b20a1644f390ed328a58e3014a1"
+      ],
+      "seed": 2026114921,
+      "prompt": "Same exact moon fox. Playful proud chest lift, perk ears, deliberately flick existing tail once, stay planted, no attack. Preserve dark navy coat, white muzzle and tail tip, gold eye, large ears, four legs, native facing, 32x32 transparent canvas. No new markings. Body only, no added objects or effects.",
+      "kind": "NEW_BASELINE_CANDIDATE_OWNER_ART_PENDING",
+      "identitySource": "91e33ac9c8f8d33b86faaf841a46add2777f7b20a1644f390ed328a58e3014a1"
+    }
+  ]
+}
