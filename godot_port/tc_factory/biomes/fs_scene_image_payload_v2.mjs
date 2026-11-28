@@ -1,6 +1,6 @@
 // Artwork-only request adapter. No provider calls. The orchestration envelope is never submitted as image prompt.
 import {compileScene} from "./fs_scene_prompt_compiler_v1.mjs";
-export const STYLE="Classic detailed 2D pixel-art RPG scenery, three-quarter orthographic overhead view, 32-pixel world unit, finely dithered grass and clustered foliage, earthy natural colors, crisp edges, restrained top-left lighting.";
+export const STYLE="Classic detailed 2D pixel-art RPG scenery, three-quarter orthographic overhead view, 32-pixel world unit, finely clustered pixels, material-specific natural colors, crisp edges, restrained top-left lighting.";
 export function artworkRequest(s,stage,frozen=null){
  const plan=compileScene(s,frozen);
  if(stage!=="terrain"&&stage!=="objects")throw Error("stage");
@@ -13,10 +13,15 @@ export function artworkRequest(s,stage,frozen=null){
  const zones=s.zones.map(z=>z.kind+" in the "+loc(z.rect[0]+z.rect[2]/2,z.rect[1]+z.rect[3]/2)).join("; ");
  const routes=s.paths.map(p=>p.kind+" from the "+loc(...p.points[0])+" area to the "+loc(...p.points.at(-1))+" area").join("; ");
  const objects=s.objects.map(o=>o.kind+" in the "+loc(o.footprint[0]+o.footprint[2]/2,o.footprint[1]+o.footprint[3]/2)).join("; ");
+ const wet=s.zones.some(z=>/river|water|stream|lake|pond|lava/i.test(z.kind));
+ const doors=s.objects.some(o=>o.door);
+ const bridges=s.objects.some(o=>o.endpoints);
+ const terrainFinish=s.type==="interior"?" Continuous floor surfaces only, clear aisles and door thresholds, no freestanding scenery. ": " Continuous flat surfaces only, open clearings, paths meet their exits"+(wet?", water uninterrupted between banks":"")+", no freestanding scenery. ";
+ const objectFinish=(doors?" Doorways face adjoining paths.":"")+(bridges?" Bridge ends meet both banks.":"");
  const framing="Single edge-to-edge landscape raster, no lettering, no border, no panels, no people.";
  const prompt=stage==="terrain"
-  ? STYLE+" "+s.mood+" "+s.material+" "+zones+". "+routes+". Continuous flat surfaces only, open clearings, paths meet their exits, water uninterrupted between banks, no freestanding scenery. "+framing
-  : STYLE+" "+s.mood+" "+objects+". Match the supplied terrain and placement reference exactly, complete objects from their base to their top. Doorways face the adjoining paths; bridge ends meet the two banks. Empty space is fully transparent, with no terrain or checkerboard. One transparent PNG, same framing and pixel scale as the supplied image. "+framing;
+  ? STYLE+" "+s.mood+" "+s.material+" "+zones+". "+routes+"."+terrainFinish+framing
+  : STYLE+" "+s.mood+" "+objects+". Match the supplied terrain and placement reference exactly, complete objects from their base to their top."+objectFinish+" Empty space is fully transparent, with no terrain or checkerboard. One transparent PNG, same framing and pixel scale as the supplied image. "+framing;
  if(forbid.test(prompt))throw Error("non-art vocabulary");
  return {providerPayload:{prompt},references:stage==="terrain"?{guideSVG:plan.groundGuideSVG}:{guideSVG:plan.layoutSVG,terrainSHA256:plan.sourcePin},metadata:{sceneId:s.id,stage,width:w,height:h,scenePlan:plan.scenePlan}};
 }
