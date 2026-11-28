@@ -1,0 +1,907 @@
+{
+  "schema": 41,
+  "actions": [
+    "idle",
+    "walk",
+    "run",
+    "attack",
+    "hurt",
+    "ko",
+    "revive",
+    "guard",
+    "skill",
+    "stun",
+    "taunt",
+    "charge",
+    "release"
+  ],
+  "profiles": {
+    "avian_ground": {
+      "body": "two-legged feathered bird with two wings and a beak",
+      "locks": "Keep both talons, crest and beak; never add arms or change feather anatomy.",
+      "motions": {
+        "idle": "Gentle chest breathing, tiny crest twitch, feet planted",
+        "walk": "Alternate talon steps in place with small wing counterbalance",
+        "run": "Quick talon bounds with forward lean and partially tucked wings; no takeoff",
+        "attack": "Brace talons, recoil head and deliver sharp beak thrust to impact guide",
+        "hurt": "One backward head jerk, wings tuck, talons catch balance",
+        "ko": "Legs buckle, body tips sideways, wings slump at terminal guide",
+        "revive": "Recover from exact accepted KO pose, legs regain support",
+        "guard": "Crouch with folded wings protecting chest, sustain brace then release",
+        "skill": "Raise crest and fan wing quills in a distinct ritual casting gesture",
+        "stun": "Unsteady head wobble, wing counterbalance, feet remain in place",
+        "taunt": "Puff chest, flare crest and flick wings in challenge",
+        "charge": "Draw wings inward, lower head, brace talons into exact charge guide",
+        "release": "From exact charge guide, spread wings sharply and raise crest, recover to neutral"
+      }
+    },
+    "biped_reptile": {
+      "body": "small upright two-legged reptilian water hatchling",
+      "locks": "Keep exact two supporting legs, small forelimbs, tail, horns and fins; do not turn into a quadruped.",
+      "motions": {
+        "idle": "Tiny chest breath, head and tail tip twitch",
+        "walk": "Alternating hind-foot steps with tail counterbalance; forelimbs remain small",
+        "run": "Fast springing hind-leg steps, body pitches forward, tail trails",
+        "attack": "Crouch on hind legs, snap head forward toward impact guide",
+        "hurt": "Head and upper torso jerk back, tail catches balance, hind feet brace",
+        "ko": "Knees buckle and torso slumps sideways onto a lowered terminal guide",
+        "revive": "Push up with hind legs from the accepted collapse, regain upright stance",
+        "guard": "Tuck head, draw forelimbs toward chest and brace hind feet",
+        "skill": "Lift muzzle and tilt head in a focused casting gesture, forelimbs open slightly",
+        "stun": "Unsteady head and torso wobble, tail catches balance",
+        "taunt": "Lift chin, flare existing fins and stamp one hind foot",
+        "charge": "Lower chin, fold forelimbs in and coil tail toward charge guide",
+        "release": "From charged posture, extend neck and open muzzle in a directed release, then neutral"
+      }
+    },
+    "quadruped_dragon": {
+      "body": "long-bodied four-legged finned or horned water dragon",
+      "locks": "Preserve exact four-legged anatomy, fins, tail and stage-specific horns, fixed side of face.",
+      "motions": {
+        "idle": "Slow ribcage breathing and small tail-fin sway",
+        "walk": "Alternate four-leg steps with coordinated tail counterbalance",
+        "run": "Low bounding quadruped stride, fore and hind pairs cycle; tail trails",
+        "attack": "Lower forequarters and extend neck into horn or muzzle thrust",
+        "hurt": "Head recoils, front legs flex, tail swings slightly to catch balance",
+        "ko": "Forelegs buckle, chest lowers to ground, neck rests low and tail slackens",
+        "revive": "Lift head, regain foreleg support, restore four-legged neutral",
+        "guard": "Spread feet slightly, lower muzzle, tuck neck and brace with tail",
+        "skill": "Raise muzzle and fan existing fins in deliberate casting posture",
+        "stun": "Head sways side to side, knees soften, tail steadies body",
+        "taunt": "Lift neck and fan fins or horns, one deliberate forefoot stamp",
+        "charge": "Lower front body, draw neck back and curve tail into charge guide",
+        "release": "From charged posture, extend neck, open jaws in forceful directed release, return neutral"
+      }
+    },
+    "rolling_core": {
+      "body": "compact spherical mineral body with existing short feet",
+      "locks": "Rigid mineral silhouette, existing fissures, face, short feet only; no new limbs or humanoid torso.",
+      "motions": {
+        "idle": "Tiny rocking and subtle chest or core movement, feet planted",
+        "walk": "Short alternating foot shuffles, gentle whole-body rock",
+        "run": "Rapid compact rolling or rocking stride, preserve original short feet",
+        "attack": "Rock backward, then tip and roll into body-check impact guide",
+        "hurt": "Short rigid-body recoil and wobble, feet catch the shift",
+        "ko": "Lose balance and settle tilted on side with feet slack, core intact",
+        "revive": "Right the intact core using existing feet, regain neutral",
+        "guard": "Lower body, tuck visible feet and present rigid mineral armor",
+        "skill": "Tilt core forward and open existing facial stance in a focused casting gesture",
+        "stun": "Small irregular rigid-body rocking, do not liquefy",
+        "taunt": "Rock upright and present cracked armor in a challenge",
+        "charge": "Coil into a compact tilted brace, exact charged posture",
+        "release": "Uncoil and drive core forward with a decisive body movement, then neutral"
+      }
+    },
+    "armored_quadruped": {
+      "body": "heavy four-legged horned volcanic beast",
+      "locks": "Keep rigid plate geometry, horns and four legs; preserve magma fissures without adding external fire.",
+      "motions": {
+        "idle": "Slow heavy breathing under intact armor",
+        "walk": "Deliberate four-foot steps, rigid armor stays in place",
+        "run": "Heavy bounding charge gait, short stride acceleration, plates do not stretch",
+        "attack": "Plant rear feet, lower armored head and thrust to impact guide",
+        "hurt": "Heavy head recoil and foreleg bend, armor remains rigid",
+        "ko": "Fore and hind legs fold, body settles low on belly or flank, intact armor",
+        "revive": "Lift armored head, regain feet from exact KO endpoint",
+        "guard": "Lower horned head and brace all four feet, use existing armored shoulder",
+        "skill": "Raise horned head and tense shoulder plates, deliberate casting stance",
+        "stun": "Brief uneven head sway and weight shift, armor stays rigid",
+        "taunt": "Raise muzzle, expose horns and stamp forefoot",
+        "charge": "Lower head, load rear legs into compact charge guide",
+        "release": "Drive head up and forward from exact charge pose, then settle neutral"
+      }
+    },
+    "chelonian": {
+      "body": "four-legged stone-shelled tortoise",
+      "locks": "Shell stays rigid and indivisible; only neck, head, tail and limbs articulate; never stretch or crack shell.",
+      "motions": {
+        "idle": "Subtle neck breathing, small head twitch, shell stationary",
+        "walk": "Slow alternating four-leg steps, shell translates minimally in place",
+        "run": "Short brisk four-foot scurry, same rigid shell; no rolling",
+        "attack": "Plant limbs, extend neck rapidly into headbutt guide",
+        "hurt": "Retract neck and flex front feet briefly, heavy shell barely moves",
+        "ko": "Legs fold under rigid shell, belly settles low, head droops; never flip shell by default",
+        "revive": "Extend head and legs from accepted low KO pose, regain neutral",
+        "guard": "Pull head and limbs partially into shell, hold protective posture then recover",
+        "skill": "Extend neck and raise head in deliberate summoning posture, shell remains still",
+        "stun": "Head droops and sways slightly with unsteady legs, shell rigid",
+        "taunt": "Extend neck high and stamp a forefoot, no shell deformation",
+        "charge": "Draw neck back and brace all four legs into compact charge guide",
+        "release": "Extend neck sharply from charged pose and lift muzzle, shell stays rigid, settle neutral"
+      }
+    },
+    "winged_wyvern": {
+      "body": "airborne wyvern with membrane wings, two hind feet and curved tail",
+      "locks": "Keep two membrane wings attached at shoulders, existing hind feet, tail and horns; do not invent forelimbs.",
+      "motions": {
+        "idle": "Steady hover with gentle wing beats and tail counterbalance",
+        "walk": "Slow travel flight in place, balanced wingbeat and tail rhythm",
+        "run": "Fast travel flight with deeper wing stroke and forward pitch, distinguish from walking",
+        "attack": "Fold wings and pitch toward exact diving impact guide",
+        "hurt": "Brief backward pitch, uneven wingbeat and tail counterbalance, recover hover",
+        "ko": "Wings lose lift and fold or slump, body drops into low collapsed terminal pose",
+        "revive": "Reopen wings from accepted collapsed pose, lift into hover",
+        "guard": "Fold membranes inward around torso, stabilize hover, then reopen",
+        "skill": "Hold hovering body while spreading membranes in a deliberate casting gesture",
+        "stun": "Uneven wingbeat, brief tilt and tail wobble, maintain position",
+        "taunt": "Spread wings in a challenge display and lift head",
+        "charge": "Sweep wings backward, curl tail and pitch into charge guide",
+        "release": "Open wings sharply from exact charge pose, lift muzzle and return hover"
+      }
+    },
+    "serpentine": {
+      "body": "limbless serpent",
+      "locks": "Preserve head, one continuous body, tail and scales; never add feet or wings.",
+      "motions": {
+        "idle": "Quiet coil breathing with small head sway",
+        "walk": "Lateral wave travels along body in place",
+        "run": "Faster broad lateral undulation, head leads",
+        "attack": "Coil back then extend head into strike guide",
+        "hurt": "Head retracts, coil compresses then steadies",
+        "ko": "Body settles in a slack low coil, head rests on ground",
+        "revive": "Lift head from slack coil and reform original stance",
+        "guard": "Tighten coil and tuck head toward protected center",
+        "skill": "Raise head and orient neck in deliberate casting gesture",
+        "stun": "Unsteady head sway, loose coil",
+        "taunt": "Raise front body in challenge display",
+        "charge": "Draw head back into compact coil",
+        "release": "Uncoil sharply from exact charge pose then neutral"
+      }
+    },
+    "amorphous": {
+      "body": "amorphous gelatinous creature",
+      "locks": "Preserve the same facial features and volume; no new limbs or detached body fragments.",
+      "motions": {
+        "idle": "Small elastic breathing pulse",
+        "walk": "Low alternating compression and forward wobble",
+        "run": "Quick springy bounding squash-and-stretch, remain inside canvas",
+        "attack": "Compress then thrust main mass into impact guide",
+        "hurt": "Brief backward squash then elastic recovery",
+        "ko": "Lose tension and settle into low flattened puddle-shaped pose without disappearing",
+        "revive": "Regain tension from accepted flattened pose",
+        "guard": "Compress into low compact defensive mass",
+        "skill": "Rise into a focused rounded casting posture",
+        "stun": "Uneven wobble with slight tilt",
+        "taunt": "Stretch tall briefly in a challenge",
+        "charge": "Gather mass into compact charge guide",
+        "release": "Expand forward from charge guide and settle"
+      }
+    },
+    "insectoid": {
+      "body": "jointed many-legged arthropod",
+      "locks": "Keep exact visible leg count, segments, antennae and existing wings; no invented appendages.",
+      "motions": {
+        "idle": "Antenna twitch and tiny thorax movement",
+        "walk": "Alternate coordinated leg groups in place",
+        "run": "Quick coordinated leg cycles and low body lean",
+        "attack": "Brace rear legs and thrust existing jaws or pincers",
+        "hurt": "Recoil head and thorax, legs catch balance",
+        "ko": "Legs fold and segmented body settles low",
+        "revive": "Extend legs from accepted collapse, regain neutral",
+        "guard": "Lower head and fold existing appendages protectively",
+        "skill": "Lift antennae and orient existing mouthparts or forelimbs",
+        "stun": "Unsteady leg placement and antenna wobble",
+        "taunt": "Raise existing pincers or antennae in challenge",
+        "charge": "Draw existing appendages inward and brace",
+        "release": "Extend existing striking appendages from charge guide then neutral"
+      }
+    },
+    "plant": {
+      "body": "rooted or mobile botanical creature",
+      "locks": "Preserve exact stem, root, leaf and flower structure; no animal limbs added.",
+      "motions": {
+        "idle": "Leaves sway and stem breathes gently",
+        "walk": "Alternate existing root steps or rooted-body shuffle",
+        "run": "Faster root shuffle or hopping movement",
+        "attack": "Bend stem back then whip existing leaf or stem toward impact guide",
+        "hurt": "Stem recoils and leaves droop briefly",
+        "ko": "Stem droops and foliage rests in a low wilted pose, no loss of biomass",
+        "revive": "Unfurl from accepted wilted pose",
+        "guard": "Fold existing leaves protectively around core",
+        "skill": "Raise blossom or existing foliage into ritual posture",
+        "stun": "Uneven stem sway and drooping leaves",
+        "taunt": "Flare foliage and straighten stem",
+        "charge": "Curl leaves and bend stem into compact charge guide",
+        "release": "Unfurl foliage decisively from charge then neutral"
+      }
+    },
+    "humanoid": {
+      "body": "upright humanoid creature",
+      "locks": "Preserve exact arm and leg count and existing equipment; no new weapon.",
+      "motions": {
+        "idle": "Subtle breathing, relaxed weight shift",
+        "walk": "Alternating foot steps and natural arm counterbalance",
+        "run": "Fast running steps and forward body lean",
+        "attack": "Wind up existing attacking limb or weapon toward impact guide",
+        "hurt": "Upper torso recoils and knees bend",
+        "ko": "Knees buckle and body rests sideways or low on ground",
+        "revive": "Push up from accepted collapsed pose",
+        "guard": "Raise existing forearms or existing shield into protective stance",
+        "skill": "Use existing hands in a distinct deliberate casting gesture",
+        "stun": "Uneven torso sway, knees soften",
+        "taunt": "Lift chest and make a challenge gesture with existing hands",
+        "charge": "Draw existing arms back and brace into charge guide",
+        "release": "Extend existing arms from charge guide and recover"
+      }
+    },
+    "floating": {
+      "body": "levitating solid or spirit body",
+      "locks": "Preserve exact core, ornaments and existing appendages; no invented feet or ground.",
+      "motions": {
+        "idle": "Gentle hover and subtle body bob",
+        "walk": "Slow gliding hover cycle in place",
+        "run": "Quick forward-pitched hover cycle",
+        "attack": "Recoil then thrust core toward impact guide",
+        "hurt": "Brief backward tilt and recovery",
+        "ko": "Lose levitation and settle low in terminal pose without vanishing",
+        "revive": "Rise from accepted low pose and recover hover",
+        "guard": "Draw ornaments or existing appendages inward around core",
+        "skill": "Orient core and existing appendages in ritual stance",
+        "stun": "Uneven tilt and wobble",
+        "taunt": "Raise or flare existing ornaments in challenge",
+        "charge": "Contract around core into charge guide",
+        "release": "Open existing ornaments from charge guide then recover"
+      }
+    },
+    "aquatic": {
+      "body": "swimming fishlike creature",
+      "locks": "Preserve existing fins, tail and body structure; no legs, water or bubbles.",
+      "motions": {
+        "idle": "Gentle fin fanning and body breathing",
+        "walk": "Slow tail and fin swimming cycle in place",
+        "run": "Faster deep tail strokes with forward pitch",
+        "attack": "Curve back and thrust head into strike guide",
+        "hurt": "Head recoils and fins steady the body",
+        "ko": "Fins slacken and body settles sideways low in canvas",
+        "revive": "Right body from accepted KO pose and regain swimming stance",
+        "guard": "Fold fins close and brace body",
+        "skill": "Fan existing fins and raise head in deliberate casting stance",
+        "stun": "Uneven fin motion and body wobble",
+        "taunt": "Flare existing fins in challenge",
+        "charge": "Curl body and fold fins into charge guide",
+        "release": "Extend body and fan fins decisively from charge then neutral"
+      }
+    }
+  },
+  "elements": {
+    "wood_lightning": "Maintain original bark, green plumage and existing conductive crest; charge expressed by physical crest/wing posture, never draw sparks.",
+    "water": "Maintain original blue/jade body, horns and fin details; water affinity is conveyed by flowing posture, never draw water, bubbles, foam or ice.",
+    "fire": "Maintain original volcanic armor and existing magma fissures; heat conveyed by tension and posture, never draw flames, embers, smoke or bright flashes.",
+    "earth": "Maintain original slate and jade shell; weight expressed through bracing and slow settling, never draw dust, stones or impact sparks.",
+    "wind": "Maintain original dark membrane wings and tail; wind affinity expressed by wing mechanics, never draw gusts, air trails or clouds.",
+    "ice": "Maintain original crystalline or frost body markings; no snowflakes, ice projectiles or external frost effects.",
+    "light": "Maintain existing luminous features without adding glow halos, beams or particles.",
+    "dark": "Maintain existing shadow colors without new smoke, aura or disappearance.",
+    "neutral": "Maintain existing body palette, no external effects."
+  },
+  "stageRules": {
+    "1": "Juvenile: agile short movements, modest range appropriate to its own body and native margins; no added adult anatomy.",
+    "2": "Intermediate: coordinated controlled motion with clear anticipation, maintain intermediate morphology.",
+    "3": "Mature: deliberate weight and stronger follow-through where morphology supports it; do not exaggerate past native margins or make recoil invisible."
+  },
+  "roster": [
+    {
+      "id": "SHJ_WOOD_LIGHTNING_001/S1",
+      "family": "SHJ_WOOD_LIGHTNING_001",
+      "stage": 1,
+      "element": "wood_lightning",
+      "profile": "avian_ground",
+      "appearance": "small chick and sprout crest",
+      "canvas": [
+        32,
+        32
+      ],
+      "bbox": [
+        4,
+        1,
+        26,
+        30
+      ],
+      "archiveId": "1B_S7qNqqUJ_PALjc3JKjxFb75n--BfW4",
+      "archiveSha": "5ffbb8d1b30bf47a139c19d0436323658d7d99045507c59f76ab5465e6e2c4f7",
+      "member": "S1/identity.png",
+      "sourceSha": "af237a70b0888f80ccd926730d069fecb509db681cd6318c5850be5efa5373ad",
+      "facing": "preserve exact native facing; not a certified SE45 rotation",
+      "displaySize": [
+        15,
+        20
+      ],
+      "displayScale": 0.689655,
+      "familyRelativeLongest": 0.4,
+      "weightClass": "light_agile",
+      "bodyPromptIdentity": "Keep crest, beak, exactly two wings and two talons.",
+      "displaySizeEvidence": "archive manifest display_size/scale"
+    },
+    {
+      "id": "SHJ_WOOD_LIGHTNING_001/S2",
+      "family": "SHJ_WOOD_LIGHTNING_001",
+      "stage": 2,
+      "element": "wood_lightning",
+      "profile": "avian_ground",
+      "appearance": "upright owl-like bird and bark crest",
+      "canvas": [
+        48,
+        48
+      ],
+      "bbox": [
+        6,
+        2,
+        37,
+        46
+      ],
+      "archiveId": "1B_S7qNqqUJ_PALjc3JKjxFb75n--BfW4",
+      "archiveSha": "5ffbb8d1b30bf47a139c19d0436323658d7d99045507c59f76ab5465e6e2c4f7",
+      "member": "S2/identity.png",
+      "sourceSha": "cbc4a3de327c657b417f26c82f90203ccc32a3c01ae3725ae0698cda22379f48",
+      "facing": "preserve exact native facing; not a certified SE45 rotation",
+      "displaySize": [
+        24,
+        34
+      ],
+      "displayScale": 0.772727,
+      "familyRelativeLongest": 0.68,
+      "weightClass": "light_agile",
+      "bodyPromptIdentity": "Keep crest, beak, exactly two wings and two talons.",
+      "displaySizeEvidence": "archive manifest display_size/scale"
+    },
+    {
+      "id": "SHJ_WOOD_LIGHTNING_001/S3",
+      "family": "SHJ_WOOD_LIGHTNING_001",
+      "stage": 3,
+      "element": "wood_lightning",
+      "profile": "avian_ground",
+      "appearance": "large branch-taloned bird and layered plumage",
+      "canvas": [
+        64,
+        64
+      ],
+      "bbox": [
+        10,
+        11,
+        44,
+        56
+      ],
+      "archiveId": "1B_S7qNqqUJ_PALjc3JKjxFb75n--BfW4",
+      "archiveSha": "5ffbb8d1b30bf47a139c19d0436323658d7d99045507c59f76ab5465e6e2c4f7",
+      "member": "S3/identity.png",
+      "sourceSha": "2164ee1d7fdebc1c5423dd4fb1f680fb077da198e334d99614dc4c0f13625af1",
+      "facing": "preserve exact native facing; not a certified SE45 rotation",
+      "displaySize": [
+        38,
+        50
+      ],
+      "displayScale": 1.111111,
+      "familyRelativeLongest": 1,
+      "weightClass": "light_agile",
+      "bodyPromptIdentity": "Keep crest, beak, exactly two wings and two talons.",
+      "displaySizeEvidence": "archive manifest display_size/scale"
+    },
+    {
+      "id": "SHJ_WATER_001/S1",
+      "family": "SHJ_WATER_001",
+      "stage": 1,
+      "element": "water",
+      "profile": "biped_reptile",
+      "appearance": "upright small finned hatchling",
+      "canvas": [
+        32,
+        40
+      ],
+      "bbox": [
+        3,
+        1,
+        29,
+        38
+      ],
+      "archiveId": "1xORwf6Vbig94TPifHumwRT-4KsQAQUdS",
+      "archiveSha": "2ef1046854133cb0a01986375f64b0592f7f67d0a91923a4fe1babc2dc6947ed",
+      "member": "S1/identity.png",
+      "sourceSha": "dd5edc42c2a526493fa49a722d6dc733cb8039b470ae2fd85ee1ab9acac7138f",
+      "facing": "preserve exact native facing; not a certified SE45 rotation",
+      "displaySize": [
+        17,
+        24
+      ],
+      "displayScale": 0.65,
+      "familyRelativeLongest": 0.437,
+      "weightClass": "light_agile",
+      "bodyPromptIdentity": "Keep two hind legs, existing small forelimbs, horns, fins and tail.",
+      "displaySizeEvidence": "archive manifest display_size/scale"
+    },
+    {
+      "id": "SHJ_WATER_001/S2",
+      "family": "SHJ_WATER_001",
+      "stage": 2,
+      "element": "water",
+      "profile": "quadruped_dragon",
+      "appearance": "low dark-blue four-legged dragon, white horns",
+      "canvas": [
+        64,
+        64
+      ],
+      "bbox": [
+        8,
+        17,
+        51,
+        50
+      ],
+      "archiveId": "1xORwf6Vbig94TPifHumwRT-4KsQAQUdS",
+      "archiveSha": "2ef1046854133cb0a01986375f64b0592f7f67d0a91923a4fe1babc2dc6947ed",
+      "member": "S2/identity.png",
+      "sourceSha": "de59595a68e73b217cbbcd830e00a9cf9d9209deb61fc0c6f0154a8cb122d0f0",
+      "facing": "preserve exact native facing; not a certified SE45 rotation",
+      "displaySize": [
+        39,
+        30
+      ],
+      "displayScale": 0.9,
+      "familyRelativeLongest": 0.704,
+      "weightClass": "fluid_controlled",
+      "bodyPromptIdentity": "Keep four legs, existing horns, fins and long tail; never rear into biped stance.",
+      "displaySizeEvidence": "archive manifest display_size/scale"
+    },
+    {
+      "id": "SHJ_WATER_001/S3",
+      "family": "SHJ_WATER_001",
+      "stage": 3,
+      "element": "water",
+      "profile": "quadruped_dragon",
+      "appearance": "long antlered dragon with tall neck and fin tail",
+      "canvas": [
+        48,
+        48
+      ],
+      "bbox": [
+        1,
+        4,
+        45,
+        43
+      ],
+      "archiveId": "1xORwf6Vbig94TPifHumwRT-4KsQAQUdS",
+      "archiveSha": "2ef1046854133cb0a01986375f64b0592f7f67d0a91923a4fe1babc2dc6947ed",
+      "member": "S3/identity.png",
+      "sourceSha": "96b99a49bd8f27d727d7dcdc2c5651117b06338d24d822b6c64256f4d00e7760",
+      "facing": "preserve exact native facing; not a certified SE45 rotation",
+      "displaySize": [
+        55,
+        49
+      ],
+      "displayScale": 1.25,
+      "familyRelativeLongest": 1,
+      "weightClass": "fluid_controlled",
+      "bodyPromptIdentity": "Keep four legs, existing horns, fins and long tail; never rear into biped stance.",
+      "displaySizeEvidence": "archive manifest display_size/scale"
+    },
+    {
+      "id": "SHJ_FIRE_001/S1",
+      "family": "SHJ_FIRE_001",
+      "stage": 1,
+      "element": "fire",
+      "profile": "rolling_core",
+      "appearance": "round rock core with tiny feet",
+      "canvas": [
+        32,
+        40
+      ],
+      "bbox": [
+        5,
+        7,
+        27,
+        27
+      ],
+      "archiveId": "1jirXBxCrvo93ZlbkV2tneXMW4SJls9Oi",
+      "archiveSha": "797efcabce3c153a6fc571f5653f7de04b2e3db9aa097848e1d57f354ef2becb",
+      "member": "S1/identity.png",
+      "sourceSha": "e8b0f5ddb230b9da57b87845af12c09e8c3556b7bed4e52a5f8fb4fc31fc0479",
+      "facing": "preserve exact native facing; not a certified SE45 rotation",
+      "displaySize": [
+        19,
+        17
+      ],
+      "displayScale": 0.85,
+      "familyRelativeLongest": 0.416,
+      "weightClass": "compact_rigid",
+      "bodyPromptIdentity": "Keep rigid round core, exact face, markings and existing tiny feet; no new limbs.",
+      "displaySizeEvidence": "archive manifest display_size/scale"
+    },
+    {
+      "id": "SHJ_FIRE_001/S2",
+      "family": "SHJ_FIRE_001",
+      "stage": 2,
+      "element": "fire",
+      "profile": "armored_quadruped",
+      "appearance": "left-facing squat rock beast",
+      "canvas": [
+        32,
+        32
+      ],
+      "bbox": [
+        3,
+        2,
+        29,
+        26
+      ],
+      "archiveId": "1jirXBxCrvo93ZlbkV2tneXMW4SJls9Oi",
+      "archiveSha": "797efcabce3c153a6fc571f5653f7de04b2e3db9aa097848e1d57f354ef2becb",
+      "member": "S2/identity.png",
+      "sourceSha": "73ef344f44f83642b12cfe9d01dffdf74156bdbaf8fc1665cc5daa1c4517f394",
+      "facing": "native left-facing; display mirror only",
+      "displaySize": [
+        30,
+        28
+      ],
+      "displayScale": 1.15,
+      "familyRelativeLongest": 0.664,
+      "weightClass": "heavy_rigid",
+      "bodyPromptIdentity": "Keep rigid armor, existing horns and four legs; no soft deformation.",
+      "displaySizeEvidence": "archive manifest display_size/scale"
+    },
+    {
+      "id": "SHJ_FIRE_001/S3",
+      "family": "SHJ_FIRE_001",
+      "stage": 3,
+      "element": "fire",
+      "profile": "armored_quadruped",
+      "appearance": "left-facing horned lava beast with massive armor",
+      "canvas": [
+        32,
+        32
+      ],
+      "bbox": [
+        1,
+        1,
+        31,
+        27
+      ],
+      "archiveId": "1jirXBxCrvo93ZlbkV2tneXMW4SJls9Oi",
+      "archiveSha": "797efcabce3c153a6fc571f5653f7de04b2e3db9aa097848e1d57f354ef2becb",
+      "member": "S3/identity.png",
+      "sourceSha": "ac6d3d795338235064d72396d07517c1e0eb9a9d32ab4103f9fbef8a9cbd7749",
+      "facing": "native left-facing; display mirror only",
+      "displaySize": [
+        45,
+        39
+      ],
+      "displayScale": 1.5,
+      "familyRelativeLongest": 1,
+      "weightClass": "heavy_rigid",
+      "bodyPromptIdentity": "Keep rigid armor, existing horns and four legs; no soft deformation.",
+      "displaySizeEvidence": "archive manifest display_size/scale"
+    },
+    {
+      "id": "SHJ_EARTH_001/S1",
+      "family": "SHJ_EARTH_001",
+      "stage": 1,
+      "element": "earth",
+      "profile": "chelonian",
+      "appearance": "small jade stone tortoise",
+      "canvas": [
+        32,
+        32
+      ],
+      "bbox": [
+        1,
+        5,
+        31,
+        27
+      ],
+      "archiveId": "1npm-X1aj75WkRnEgVUZsZUKi-snltIoe",
+      "archiveSha": "4d447ba85a3efaf73b4dff23a4059add786a0e422d2fbb6278b77cc26bb5d7be",
+      "member": "S1/identity.png",
+      "sourceSha": "cb36815bcf71b6a23887068844cab4762d025a9644ee0f4d95311cd6164939bc",
+      "facing": "preserve exact native facing; not a certified SE45 rotation",
+      "displaySize": [
+        26,
+        19
+      ],
+      "displayScale": 0.88,
+      "familyRelativeLongest": 0.44,
+      "weightClass": "heavy_rigid",
+      "bodyPromptIdentity": "Keep shell rigid and intact, head and four legs articulate without passing through shell.",
+      "displaySizeEvidence": "archive manifest display_size/scale"
+    },
+    {
+      "id": "SHJ_EARTH_001/S2",
+      "family": "SHJ_EARTH_001",
+      "stage": 2,
+      "element": "earth",
+      "profile": "chelonian",
+      "appearance": "slate armored tortoise",
+      "canvas": [
+        48,
+        48
+      ],
+      "bbox": [
+        2,
+        9,
+        45,
+        40
+      ],
+      "archiveId": "1npm-X1aj75WkRnEgVUZsZUKi-snltIoe",
+      "archiveSha": "4d447ba85a3efaf73b4dff23a4059add786a0e422d2fbb6278b77cc26bb5d7be",
+      "member": "S2/identity.png",
+      "sourceSha": "20940b5ead18c7eafd937b9bc6c0b6a1e0b6331b5b6a8a74fdecbd43e5573254",
+      "facing": "preserve exact native facing; not a certified SE45 rotation",
+      "displaySize": [
+        42,
+        30
+      ],
+      "displayScale": 0.97674,
+      "familyRelativeLongest": 0.7,
+      "weightClass": "heavy_rigid",
+      "bodyPromptIdentity": "Keep shell rigid and intact, head and four legs articulate without passing through shell.",
+      "displaySizeEvidence": "archive manifest display_size/scale"
+    },
+    {
+      "id": "SHJ_EARTH_001/S3",
+      "family": "SHJ_EARTH_001",
+      "stage": 3,
+      "element": "earth",
+      "profile": "chelonian",
+      "appearance": "massive layered-shell tortoise",
+      "canvas": [
+        64,
+        64
+      ],
+      "bbox": [
+        2,
+        12,
+        62,
+        55
+      ],
+      "archiveId": "1npm-X1aj75WkRnEgVUZsZUKi-snltIoe",
+      "archiveSha": "4d447ba85a3efaf73b4dff23a4059add786a0e422d2fbb6278b77cc26bb5d7be",
+      "member": "S3/identity.png",
+      "sourceSha": "179b895046ab8b9ec4706df8ad4470375d5e2fc39968329d80e48bde77134754",
+      "facing": "preserve exact native facing; not a certified SE45 rotation",
+      "displaySize": [
+        60,
+        43
+      ],
+      "displayScale": 1,
+      "familyRelativeLongest": 1,
+      "weightClass": "heavy_rigid",
+      "bodyPromptIdentity": "Keep shell rigid and intact, head and four legs articulate without passing through shell.",
+      "displaySizeEvidence": "archive manifest display_size/scale"
+    },
+    {
+      "id": "SHJ_WIND_001/S1",
+      "family": "SHJ_WIND_001",
+      "stage": 1,
+      "element": "wind",
+      "profile": "winged_wyvern",
+      "appearance": "small dark membrane-wing wyvern",
+      "canvas": [
+        32,
+        32
+      ],
+      "bbox": [
+        4,
+        3,
+        28,
+        28
+      ],
+      "archiveId": "1PxHNtVmcL5wn701IDmkTqSGUB3RtZBJq",
+      "archiveSha": "8cd97e046d3acaa21e29c25aefc06a906e0748d7be3b4725f881a9ce403bf26c",
+      "member": "S1/identity.png",
+      "sourceSha": "345cab928834f7d3bdd26e7ca6560150ca64853a73640ebc534ef0cc918b2b7b",
+      "facing": "preserve exact native facing; not a certified SE45 rotation",
+      "displaySize": [
+        23,
+        24
+      ],
+      "displayScale": 0.9504,
+      "familyRelativeLongest": 0.44,
+      "weightClass": "airborne_agile",
+      "bodyPromptIdentity": "Keep two attached membrane wings, existing hind feet and tail; no new limbs.",
+      "displaySizeEvidence": "computed from verified selected_stages bbox and display_scale"
+    },
+    {
+      "id": "SHJ_WIND_001/S2",
+      "family": "SHJ_WIND_001",
+      "stage": 2,
+      "element": "wind",
+      "profile": "winged_wyvern",
+      "appearance": "intermediate winged wyvern",
+      "canvas": [
+        48,
+        48
+      ],
+      "bbox": [
+        5,
+        4,
+        42,
+        43
+      ],
+      "archiveId": "1PxHNtVmcL5wn701IDmkTqSGUB3RtZBJq",
+      "archiveSha": "8cd97e046d3acaa21e29c25aefc06a906e0748d7be3b4725f881a9ce403bf26c",
+      "member": "S2/identity.png",
+      "sourceSha": "5198adb72707e7a8dc6e35a18948566fa0b2d34a5aceb05f47afbb722229da3d",
+      "facing": "preserve exact native facing; not a certified SE45 rotation",
+      "displaySize": [
+        36,
+        38
+      ],
+      "displayScale": 0.96923,
+      "familyRelativeLongest": 0.7,
+      "weightClass": "airborne_agile",
+      "bodyPromptIdentity": "Keep two attached membrane wings, existing hind feet and tail; no new limbs.",
+      "displaySizeEvidence": "computed from verified selected_stages bbox and display_scale"
+    },
+    {
+      "id": "SHJ_WIND_001/S3",
+      "family": "SHJ_WIND_001",
+      "stage": 3,
+      "element": "wind",
+      "profile": "winged_wyvern",
+      "appearance": "mature large membrane-wing wyvern",
+      "canvas": [
+        64,
+        64
+      ],
+      "bbox": [
+        4,
+        5,
+        55,
+        59
+      ],
+      "archiveId": "1PxHNtVmcL5wn701IDmkTqSGUB3RtZBJq",
+      "archiveSha": "8cd97e046d3acaa21e29c25aefc06a906e0748d7be3b4725f881a9ce403bf26c",
+      "member": "S3/identity.png",
+      "sourceSha": "f57048e646adf744f5f7ed4e9797d119ed3b35ef32b7b0afead19bbac8d00a87",
+      "facing": "preserve exact native facing; not a certified SE45 rotation",
+      "displaySize": [
+        51,
+        54
+      ],
+      "displayScale": 1,
+      "familyRelativeLongest": 1,
+      "weightClass": "airborne_agile",
+      "bodyPromptIdentity": "Keep two attached membrane wings, existing hind feet and tail; no new limbs.",
+      "displaySizeEvidence": "computed from verified selected_stages bbox and display_scale"
+    }
+  ],
+  "observedEvidence": [
+    {
+      "id": "L8",
+      "finding": "Three KO same-neutral endpoints failed collapse; do not reuse that route for KO."
+    },
+    {
+      "id": "L9",
+      "finding": "Three distinct-endpoint bird KO transitions generated, S2 F07 edge review; reverse revive candidate 9/8/9 playback slots."
+    },
+    {
+      "id": "C2",
+      "finding": "Image-conditioned static key pose generation changed color but not silhouette; avoid as default key pose route."
+    },
+    {
+      "id": "C3/C4",
+      "finding": "Distinct impact guides improved endpoint fidelity; preserve edge and baked-FX holds. C4 ninth 429 unknown charge, no replay."
+    },
+    {
+      "id": "W9/W10",
+      "finding": "Water FX sometimes baked into body; body-only prompt and separate FX; split only exact reconstructable pixels."
+    },
+    {
+      "id": "V4_HURT_482",
+      "finding": "3 native 9-frame clips raw exact binary alpha and no edge touch. S1 upright anatomy preserved, S2 muzzle light-blue contamination, S3 recoil review. Long elemental negative terms did not prevent FX. V4.1 separates element from provider body prompt as untested hypothesis."
+    },
+    {
+      "id": "BOT_489",
+      "finding": "actual independent text review only. No biped mutation, rigid armor, grounded defeat, exact charge-release continuity, reverse only when anatomically coherent."
+    }
+  ],
+  "status": "V4.1 candidate revision after actual V4 HURT trial and text-only bot review; not yet provider validated",
+  "providerPolicy": {
+    "maxWave": 3,
+    "requireSourcePin": true,
+    "distinctKeyRequired": [
+      "attack",
+      "ko",
+      "charge",
+      "release"
+    ],
+    "noUnattendedDispatch": true,
+    "noReplayUnknown": true,
+    "usdCredits": 0
+  },
+  "baseRulesBlob": "3baa084c0f4463c36c35af76f52c1cafa9279334",
+  "weights": {
+    "light_agile": "quick readable anticipation and recovery",
+    "fluid_controlled": "continuous articulated follow-through",
+    "compact_rigid": "short rigid momentum shift, no squash",
+    "heavy_rigid": "short deliberate forceful movement, rigid body armor",
+    "airborne_agile": "controlled pitch and wing or hover motion, never imply unsupported foot steps",
+    "elastic": "elastic but identity-preserving deformation",
+    "balanced": "clear weight shift and grounded supports"
+  },
+  "bodyLocks": {
+    "avian_ground": "Keep crest, beak, exactly two wings and two talons.",
+    "biped_reptile": "Keep two hind legs, existing small forelimbs, horns, fins and tail.",
+    "quadruped_dragon": "Keep four legs, existing horns, fins and long tail; never rear into biped stance.",
+    "rolling_core": "Keep rigid round core, exact face, markings and existing tiny feet; no new limbs.",
+    "armored_quadruped": "Keep rigid armor, existing horns and four legs; no soft deformation.",
+    "chelonian": "Keep shell rigid and intact, head and four legs articulate without passing through shell.",
+    "winged_wyvern": "Keep two attached membrane wings, existing hind feet and tail; no new limbs.",
+    "serpentine": "Keep continuous limbless body, head and tail.",
+    "amorphous": "Keep face and volume; no detached fragments or new limbs.",
+    "insectoid": "Keep exact existing segments, appendages, antennae and legs.",
+    "plant": "Keep exact roots, stem and existing foliage; no new animal limbs.",
+    "humanoid": "Keep existing limbs, clothing and equipment.",
+    "floating": "Keep exact core and ornaments; no added feet.",
+    "aquatic": "Keep exact fins, tail and limbless body."
+  },
+  "fxPlan": {
+    "wood_lightning": {
+      "fx": "independent lightning or leaf motes",
+      "emit": "crest or existing quills"
+    },
+    "water": {
+      "fx": "independent water or frost",
+      "emit": "muzzle or fin"
+    },
+    "fire": {
+      "fx": "independent flame or ember",
+      "emit": "existing cracks or muzzle"
+    },
+    "earth": {
+      "fx": "independent dust or stone impact",
+      "emit": "feet or shell contact"
+    },
+    "wind": {
+      "fx": "independent gust trails",
+      "emit": "wing tips"
+    },
+    "ice": {
+      "fx": "independent frost",
+      "emit": "existing horns or core"
+    },
+    "light": {
+      "fx": "independent light",
+      "emit": "existing core"
+    },
+    "dark": {
+      "fx": "independent shadow",
+      "emit": "existing core"
+    },
+    "neutral": {
+      "fx": "independent impact",
+      "emit": "contact point"
+    }
+  },
+  "semanticReject": {
+    "idle": "Readable quiet loop, no attack or walking.",
+    "walk": "Repeatable travel cycle, stable camera and anchor.",
+    "run": "Distinct faster gait or flight, not merely repeated walk.",
+    "attack": "Physical impact endpoint, never ordinary movement.",
+    "hurt": "One visible recoil and recovery, not idle or attack.",
+    "ko": "End down or slack with support lost; no recovery, disappearing, or airborne KO.",
+    "revive": "Exact accepted KO to neutral, no snap, no generated claim for reverse reuse.",
+    "guard": "Sustain recognizable protective pose mid-clip then relax.",
+    "skill": "Distinct casting gesture, not ordinary attack, body only.",
+    "stun": "Unsteady body posture, no particles or stars.",
+    "taunt": "Readable challenge gesture, no travel.",
+    "charge": "Distinct held loaded terminal pose; no release.",
+    "release": "Exact accepted charge terminal at first frame; distinct release pose."
+  }
+}
