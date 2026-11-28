@@ -97,13 +97,57 @@
         "messageId": "b73b9246-5370-4769-b535-d50980d8edde",
         "instance": "antigravity"
       }
+    },
+    "576": {
+      "url": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/576#issuecomment-7246912553",
+      "receipt": {
+        "uploadHttp": 201,
+        "http": 202,
+        "rootCompleted": true,
+        "sendId": "pcbridge-fs-v46-corrected-run-20261129-v1",
+        "elapsedSeconds": 45,
+        "credentialExport": false,
+        "observed": "FIRE_S1|KEEP|White pupil glint from revised mother propagates across F00-F08; 4-leg trundle gait is grounded and readable in 1x inset.\nFIRE_S2|KEEP|White eye pixel stays anchored on snout F00-F08, solving head plate blend; quadruped trot shows clear paw lifts and weight shifts.\nFIRE_S3|KEEP|White eye glint remains readable against bright chest furnace across F00-F08; heavy behemoth stride maintains stable rock armor.\nWIND_S2|KEEP|16-frame loop articulates deep downstroke D0-D7 below spine and smooth recovery U0-U7; membrane intact, seamless U7-D0 loop.\nWIND_S3|KEEP|D0-D7 achieves full downward wing depression, U0-U7 provides fluid recovery without popping; dragon crest and tail stay stable.\nWATER_S1|KEEP|Eye patch removes F02-F03 cyan flare artifact, locking uniform golden iris and pupil across all F00-F08 frames and 1x insets.",
+        "messageBound": true,
+        "nodeCount": 1,
+        "jobState": "completed",
+        "model": "gemini-3.8-flash",
+        "threadId": "98a382c6-cd24-466e-b236-e9c7fcda3058",
+        "reviewMode": "EXACT_PINNED_CONTACT_SHEETS_NOT_VIDEO",
+        "oracleMatched": true,
+        "providerUsage": "UNKNOWN",
+        "since": 1795905638106,
+        "dispatch": true,
+        "attachments": [
+          {
+            "name": "fire-run.png",
+            "bytes": 35772,
+            "sha": "c569357906fda11220ba20eb9723318d55ec58bbe3f5e284d0674e06b2f2498a"
+          },
+          {
+            "name": "wind-run.png",
+            "bytes": 36509,
+            "sha": "f89f2143692e8d48794f1d96d3afe9bf903d525f64cfe82a92ac19a1a65c6a68"
+          },
+          {
+            "name": "water-eye.png",
+            "bytes": 24393,
+            "sha": "82b38a5db34790d75aaa188cc0a5416f74332ded70733b2db3bc3d35ccab7a06"
+          }
+        ],
+        "status": "VISUAL_REVIEW_RECEIPT_SCHEMA_PASS",
+        "noOtherAssignments": true,
+        "messageId": "b9defed2-e293-4996-96fd-961250aa809a",
+        "instance": "antigravity"
+      }
     }
   },
   "independentVisual": {
     "repairCandidates": 9,
     "cycleKeep": 8,
     "cycleReject": 7,
-    "fullApproval": false
+    "fullApproval": false,
+    "correctedCandidateKeeps": 6
   },
   "objectiveConflicts": {
     "woodPairs": [
@@ -236,7 +280,8 @@
     ],
     "waterS1Run": "F02/F03 cyan eye flash missed by BOT; derivative 28 pixels",
     "waterS3Skill": "BOT describes bite/attack despite KEEP; semantic conflict",
-    "waterS2Skill": "BOT agrees visible cyan effect F02-F06"
+    "waterS2Skill": "BOT agrees visible cyan effect F02-F06",
+    "correctedRuns": "All six KEEP are candidate only; WIND seamless playback not proved from enlarged stills; FIRE S1 four-leg assertion not verified and S2 bright speck concern remains."
   },
   "policy": "Do not use visual reviewer numerical assertions as objective measurements. Compare per-clip decoded pixels before duplicate claims; retain semantic HOLD independently. Limit future review to one action/family or explicitly numbered packet and separately verify frame-level evidence. No automatic promotion."
 }
