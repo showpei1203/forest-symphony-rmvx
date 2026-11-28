@@ -61,8 +61,8 @@
   },
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
-    "throughput": "Whole-family and cross-family batches, each provider wave max 3 initially, use proven paths. Prioritize filling distinct missing slots and new family identities over marginal cosmetic revisions, cap retries, maintain two parallel planning lanes but no unattended paid dispatch.",
-    "next": "All V43 12 waves consumed; no replay. Next exact Earth KO terminal transition candidate gate, Moon S2/S3 silhouette-guided identity repair/new family lane, and missing cycles for other selected identities. Wind repair requires pose controls. No owner ART or Godot integration claimed.",
+    "throughput": "Preserve 30–36 real-animation round target; parallel planning and batch reviewer packets, max 3 per bounded provider wave. Raw coverage, candidate and owner approval are distinct. Do not batch-repeat broken source identities; repair only affected candidates, no unattended paid dispatch.",
+    "next": "V4.4: HOLD FIRE source face; do not regenerate dependent clips before revised identity passes source review. EARTH RUN eye anchor repair and WIND RUN phase-conditioned wingbeat repair, plus parallel unrelated missing slots; no replay. All new art requires primary native/sequence plus independent visual review with exact artifact evidence; text-only BOT cannot satisfy visual gate. Target 30–36 real animations per production round only after gates/routes qualified.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
     "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types."
   },
@@ -219,19 +219,19 @@
       "identity": "SHJ_FIRE_001/S1",
       "family": "炎山",
       "sourceArchive": "1jirXBxCrvo93ZlbkV2tneXMW4SJls9Oi",
-      "identityStatus": "SELECTED_CANDIDATE_OR_APPROVED_SEPARATE",
+      "identityStatus": "V44_HOLD_SOURCE_FACE_REPAIR",
       "motions": {
-        "idle": "CANDIDATE",
-        "walk": "CANDIDATE",
-        "run": "V43_REVIEW",
-        "attack": "C3_OR_C4_KEEP_CANDIDATE",
-        "hurt": "V41_REVIEW_WEAK_RECOIL",
+        "idle": "V44_HOLD_SOURCE_FACE",
+        "walk": "V44_HOLD_SOURCE_FACE",
+        "run": "V44_HOLD_SOURCE_FACE",
+        "attack": "V44_HOLD_SOURCE_FACE",
+        "hurt": "V44_HOLD_SOURCE_FACE",
         "ko": "MISSING",
         "revive": "MISSING",
-        "guard": "V41_REVIEW_WEAK_GUARD",
-        "skill": "V43_REVIEW",
-        "stun": "V43_REVIEW",
-        "taunt": "V43_REVIEW",
+        "guard": "V44_HOLD_SOURCE_FACE",
+        "skill": "V44_HOLD_SOURCE_FACE",
+        "stun": "V44_HOLD_SOURCE_FACE",
+        "taunt": "V44_HOLD_SOURCE_FACE",
         "charge": "MISSING",
         "release": "MISSING"
       },
@@ -248,19 +248,19 @@
       "identity": "SHJ_FIRE_001/S2",
       "family": "炎山",
       "sourceArchive": "1jirXBxCrvo93ZlbkV2tneXMW4SJls9Oi",
-      "identityStatus": "SELECTED_CANDIDATE_OR_APPROVED_SEPARATE",
+      "identityStatus": "V44_HOLD_SOURCE_FACE_REPAIR",
       "motions": {
-        "idle": "CANDIDATE",
-        "walk": "CANDIDATE",
-        "run": "V43_KEEP_CANDIDATE",
-        "attack": "C3_OR_C4_KEEP_CANDIDATE",
-        "hurt": "V41_KEEP_CANDIDATE",
+        "idle": "V44_HOLD_SOURCE_FACE",
+        "walk": "V44_HOLD_SOURCE_FACE",
+        "run": "V44_HOLD_SOURCE_FACE",
+        "attack": "V44_HOLD_SOURCE_FACE",
+        "hurt": "V44_HOLD_SOURCE_FACE",
         "ko": "MISSING",
         "revive": "MISSING",
-        "guard": "V41_REVIEW_WRONG_GUARD_POSTURE",
-        "skill": "V43_KEEP_CANDIDATE",
-        "stun": "V43_KEEP_CANDIDATE",
-        "taunt": "V43_KEEP_CANDIDATE",
+        "guard": "V44_HOLD_SOURCE_FACE",
+        "skill": "V44_HOLD_SOURCE_FACE",
+        "stun": "V44_HOLD_SOURCE_FACE",
+        "taunt": "V44_HOLD_SOURCE_FACE",
         "charge": "MISSING",
         "release": "MISSING"
       },
@@ -277,19 +277,19 @@
       "identity": "SHJ_FIRE_001/S3",
       "family": "炎山",
       "sourceArchive": "1jirXBxCrvo93ZlbkV2tneXMW4SJls9Oi",
-      "identityStatus": "SELECTED_CANDIDATE_OR_APPROVED_SEPARATE",
+      "identityStatus": "V44_HOLD_SOURCE_FACE_REPAIR",
       "motions": {
-        "idle": "CANDIDATE",
-        "walk": "CANDIDATE",
-        "run": "V43_REVIEW",
-        "attack": "C4_SAFE_SELECTION_REVIEW",
-        "hurt": "V41_HOLD_EDGE_AND_SHAPE",
+        "idle": "V44_HOLD_SOURCE_FACE",
+        "walk": "V44_HOLD_SOURCE_FACE",
+        "run": "V44_HOLD_SOURCE_FACE",
+        "attack": "V44_HOLD_SOURCE_FACE",
+        "hurt": "V44_HOLD_SOURCE_FACE",
         "ko": "MISSING",
         "revive": "MISSING",
-        "guard": "V41_REVIEW_WRONG_GUARD_POSTURE",
-        "skill": "V43_REVIEW",
-        "stun": "V43_REVIEW",
-        "taunt": "V43_REVIEW",
+        "guard": "V44_HOLD_SOURCE_FACE",
+        "skill": "V44_HOLD_SOURCE_FACE",
+        "stun": "V44_HOLD_SOURCE_FACE",
+        "taunt": "V44_HOLD_SOURCE_FACE",
         "charge": "MISSING",
         "release": "MISSING"
       },
@@ -310,7 +310,7 @@
       "motions": {
         "idle": "CANDIDATE",
         "walk": "CANDIDATE",
-        "run": "V43_KEEP_CANDIDATE",
+        "run": "V44_HOLD_RUN_EYE_ANCHOR",
         "attack": "C3_OR_C4_KEEP_CANDIDATE",
         "hurt": "V41_REVIEW_WEAK_RECOIL",
         "ko": "MISSING",
@@ -339,7 +339,7 @@
       "motions": {
         "idle": "CANDIDATE",
         "walk": "CANDIDATE",
-        "run": "V43_KEEP_CANDIDATE",
+        "run": "V44_HOLD_RUN_EYE_ANCHOR",
         "attack": "C3_OR_C4_KEEP_CANDIDATE",
         "hurt": "V41_KEEP_CANDIDATE",
         "ko": "MISSING",
@@ -368,7 +368,7 @@
       "motions": {
         "idle": "CANDIDATE",
         "walk": "CANDIDATE",
-        "run": "V43_KEEP_CANDIDATE",
+        "run": "V44_HOLD_RUN_EYE_ANCHOR",
         "attack": "C4_SAFE_SELECTION_REVIEW",
         "hurt": "V41_KEEP_CANDIDATE",
         "ko": "MISSING",
@@ -397,7 +397,7 @@
       "motions": {
         "idle": "CANDIDATE",
         "walk": "CANDIDATE",
-        "run": "V43_HOLD",
+        "run": "V44_HOLD_RUN_WING_SEMANTICS",
         "attack": "C3_OR_C4_KEEP_CANDIDATE",
         "hurt": "V41_KEEP_CANDIDATE",
         "ko": "MISSING",
@@ -426,7 +426,7 @@
       "motions": {
         "idle": "CANDIDATE",
         "walk": "CANDIDATE",
-        "run": "V43_REVIEW",
+        "run": "V44_HOLD_RUN_WING_SEMANTICS",
         "attack": "BASELINE_REVIEW_C4_429_NO_REPLAY",
         "hurt": "V41_REVIEW_WEAK_RECOIL",
         "ko": "MISSING",
@@ -455,7 +455,7 @@
       "motions": {
         "idle": "CANDIDATE",
         "walk": "CANDIDATE",
-        "run": "V43_REVIEW",
+        "run": "V44_HOLD_RUN_WING_SEMANTICS",
         "attack": "C3_OR_C4_KEEP_CANDIDATE",
         "hurt": "V41_HOLD_EDGE_AND_SHAPE",
         "ko": "MISSING",
@@ -2596,5 +2596,102 @@
       "archive": "15FMJ1619S3gAjp_75Eb0vKZgVhpa9cif",
       "status": "COMPLETE_REVIEWED"
     }
+  },
+  "latestV44": {
+    "status": "USER_ART_DEFECTS_REOPENED_AND_OFFLINE_GATE_CANDIDATE",
+    "ownerReported": "FIRE all three face/eyes unreadable; EARTH all three RUN eyes unstable; WIND RUN S2/S3 no clear flapping. S1 visibly flaps but prior collapse HOLD remains.",
+    "rawCoverageUnchanged": true,
+    "affectedExistingMotionSlots": 33,
+    "fireSourceDependent": 27,
+    "earthRun": 3,
+    "windRun": 3,
+    "prior": {
+      "SHJ_FIRE_001/S1": {
+        "identityStatus": "SELECTED_CANDIDATE_OR_APPROVED_SEPARATE",
+        "motions": {
+          "idle": "CANDIDATE",
+          "walk": "CANDIDATE",
+          "run": "V43_REVIEW",
+          "attack": "C3_OR_C4_KEEP_CANDIDATE",
+          "hurt": "V41_REVIEW_WEAK_RECOIL",
+          "guard": "V41_REVIEW_WEAK_GUARD",
+          "skill": "V43_REVIEW",
+          "stun": "V43_REVIEW",
+          "taunt": "V43_REVIEW"
+        }
+      },
+      "SHJ_FIRE_001/S2": {
+        "identityStatus": "SELECTED_CANDIDATE_OR_APPROVED_SEPARATE",
+        "motions": {
+          "idle": "CANDIDATE",
+          "walk": "CANDIDATE",
+          "run": "V43_KEEP_CANDIDATE",
+          "attack": "C3_OR_C4_KEEP_CANDIDATE",
+          "hurt": "V41_KEEP_CANDIDATE",
+          "guard": "V41_REVIEW_WRONG_GUARD_POSTURE",
+          "skill": "V43_KEEP_CANDIDATE",
+          "stun": "V43_KEEP_CANDIDATE",
+          "taunt": "V43_KEEP_CANDIDATE"
+        }
+      },
+      "SHJ_FIRE_001/S3": {
+        "identityStatus": "SELECTED_CANDIDATE_OR_APPROVED_SEPARATE",
+        "motions": {
+          "idle": "CANDIDATE",
+          "walk": "CANDIDATE",
+          "run": "V43_REVIEW",
+          "attack": "C4_SAFE_SELECTION_REVIEW",
+          "hurt": "V41_HOLD_EDGE_AND_SHAPE",
+          "guard": "V41_REVIEW_WRONG_GUARD_POSTURE",
+          "skill": "V43_REVIEW",
+          "stun": "V43_REVIEW",
+          "taunt": "V43_REVIEW"
+        }
+      },
+      "SHJ_EARTH_001/S1": {
+        "identityStatus": "SELECTED_CANDIDATE_OR_APPROVED_SEPARATE",
+        "motions": {
+          "run": "V43_KEEP_CANDIDATE"
+        }
+      },
+      "SHJ_EARTH_001/S2": {
+        "identityStatus": "SELECTED_CANDIDATE_OR_APPROVED_SEPARATE",
+        "motions": {
+          "run": "V43_KEEP_CANDIDATE"
+        }
+      },
+      "SHJ_EARTH_001/S3": {
+        "identityStatus": "SELECTED_CANDIDATE_OR_APPROVED_SEPARATE",
+        "motions": {
+          "run": "V43_KEEP_CANDIDATE"
+        }
+      },
+      "SHJ_WIND_001/S1": {
+        "identityStatus": "SELECTED_CANDIDATE_OR_APPROVED_SEPARATE",
+        "motions": {
+          "run": "V43_HOLD"
+        }
+      },
+      "SHJ_WIND_001/S2": {
+        "identityStatus": "SELECTED_CANDIDATE_OR_APPROVED_SEPARATE",
+        "motions": {
+          "run": "V43_REVIEW"
+        }
+      },
+      "SHJ_WIND_001/S3": {
+        "identityStatus": "SELECTED_CANDIDATE_OR_APPROVED_SEPARATE",
+        "motions": {
+          "run": "V43_REVIEW"
+        }
+      }
+    },
+    "gateBlob": "6cadaa9ff71eb2ea052ace96d3cd0df027d38e84",
+    "offlineSyntheticChecks": 28,
+    "independentVisual": "NOT_RUN",
+    "newProviderClips": 0,
+    "newGenerations": 0,
+    "allV43WavesConsumed": true,
+    "regressionArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo",
+    "windWalkReference": "1PxHNtVmcL5wn701IDmkTqSGUB3RtZBJq"
   }
 }
