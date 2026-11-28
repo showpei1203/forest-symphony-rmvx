@@ -1,0 +1,5 @@
+# V4 failure and feedback
+- #481 malformed scope denied before provider. #482/#492 six actual clips completed no replay. 54 raw bytes matched, no edge, binary alpha.
+- S2 HURT cyan muzzle F03-F06 HOLD despite elemental negative prompts; overlapping body pixels not automatically erased. S3 HURT weak recoil REVIEW. V4.1 shorter body-only prompt and separate FX metadata is an untested correction hypothesis. Four KEEP candidates owner pending.
+- Three derived KO guide prototypes only; S3 long neck remains too upright, HOLD all until visual review; no paid KO or derived REVIVE claimed.
+- #483 pending runner canceled by concurrent T-C submission; zero jobs, no bot send. #486 parse failed before send due JavaScript replacement dollar-apostrophe expanding suffix and duplicating script. Fixed by replacement callback and line-count/function-count guards. #489 actual model text review complete, no replay; no visual authority. Shared Runner single active dispatch. V4.1 19 offline checks, 195 specs, no live provider validation. See Handoff and private pack SHA.
