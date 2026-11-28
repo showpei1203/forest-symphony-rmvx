@@ -12,3 +12,6 @@ V4.1 planMissingV41 filters only exact MISSING, so existing HOLD/REVIEW never en
 
 ## V4.1 continued live batch feedback
 #498 EARTH HURT S1 weak neck recoil REVIEW; S2/S3 KEEP candidate. #499 WIND HURT S1 KEEP, S2 resembles flight REVIEW, S3 F02/F07 edge and large shape change HOLD. #500 FIRE GUARD three REVIEW (weak lowering / legs extend rather than brace), no major extra FX. Raw PNG integrity and alpha are insufficient to establish correct motion. For GUARD prioritize actual protective key pose with sustained hold segment, no generic idle-to-idle retry; for wind S3 constrain wing extents. No paid replay of consumed jobs. #503 queued/pending, no verified new charge. Three source-verified Drive packages and exact ledger update in current Handoff.
+
+## Six-wave V4.1 closure
+#503 EARTH GUARD S1 KEEP, S2/S3 weak guard REVIEW; #504 WIND GUARD S1 KEEP, S2 weak wing fold REVIEW, S3 wing shape distortion HOLD. All 18 clips generated, 6 KEEP/9 REVIEW/3 HOLD. Translation-aligned QA 18 real clips, two FIRE S1 translation cases caught, other failures not detected. Require reviewed protective key and sustained hold for weak guards; never auto retry or treat numerical checks as ART. All six jobs consumed.
