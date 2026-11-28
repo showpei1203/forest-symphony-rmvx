@@ -1,3 +1,8 @@
+## 2026-11-28 D37 rejected / D38B actual 1280x928 pair — ART HOLD
+Actual six SAMPLE MAPS visually inspected from original archive. D37 image call again returned infographic, rejected, do not replay. D38A independent procedural Ground then full RGBA PAR; D38B upstream bridge landing canopy exclusion with identical Ground source SHA. Real 1280x928 native pair, 183 trees, 437611 transparent PAR pixels, fixed origin, zero-offset composite; structural PASS, visual bridge approaches clear, ART HOLD below reference style, no production promotion. Owner-only [private evidence ZIP](https://drive.google.com/file/d/1KXaTpUhS2czpg42cpuygoR-FhRB1bLCu/view) SHA/CRC readback verified; individual final PNGs verified. No new paid provider calls, no new Flow/Bot dispatch, no per-map Godot or merge. 0/12 art-approved, one new complete structural candidate. [Actual failure record and links](TC_D37_D38B_GROUND_PAR_FALLBACK_20261128.md). Next qualify genuinely isolated raw-art generation route or independent village candidate; do not mass-produce procedural fallback as accepted art.
+
+---
+
 ## 2026-11-28 — Owner separates T-C map production into independent conversation
 Continue existing T-C branch only. New independent launch handoff: [T_C_MAP_FACTORY_SPLIT_HANDOFF_20261128.md](../research/launch/T_C_MAP_FACTORY_SPLIT_HANDOFF_20261128.md). Initial target 12 complete Ground/PAR pairs across six biomes (maze + village), D37 new isolated art-only Ground then full PAR; D35 ART FAIL, D36 no valid artwork, no replay. No per-map Godot tests. T-B 100-monster task independent. Reference archive metadata verified link-shared; do not describe as owner-only. No new art, no spend, no runtime or merge in this handoff update.
 
