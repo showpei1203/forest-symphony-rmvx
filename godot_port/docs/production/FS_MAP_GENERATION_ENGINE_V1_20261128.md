@@ -1,0 +1,27 @@
+# 綠曲 Forest Symphony｜通用地圖生成引擎 v1 研發契約
+日期 2026-11-28；T-C 專屬分支；OWNER 最新方向：先成熟通用技術與 Prompt，暫不追求十二圖數量。狀態 COMPILER_CANDIDATE / ART_PIPELINE_NOT_QUALIFIED。不是已成熟的量產系統。
+
+## 1. 目標與現況
+以自然語言劇情描述轉成可遊玩場景，再產出風格一致的 Ground + Complete PAR。城鎮、村落、自然地形、迷宮、屋內、洞窟可共用規則；正式劇情、既有世界地名、事件不自行改寫。12張是第一批產品，不是技術成熟的替代指標。D35美術FAIL、D37 infographic FAIL、D38B結構PASS藝術HOLD；保留全部歷史，不重播、不量產程序化畫風。0/12藝術核准。Godot逐張測試依使用者指示省略。
+
+## 2. 三段 prompt（候選，不是已通過實際生成的封版）
+A. 劇情→Scene Blueprint：給文字規劃模型，不給圖像模型。
+「你是綠曲 RPG 的地圖設計師。根據使用者場景描述及 FS 正式世界設定，選擇 settlement / maze / interior，保持原劇情、NPC事件與地名。規劃同一個左上原點的畫布、地表材質、路徑寬度及像素中心線、出入口、地表區域、非地表物件的足點/占地、門腳點、橋兩端、保留通路。給出結構化 Scene Blueprint JSON，字段 id,type,size,material,mood,paths,exits,zones,objects,clear。把推定項目列於獨立備註而非圖像 prompt；不杜撰正式劇情，沒有指定就用可逆的場景設計預設。室內地板、地毯留地表；牆壁、家具、立體裝置完整放 PAR。自然迷宮有分岔可回路，聚落門口與道路連通。禁止要求圖像模型畫報告、文件、比較圖或進度。」
+B. Ground image：僅發送編譯器產出的 groundPrompt 與地表專用空間參考；每次單獨一張原畫，無報告上下文、工程清單、展示版面、文字。32px 世界尺度、3/4正投影、細密成簇像素、自然材質過渡、統一光照、同FS視覺語言；1280×928是參考，不將不支援尺寸冒稱原生。圖像生成後先實測尺寸，核對是否真正單張地表；如實際尺寸不同，需重新建立一致的像素藍圖而非暗中拉伸。凍結原始PNG SHA、實際尺寸、藝術判定與scenePlan；不以測試fixture假SHA代替真圖。
+C. Complete PAR image：使用原畫、同座標藍圖與編譯器 parPrompt，單獨產出整張真RGBA透明圖，所有非地表完整物件，橋與門腳點須吻合，不反切Master、不事後平移、不裁拼移植、不假透明。ground批准才允許編譯PAR；獨立保存PNG，原位合成只作檢視。模型是否真正支援這些參考輸入與透明，須實際確認。
+
+## 3. 可執行候選
+fs_scene_prompt_compiler_v1.mjs，commit f54f531637185d76fffbe35d11ea4ff9e3f38d57，blob a36a66d1fbe22b7aa0c31e3d39827cb63d81a2b7，readback exact。三個虛構測試scene：forest/settlement/inn；輸出兩階段 image prompt、共同 plan 和座標 SVG guide。17個實際離線檢查：每類四項（Ground-only、同guide、來源pin、沒有進度標籤）；另5項拒絕bad hash、wrong canvas、未接受藝術、改藍圖、不透明未通過。這些是編譯器測試，不是真實圖片/自動劇情理解/幾何路徑證明或圖像模型控制。SVG是布局示意而非最終原畫；目前尚無驗證可直接使用SVG作provider輸入，若需PNG需獨立渲染並驗證座標。Ground prompt目前仍描述未來物件預留，可能誘發模型畫物件；下一次真圖對照應將它改為無名留空區、把跨水路徑拆成兩岸、與PAR guide分開但同一座標。先修正這些上游條件，不加重QA框架。
+
+## 4. 研發實驗：最少變因、先解主問題
+R1 原畫輸出：新獨立明確payload route（優先Flow新場景與原圖下載，或合法受控顯式API）；不得重播D34/36/37的資訊圖路徑或#371已消耗Flow任務。確定輸出真PNG與實際尺寸；同一固定森林藍圖對照純prompt及帶座標參考；若A已合格不必浪費付費B。先記錄路由、模型、參考輸入、實際原圖、耗用與缺陷。禁止把失敗看板當素材。
+R2 空間約束：先一張合格Ground，再完整透明PAR。比較凍結Ground單參考與Ground+同座標guide（如支援）；只變更輸入約束，不同時換風格/尺寸。橋兩岸、門口、路徑、邊界與完整物件不能偏位。若模型不服從像素座標，換可控制空間的圖像生成路線，不反切、不無限prompt微修。
+R3 泛化：用同一版模板、不同描述完成至少森林迷宮、村落、室內各一對，依成果決定第二個不同場景/seed，至少每類兩個獨立成功候選才建議宣稱穩定，仍是建議門檻不是統計保證。先評圖再擴大正式12圖。每輪完整地圖為單位，藝術合格、生成可重複、保存回讀，無逐圖引擎測試。所有圖片/劇情私密內容留Drive，不上公開repo。現有SAMPLE MAPS權利未明，內部目視與描述，不直接傳第三方原始像素。
+
+## 5. 多模型分工（待實際派工）
+ChatGPT：主調度/場景藍圖/生成與最終美術判定。MausBot/Antigravity：非PC、文字分析，專注失敗原因假設、約束衝突、最小對照測試；不當視覺QA。Cherry：按需另一模型或文獻分析，特別評估圖像空間參考、透明輸出、固定畫布與風格一致；不重複同問題、不可假裝已執行。Flow：生成候選，需能實際提交新prompt、取得原PNG；既有#382只讀，不是可重用新圖生成。PixelLab：現有640×384真雙圖但藝術失敗且消耗50代，非預設。程序化D38B可借其座標規劃，不把畫風當標準。
+固定文本研究委派提案（非現行允許的Runner task）：「Analyze a two-pass classic pixel RPG map pipeline: opaque terrain first, immutable canvas then all non-ground objects in one transparent overlay. Prior failures: provider returned a dashboard instead of a raw image; valid 640x384 pair missed visual style; deterministic 1280x928 geometry looked too procedural. Propose 3 competing causes, a minimal discriminating test and concrete prompt edits, no tools, no files, no private assets, no code execution or image generation. Distinguish evidence from hypotheses.」
+實際讀取已驗證MausBot#438 fixed wood task源碼，不能拿它發新地圖題；現行Cherry只冷啟動已證明，非模型派工。新固定地圖分析任務/Cherry模型呼叫尚未驗證；本輪未派工，沒有獨立模型分析結果、無新增provider費用。不要重裝、不要繞過固定allowlist或存取憑證。
+
+## 6. 下一施工單位
+先把R1的顯式單張原畫路由與原圖取得做成真實可操作能力，再用同一套新版Prompt完成R2。技術成熟前暫緩擴圖。不得以編譯器、SOP、圖像工具的看板或歷史PASS代替真實原畫成果。
