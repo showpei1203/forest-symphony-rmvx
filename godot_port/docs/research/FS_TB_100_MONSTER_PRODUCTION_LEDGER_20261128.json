@@ -38,18 +38,18 @@
     "selectedIdentities": 16,
     "unassigned": 84,
     "plannedSlots": 1300,
-    "existingBaselineSlots": 141,
-    "missingBaselineSlots": 1159,
-    "missingWithinSelected": 67,
+    "existingBaselineSlots": 144,
+    "missingBaselineSlots": 1156,
+    "missingWithinSelected": 64,
     "fullMotionSetsVerified": 0,
     "alternativeAttackClips": 11,
-    "rawBaselineFrames": 1242,
+    "rawBaselineFrames": 1269,
     "alternateRawFrames": 126,
     "latestL8Holds": 3,
     "latestL8Keep": 5,
     "latestL8Review": 1,
     "derivedMotionSlots": 3,
-    "distinctProviderMotionSlots": 138,
+    "distinctProviderMotionSlots": 141,
     "alternateKOClips": 3,
     "latestL9ProviderFrames": 27,
     "latestL9DerivedPlaybackSlots": 26,
@@ -329,7 +329,7 @@
         "run": "V44_HOLD_RUN_EYE_ANCHOR",
         "attack": "C3_OR_C4_KEEP_CANDIDATE",
         "hurt": "V41_REVIEW_WEAK_RECOIL",
-        "ko": "MISSING",
+        "ko": "V48_RAW_CANDIDATE_HOLD",
         "revive": "MISSING",
         "guard": "V41_KEEP_CANDIDATE",
         "skill": "V43_KEEP_CANDIDATE",
@@ -344,7 +344,9 @@
       "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo",
       "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh",
       "v43StunArchive": "1IK3kd3jnRCztb9nn8KZq_seNw187ELnP",
-      "v43TauntArchive": "15FMJ1619S3gAjp_75Eb0vKZgVhpa9cif"
+      "v43TauntArchive": "15FMJ1619S3gAjp_75Eb0vKZgVhpa9cif",
+      "koCandidateArchive": "1Sshc0KyrAiCfIkRU7l5o-eEVkHVK8Cgr",
+      "reviveCandidateStatus": "V48_DERIVED_REVERSE_UNCOUNTED_HOLD"
     },
     {
       "slot": 11,
@@ -358,7 +360,7 @@
         "run": "V44_HOLD_RUN_EYE_ANCHOR",
         "attack": "C3_OR_C4_KEEP_CANDIDATE",
         "hurt": "V41_KEEP_CANDIDATE",
-        "ko": "MISSING",
+        "ko": "V48_RAW_CANDIDATE_HOLD",
         "revive": "MISSING",
         "guard": "V41_REVIEW_WEAK_GUARD",
         "skill": "V43_KEEP_CANDIDATE",
@@ -373,7 +375,9 @@
       "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo",
       "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh",
       "v43StunArchive": "1IK3kd3jnRCztb9nn8KZq_seNw187ELnP",
-      "v43TauntArchive": "15FMJ1619S3gAjp_75Eb0vKZgVhpa9cif"
+      "v43TauntArchive": "15FMJ1619S3gAjp_75Eb0vKZgVhpa9cif",
+      "koCandidateArchive": "1Sshc0KyrAiCfIkRU7l5o-eEVkHVK8Cgr",
+      "reviveCandidateStatus": "V48_DERIVED_REVERSE_UNCOUNTED_HOLD"
     },
     {
       "slot": 12,
@@ -387,7 +391,7 @@
         "run": "V44_HOLD_RUN_EYE_ANCHOR",
         "attack": "C4_SAFE_SELECTION_REVIEW",
         "hurt": "V41_KEEP_CANDIDATE",
-        "ko": "MISSING",
+        "ko": "V48_RAW_CANDIDATE_HOLD",
         "revive": "MISSING",
         "guard": "V41_REVIEW_WEAK_GUARD",
         "skill": "V43_KEEP_CANDIDATE",
@@ -402,7 +406,9 @@
       "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo",
       "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh",
       "v43StunArchive": "1IK3kd3jnRCztb9nn8KZq_seNw187ELnP",
-      "v43TauntArchive": "15FMJ1619S3gAjp_75Eb0vKZgVhpa9cif"
+      "v43TauntArchive": "15FMJ1619S3gAjp_75Eb0vKZgVhpa9cif",
+      "koCandidateArchive": "1Sshc0KyrAiCfIkRU7l5o-eEVkHVK8Cgr",
+      "reviveCandidateStatus": "V48_DERIVED_REVERSE_UNCOUNTED_HOLD"
     },
     {
       "slot": 13,
@@ -3485,5 +3491,111 @@
       "scriptBlob": "e884807f798a0a0c2efdf9d6f5ff72b4c45795b4",
       "gateTests": 3
     }
+  },
+  "latestV48": {
+    "status": "EARTH_KO_RAW_SAVED_WATER_REPAIRS_IN_PROGRESS",
+    "newBaselineClips": 3,
+    "newProviderFrames": 27,
+    "reportedGenerations": 3,
+    "records": {
+      "EARTH_S1_KO": {
+        "source_sha256": "cb36815bcf71b6a23887068844cab4762d025a9644ee0f4d95311cd6164939bc",
+        "motion": "KO",
+        "endpoint_sha256": "b17ffcb387abdaff01919d6479d28c514bd09bdba7525b878667ab8c4bc00492",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          32,
+          32
+        ],
+        "generations": 1,
+        "art": "V48_HOLD_INDEPENDENT_VISUAL_PENDING",
+        "seed": 2026114801,
+        "prompt_sha256": "12dacdc18fa797335572dab89195f380d898bed808afcf1c94375a7194ba3841",
+        "job_id": "9404043a-85d2-4649-a56c-4f4acc71059f",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "e90a6e65c73f1fdfdf7df06d517558f65f759f42127b7c46639887a5e4d74964",
+        "bytes": 15182,
+        "archive": "13G-6r3Tebb2yGAewzb1Ne2XeS75b5pZ_",
+        "issue": 585,
+        "receipt": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/585#issuecomment-7247242815"
+      },
+      "EARTH_S2_KO": {
+        "source_sha256": "20940b5ead18c7eafd937b9bc6c0b6a1e0b6331b5b6a8a74fdecbd43e5573254",
+        "motion": "KO",
+        "endpoint_sha256": "2fcc573ee8d50f19bcf04a118b534f6239f8585ae3574e6ad60945cd4cbfbac4",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          48,
+          48
+        ],
+        "generations": 1,
+        "art": "V48_HOLD_INDEPENDENT_VISUAL_PENDING",
+        "seed": 2026114802,
+        "prompt_sha256": "b27367d25c2d54c8143b8c7332b27cb0968216cc1f6070266fc36b16f70d6b81",
+        "job_id": "2925ff35-7413-4d14-8a69-2d0e1b45c133",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "b15244b7475267ac7e9aa1384fdd054d381cd94a2f30a8220d54f168cd2c75fc",
+        "bytes": 29200,
+        "archive": "1rBM7L42F_Up7g2QOIyTX9Wn_2FZCPOaJ",
+        "issue": 585,
+        "receipt": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/585#issuecomment-7247242815"
+      },
+      "EARTH_S3_KO": {
+        "source_sha256": "179b895046ab8b9ec4706df8ad4470375d5e2fc39968329d80e48bde77134754",
+        "motion": "KO",
+        "endpoint_sha256": "212532e20151a52332db23ecb5410ec50a54dda9a33f665049ce2fe43aac9e36",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          64,
+          64
+        ],
+        "generations": 1,
+        "art": "V48_HOLD_INDEPENDENT_VISUAL_PENDING",
+        "seed": 2026114803,
+        "prompt_sha256": "3efffe3ae69720cd0ad009f076304fda056fba38ba3b4a7b01408ad0bdc4b045",
+        "job_id": "b5d21622-b3c7-43ee-8a4a-910387890d03",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "bf543daea8431a8027c415d96f3fe903492faf7b550d46c3f0183c38e2f1d686",
+        "bytes": 43564,
+        "archive": "1RI2POzhq3KkZW8eIW7ac7yNMMDFfHEk1",
+        "issue": 585,
+        "receipt": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/585#issuecomment-7247242815"
+      }
+    },
+    "derivedReviveCandidates": 3,
+    "derivedCounted": 0,
+    "ownerApprovedNew": 0,
+    "pack": {
+      "id": "1Sshc0KyrAiCfIkRU7l5o-eEVkHVK8Cgr",
+      "sha256": "1ee73038c559ac7403736c81b151adaad61b627e84a0e188a07e5a7575d411ac",
+      "bytes": 295623
+    },
+    "qaPack": {
+      "id": "12qN1OdsOSitUj-k8X6sFrNLjHXNNLdax",
+      "sha256": "02d53eaab3343b3cb9fa177cd3cb566c00cdd03cb35c7a03f53ad4db869e4504",
+      "bytes": 156819,
+      "clips": 11,
+      "frames": 99
+    },
+    "previousBotReview": {
+      "issue": 581,
+      "receipt": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/581#issuecomment-7247110304",
+      "keeps": 8,
+      "rejects": 1,
+      "review": "WATER_STUN_S1|KEEP|Grounded dazed sway on spot; head tilts and slumps F02-F05 without translation; horn and biped stance remain intact; no FX.\nWATER_STUN_S2|KEEP|Quadruped drunken balance wobble; head rolls side to side F03-F05 while 4 paws remain planted on spot; tail orb stable; no FX.\nWATER_STUN_S3|KEEP|Neck droops limp and sways F02-F05 with buckle in spine; all 4 feet maintain ground contact; antler structure intact; no FX.\nWOOD_TAUNT_S1|KEEP|Puffs chest and tilts beak up in cocky challenge pose F01-F04; winglets flutter in place; sprout crest stable; no FX.\nWOOD_TAUNT_S2|KEEP|Chest expands and beak opens wide in screech challenge F04-F05; brow horns and facial disc stable; grounded stance; no FX.\nWOOD_TAUNT_S3|KEEP|Stationary territorial dominance display; wings flare wide and chest puffs F02-F05; antler crown and talons stable; no FX.\nWATER_TAUNT_S1|KEEP|Playful crouch-wiggle transitions into proud chest puff challenge F02-F06; biped legs planted, horn stable; no added FX.\nWATER_TAUNT_S2|REJECT|Violates no-FX constraint: bright cyan spark bursts and slash lines are baked onto front paws and chest in F02-F05.\nWATER_TAUNT_S3|KEEP|Regal rear-up on hind legs F02-F05 creates imposing tall silhouette; smooth four-leg landing F06-F08; antlers solid; no FX.",
+      "primaryConflict": "WATER_S3_TAUNT KEEP contradicts fixed quadruped posture and misses F04 detached cyan pixels",
+      "art": "HOLD"
+    },
+    "pendingWaterSkillIssue": 587,
+    "remainingWaterTaunt": "NOT_DISPATCHED",
+    "noReplayIssues": [
+      581,
+      585
+    ],
+    "preflight": 583,
+    "negative": 584
   }
 }
