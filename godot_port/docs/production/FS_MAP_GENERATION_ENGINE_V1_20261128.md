@@ -1,4 +1,8 @@
 # 綠曲 Forest Symphony｜通用地圖生成引擎 v1 研發契約
+
+## 2026-11-29 D44 measured experiment
+One true native transparent overlay obtained from D43 shape-guide artwork-only cue. 8 independent trees and bridge, 1473x1068, frozen D41 Ground, no geometry changes. No new acceptance: bridge off target, excessive crown spread, weak solid opacity. New #521 text-only Bot critique (36 seconds) suggested solid interiors and bridge bounds; subsequent two images were mixed opaque maps, not PAR. Do not assume prompt fixes are verified. Preserve natural edge alpha; no automatic threshold or post-shift. Reuse D44 raw candidate and measured defect evidence, prioritize isolated explicit object-only request. Suggested experimental cue (not a proven provider prompt): eight individual solid oak objects with exposed roots and one horizontal wooden bridge on clear transparent canvas; match exact guide bounds, fully opaque interiors, transparent inter-object space. Ground and PAR remain separate. See CURRENT_HANDOFF for all raw dimensions, hashes, Drive links and rejection evidence; approved maps 0/12.
+
 日期 2026-11-28；T-C 專屬分支；OWNER 最新方向：先成熟通用技術與 Prompt，暫不追求十二圖數量。狀態 COMPILER_CANDIDATE / ART_PIPELINE_NOT_QUALIFIED。不是已成熟的量產系統。
 
 ## 2026-11-28 — D43 larger work unit: measured layer critique and three-scene shape-guide factory; live art HOLD
