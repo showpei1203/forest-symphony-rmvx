@@ -3765,7 +3765,7 @@
     }
   },
   "latestV49": {
-    "status": "21_PROVIDER_UNITS_COMPLETE_ART_HOLD_BOT_REVIEW_PENDING",
+    "status": "21_PROVIDER_UNITS_COMPLETE_ART_HOLD_CHARGE_BOT_COMPLETE_SCHEMA_INCOMPLETE_MOON_REVIEW_SUBMITTED",
     "totalProviderUnits": 21,
     "totalProviderFrames": 189,
     "totalReportedGenerations": 21,
@@ -4333,6 +4333,57 @@
       "RUN bound too subtle, WALK F01/02 facial drift, GUARD head turns away; independent semantic review pending"
     ],
     "pendingProviderJobs": 0,
-    "pendingBotIssue": 601
+    "pendingBotIssue": 603,
+    "chargeReview": {
+      "issue": 601,
+      "receipt": {
+        "uploadHttp": 201,
+        "http": 202,
+        "phase": "SEND",
+        "rootCompleted": true,
+        "sendId": "pcbridge-fs-v49-charge-review-20261129-v1",
+        "elapsedSeconds": 66,
+        "credentialExport": false,
+        "observed": "WOOD_S1_CHARGE|KEEP|Crouches low F02-F05, drawing crest and neck back into coiling compression; no FX; stays grounded.\nWOOD_S1_RELEASE|KEEP|Decisive forward peck thrust F02-F04 with smooth recovery to upright stance F07-F08; no added FX.\nWOOD_S2_CHARGE|KEEP|Sinks into deep coiling predatory crouch F02-F06; brow horns back, clear loading; no particles.\nWOOD_S2_RELEASE|KEEP|Snaps into forward lunge strike F02-F04, recovering cleanly to upright posture F07-F08; no FX.\nWOOD_S3_CHARGE|REJECT|F05 exhibits conspicuous white dotted outline around crown and canopy; stray white dots in F06-F07.\nWOOD_S3_RELEASE|KEEP|Decisive forward strike F02-F04 and clean recovery F06-F08; zero white/cyan FX; talons stay grounded.\nWATER_S1_CHARGE|KEEP|Deep backward crouch and chest coil F02-F05 show clear physical breath loading; zero stray particles.\nWATER_S1_RELEASE|REJECT|F03 has detached white particle debris floating in front of and beneath muzzle; violates no-FX rule.\nWATER_S2_CHARGE|REJECT|F06-F08 and END have attached bright white FX blob covering lower snout and jaw, violating no-FX rule.\nWATER_S2_RELEASE|REJECT|F02-F04 has stray white particle clouds floating above ears and dorsal spine, violating no-FX rule.\nWATER_S3_CHARGE|KEEP|Neck coils back deeply F02-F05 while 4 legs stay planted; rock-solid antlers; zero white/cyan FX.\nWATER_S3_RELEASE|KEEP|Forward lunging strike gesture F02-F04 with clean return to neutral stance F06-F08; zero stray FX.\nWATER_S1_KO|REJECT|Fails grounded collapse: candidate floats mid-air in tipped tumble pose; eye remains open with pupil.\nWATER_S2_KO|KEEP|Complete grounded collapse with belly and 4 paws flat on floor; eye fully closed; anatomy intact.\nWATER_S3_KO|KEEP|Full resting ground collapse with serpentine body and limbs flat; eye closed; antlers stay intact.",
+        "messageBound": true,
+        "nodeCount": 1,
+        "attachments": [
+          {
+            "name": "WOOD.png",
+            "bytes": 60632,
+            "sha": "d65cca3c0cee2a6d10719676e519c2f8274f18a7d97fcc882ee3dd0f9ee47f14"
+          },
+          {
+            "name": "WATER.png",
+            "bytes": 58242,
+            "sha": "c91920cc327db9557c888592985f1cdf83d8fd836e53a8778ad494f6d89ae4ac"
+          },
+          {
+            "name": "WATER_KO_GUIDES.png",
+            "bytes": 19590,
+            "sha": "7c3873b529b7c42c727640fb5c8354635732080ddce8485261a57cb184b58f60"
+          }
+        ],
+        "jobState": "completed",
+        "model": "gemini-3.8-flash",
+        "threadId": "98a382c6-cd24-466e-b236-e9c7fcda3058",
+        "reviewMode": "EXACT_PINNED_CONTACT_SHEETS_NOT_VIDEO",
+        "oracleMatched": false,
+        "providerUsage": "UNKNOWN",
+        "since": 1795909712440,
+        "dispatch": true,
+        "uploadCount": 3,
+        "status": "COMPLETED_RECEIPT_INCOMPLETE",
+        "noOtherAssignments": true,
+        "messageId": "bd42080f-5328-487c-bdb4-370588f4890d",
+        "instance": "antigravity"
+      },
+      "validActionRows": 12,
+      "keep": 8,
+      "reject": 4,
+      "guideRowsManualOnly": 3,
+      "primaryOverride": "WATER_S3_RELEASE edge F03/F04 HOLD",
+      "autoPromotion": false
+    }
   }
 }
