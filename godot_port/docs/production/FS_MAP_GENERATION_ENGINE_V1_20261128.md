@@ -1,6 +1,9 @@
 # 綠曲 Forest Symphony｜通用地圖生成引擎 v1 研發契約
 日期 2026-11-28；T-C 專屬分支；OWNER 最新方向：先成熟通用技術與 Prompt，暫不追求十二圖數量。狀態 COMPILER_CANDIDATE / ART_PIPELINE_NOT_QUALIFIED。不是已成熟的量產系統。
 
+## 最新實作增補（同輪最終版本）
+編譯器最新 commit b16dbdcf164729c8f1b85f6bc25609a54a2879c0 / blob 6936c05076e2e291beb0e3c4177680bb81e58c1d；原17項擴至29/29實際離線檢查，來源完整回讀相同。Ground prompt將非地表物件名稱替換成無名矩形預留區；groundGuideSVG去掉物件占地與腳點標記，PAR layoutSVG保留完整布局；水面在地表guide中覆蓋道路，森林側徑停於西岸，村屋門腳點各有連接路徑。兩階段共享座標與凍結blueprint。先前第3節所述未拆guide的問題已修改；模型是否接受參考並遵守，仍未實測。初次擴展檢查錯把地板材質hearth floor中合法的hearth當物件名；修正檢查為排除物件footprint語句，不更改藝術標準。無新圖、無Bot/Cherry真實推論、無付費API、無Godot。下一步實際接通原畫生成輸出，不再擴建無關測試工具。
+
 ## 1. 目標與現況
 以自然語言劇情描述轉成可遊玩場景，再產出風格一致的 Ground + Complete PAR。城鎮、村落、自然地形、迷宮、屋內、洞窟可共用規則；正式劇情、既有世界地名、事件不自行改寫。12張是第一批產品，不是技術成熟的替代指標。D35美術FAIL、D37 infographic FAIL、D38B結構PASS藝術HOLD；保留全部歷史，不重播、不量產程序化畫風。0/12藝術核准。Godot逐張測試依使用者指示省略。
 
