@@ -3493,7 +3493,7 @@
     }
   },
   "latestV48": {
-    "status": "EARTH_KO_RAW_SAVED_WATER_REPAIRS_IN_PROGRESS",
+    "status": "SEVEN_PROVIDER_UNITS_COMPLETE_ALL_ART_HOLD",
     "newBaselineClips": 3,
     "newProviderFrames": 27,
     "reportedGenerations": 3,
@@ -3589,13 +3589,117 @@
       "primaryConflict": "WATER_S3_TAUNT KEEP contradicts fixed quadruped posture and misses F04 detached cyan pixels",
       "art": "HOLD"
     },
-    "pendingWaterSkillIssue": 587,
-    "remainingWaterTaunt": "NOT_DISPATCHED",
+    "pendingWaterSkillIssue": null,
+    "remainingWaterTaunt": "COMPLETE",
     "noReplayIssues": [
       581,
-      585
+      585,
+      587,
+      588
     ],
     "preflight": 583,
-    "negative": 584
+    "negative": 584,
+    "repairRecords": {
+      "WATER_S2_SKILL": {
+        "source_sha256": "de59595a68e73b217cbbcd830e00a9cf9d9209deb61fc0c6f0154a8cb122d0f0",
+        "motion": "SKILL",
+        "endpoint_sha256": "de59595a68e73b217cbbcd830e00a9cf9d9209deb61fc0c6f0154a8cb122d0f0",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          64,
+          64
+        ],
+        "generations": 1,
+        "art": "V48_HOLD_INDEPENDENT_VISUAL_PENDING",
+        "seed": 2026114804,
+        "prompt_sha256": "7d0eaba4f8d967ad3471961ec3bb2be6770a79660207dbf5bc993fce17251353",
+        "job_id": "1f3fde08-1b1b-410b-8701-cff1c6b93734",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "51d9d8ff395bf0a4abc22c4f7aa0bb7c4b7f2413cb47f6884528d01970196369",
+        "bytes": 27125,
+        "archive": "1Cc0_qlU2Rw1dV9j__3H121jn3ZiPedK9",
+        "issue": 587,
+        "receipt": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/587#issuecomment-7247275286"
+      },
+      "WATER_S3_SKILL": {
+        "source_sha256": "96b99a49bd8f27d727d7dcdc2c5651117b06338d24d822b6c64256f4d00e7760",
+        "motion": "SKILL",
+        "endpoint_sha256": "96b99a49bd8f27d727d7dcdc2c5651117b06338d24d822b6c64256f4d00e7760",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          48,
+          48
+        ],
+        "generations": 1,
+        "art": "V48_HOLD_INDEPENDENT_VISUAL_PENDING",
+        "seed": 2026114805,
+        "prompt_sha256": "4e6f84ea2b8988c1a2d2ac804f6a76f770f1d6d192f4befb14fef949058cfc0a",
+        "job_id": "bb919913-f7c9-462b-9b18-1c8a1c3e1a67",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "5b883b2213759d794fe4573051bda4736d835c030e81fa529fdc1edc4057aa13",
+        "bytes": 27464,
+        "archive": "129vupxIeADbercHxlzVEeIDt_IGsHeRZ",
+        "issue": 587,
+        "receipt": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/587#issuecomment-7247275286"
+      },
+      "WATER_S2_TAUNT": {
+        "source_sha256": "de59595a68e73b217cbbcd830e00a9cf9d9209deb61fc0c6f0154a8cb122d0f0",
+        "motion": "TAUNT",
+        "endpoint_sha256": "de59595a68e73b217cbbcd830e00a9cf9d9209deb61fc0c6f0154a8cb122d0f0",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          64,
+          64
+        ],
+        "generations": 1,
+        "art": "V48_HOLD_INDEPENDENT_VISUAL_PENDING",
+        "seed": 2026114806,
+        "prompt_sha256": "16e48a8e920acb36491cf47dfb852f8187e51ecc85f22742d77c2205d374f114",
+        "job_id": "8e59a46a-6bc0-4cb6-81be-e971d510ba54",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "efa2b6dbfcf9535ff375ac0da324e83ec4c4cfaad29c77990210119113661de9",
+        "bytes": 29323,
+        "archive": "1xfcpzxuo2LMns4tbxCWAqpCYzeRqHqP-",
+        "issue": 588,
+        "receipt": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/588#issuecomment-7247299746"
+      },
+      "WATER_S3_TAUNT": {
+        "source_sha256": "96b99a49bd8f27d727d7dcdc2c5651117b06338d24d822b6c64256f4d00e7760",
+        "motion": "TAUNT",
+        "endpoint_sha256": "96b99a49bd8f27d727d7dcdc2c5651117b06338d24d822b6c64256f4d00e7760",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          48,
+          48
+        ],
+        "generations": 1,
+        "art": "V48_HOLD_INDEPENDENT_VISUAL_PENDING",
+        "seed": 2026114807,
+        "prompt_sha256": "cbd7f7c36d553739257d5a8978da1f076b56b05ab3573c0ca8275783bfeae3e2",
+        "job_id": "6bc2652c-29ed-46c0-a6ab-596d91842fee",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "05b6f2d74348ee54f0dd477e935dbd6d6f3916c376fa25b2405ac922b0aab310",
+        "bytes": 26782,
+        "archive": "1WO7zhhOR2oeXSSD3epeaGDIsGpYdandR",
+        "issue": 588,
+        "receipt": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/588#issuecomment-7247299746"
+      }
+    },
+    "repairProviderClips": 4,
+    "repairProviderFrames": 36,
+    "totalProviderUnits": 7,
+    "totalProviderFrames": 63,
+    "totalReportedGenerations": 7,
+    "waterPack": {
+      "id": "1mOn63X3PtqsIAlIn5OZE7kmJQ9U0LL-X",
+      "sha256": "41eda46e3ce345dc87f0d96e3455827bd17c8256f37c9b02b45267d920420be9",
+      "bytes": 324461,
+      "notes": "4 repair clips only, no new baseline counts; S2 SKILL no visible FX, novel color pixels max 54->5; S2 TAUNT still detached F04/F05; S3 SKILL edge contact F01-03; S3 TAUNT cleaner but motion distinction uncertain. Same-position exact matching only F00 for both same-stage pairs."
+    },
+    "pendingProviderJobs": 0
   }
 }
