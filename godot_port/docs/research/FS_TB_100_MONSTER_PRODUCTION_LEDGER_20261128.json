@@ -38,18 +38,18 @@
     "selectedIdentities": 16,
     "unassigned": 84,
     "plannedSlots": 1300,
-    "existingBaselineSlots": 99,
-    "missingBaselineSlots": 1201,
-    "missingWithinSelected": 109,
+    "existingBaselineSlots": 108,
+    "missingBaselineSlots": 1192,
+    "missingWithinSelected": 100,
     "fullMotionSetsVerified": 0,
     "alternativeAttackClips": 11,
-    "rawBaselineFrames": 864,
+    "rawBaselineFrames": 945,
     "alternateRawFrames": 126,
     "latestL8Holds": 3,
     "latestL8Keep": 5,
     "latestL8Review": 1,
     "derivedMotionSlots": 3,
-    "distinctProviderMotionSlots": 96,
+    "distinctProviderMotionSlots": 105,
     "alternateKOClips": 3,
     "latestL9ProviderFrames": 27,
     "latestL9DerivedPlaybackSlots": 26,
@@ -62,7 +62,7 @@
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
     "throughput": "Whole-family and cross-family batches, each provider wave max 3 initially, use proven paths. Prioritize filling distinct missing slots and new family identities over marginal cosmetic revisions, cap retries, maintain two parallel planning lanes but no unattended paid dispatch.",
-    "next": "Continue V43 STUN/TAUNT fixed waves; #515 FIRE STUN already submitted; no replay.",
+    "next": "Continue TAUNT fixed waves; #518 FIRE TAUNT already submitted; no replay.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
     "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types."
   },
@@ -230,7 +230,7 @@
         "revive": "MISSING",
         "guard": "V41_REVIEW_WEAK_GUARD",
         "skill": "V43_REVIEW",
-        "stun": "MISSING",
+        "stun": "V43_REVIEW",
         "taunt": "MISSING",
         "charge": "MISSING",
         "release": "MISSING"
@@ -239,7 +239,8 @@
       "v41HurtArchive": "1kPwt3hbiW56YaV06Jm67FlGalzahYPzX",
       "v41GuardArchive": "1u9Z0FkC9x1UUdcax3HSnJcfY7zEGMfB8",
       "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo",
-      "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh"
+      "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh",
+      "v43StunArchive": "1IK3kd3jnRCztb9nn8KZq_seNw187ELnP"
     },
     {
       "slot": 8,
@@ -257,7 +258,7 @@
         "revive": "MISSING",
         "guard": "V41_REVIEW_WRONG_GUARD_POSTURE",
         "skill": "V43_KEEP_CANDIDATE",
-        "stun": "MISSING",
+        "stun": "V43_KEEP_CANDIDATE",
         "taunt": "MISSING",
         "charge": "MISSING",
         "release": "MISSING"
@@ -266,7 +267,8 @@
       "v41HurtArchive": "1kPwt3hbiW56YaV06Jm67FlGalzahYPzX",
       "v41GuardArchive": "1u9Z0FkC9x1UUdcax3HSnJcfY7zEGMfB8",
       "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo",
-      "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh"
+      "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh",
+      "v43StunArchive": "1IK3kd3jnRCztb9nn8KZq_seNw187ELnP"
     },
     {
       "slot": 9,
@@ -284,7 +286,7 @@
         "revive": "MISSING",
         "guard": "V41_REVIEW_WRONG_GUARD_POSTURE",
         "skill": "V43_REVIEW",
-        "stun": "MISSING",
+        "stun": "V43_REVIEW",
         "taunt": "MISSING",
         "charge": "MISSING",
         "release": "MISSING"
@@ -293,7 +295,8 @@
       "v41HurtArchive": "1kPwt3hbiW56YaV06Jm67FlGalzahYPzX",
       "v41GuardArchive": "1u9Z0FkC9x1UUdcax3HSnJcfY7zEGMfB8",
       "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo",
-      "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh"
+      "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh",
+      "v43StunArchive": "1IK3kd3jnRCztb9nn8KZq_seNw187ELnP"
     },
     {
       "slot": 10,
@@ -311,7 +314,7 @@
         "revive": "MISSING",
         "guard": "V41_KEEP_CANDIDATE",
         "skill": "V43_KEEP_CANDIDATE",
-        "stun": "MISSING",
+        "stun": "V43_REVIEW",
         "taunt": "MISSING",
         "charge": "MISSING",
         "release": "MISSING"
@@ -320,7 +323,8 @@
       "v41HurtArchive": "1xY7RBU6YxOP7vmmjZ8OIHwn0JPoL5i_e",
       "v41GuardArchive": "1eeeIBrM2jmPSJPVuPpltbKfLFwkflS78",
       "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo",
-      "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh"
+      "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh",
+      "v43StunArchive": "1IK3kd3jnRCztb9nn8KZq_seNw187ELnP"
     },
     {
       "slot": 11,
@@ -338,7 +342,7 @@
         "revive": "MISSING",
         "guard": "V41_REVIEW_WEAK_GUARD",
         "skill": "V43_KEEP_CANDIDATE",
-        "stun": "MISSING",
+        "stun": "V43_KEEP_CANDIDATE",
         "taunt": "MISSING",
         "charge": "MISSING",
         "release": "MISSING"
@@ -347,7 +351,8 @@
       "v41HurtArchive": "1xY7RBU6YxOP7vmmjZ8OIHwn0JPoL5i_e",
       "v41GuardArchive": "1eeeIBrM2jmPSJPVuPpltbKfLFwkflS78",
       "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo",
-      "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh"
+      "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh",
+      "v43StunArchive": "1IK3kd3jnRCztb9nn8KZq_seNw187ELnP"
     },
     {
       "slot": 12,
@@ -365,7 +370,7 @@
         "revive": "MISSING",
         "guard": "V41_REVIEW_WEAK_GUARD",
         "skill": "V43_KEEP_CANDIDATE",
-        "stun": "MISSING",
+        "stun": "V43_KEEP_CANDIDATE",
         "taunt": "MISSING",
         "charge": "MISSING",
         "release": "MISSING"
@@ -374,7 +379,8 @@
       "v41HurtArchive": "1xY7RBU6YxOP7vmmjZ8OIHwn0JPoL5i_e",
       "v41GuardArchive": "1eeeIBrM2jmPSJPVuPpltbKfLFwkflS78",
       "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo",
-      "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh"
+      "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh",
+      "v43StunArchive": "1IK3kd3jnRCztb9nn8KZq_seNw187ELnP"
     },
     {
       "slot": 13,
@@ -392,7 +398,7 @@
         "revive": "MISSING",
         "guard": "V41_KEEP_CANDIDATE",
         "skill": "V43_REVIEW",
-        "stun": "MISSING",
+        "stun": "V43_HOLD",
         "taunt": "MISSING",
         "charge": "MISSING",
         "release": "MISSING"
@@ -401,7 +407,8 @@
       "v41HurtArchive": "1G3XjN_ps_gPmQ489j7cLJH-LNfWmEWzK",
       "v41GuardArchive": "1WECtNdkj1g-Dk0MN5QiO4tiXLkaGTAzJ",
       "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo",
-      "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh"
+      "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh",
+      "v43StunArchive": "1IK3kd3jnRCztb9nn8KZq_seNw187ELnP"
     },
     {
       "slot": 14,
@@ -419,7 +426,7 @@
         "revive": "MISSING",
         "guard": "V41_REVIEW_WEAK_GUARD",
         "skill": "V43_REVIEW",
-        "stun": "MISSING",
+        "stun": "V43_HOLD",
         "taunt": "MISSING",
         "charge": "MISSING",
         "release": "MISSING"
@@ -428,7 +435,8 @@
       "v41HurtArchive": "1G3XjN_ps_gPmQ489j7cLJH-LNfWmEWzK",
       "v41GuardArchive": "1WECtNdkj1g-Dk0MN5QiO4tiXLkaGTAzJ",
       "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo",
-      "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh"
+      "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh",
+      "v43StunArchive": "1IK3kd3jnRCztb9nn8KZq_seNw187ELnP"
     },
     {
       "slot": 15,
@@ -446,7 +454,7 @@
         "revive": "MISSING",
         "guard": "V41_HOLD_WING_SHAPE",
         "skill": "V43_REVIEW",
-        "stun": "MISSING",
+        "stun": "V43_REVIEW",
         "taunt": "MISSING",
         "charge": "MISSING",
         "release": "MISSING"
@@ -455,7 +463,8 @@
       "v41HurtArchive": "1G3XjN_ps_gPmQ489j7cLJH-LNfWmEWzK",
       "v41GuardArchive": "1WECtNdkj1g-Dk0MN5QiO4tiXLkaGTAzJ",
       "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo",
-      "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh"
+      "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh",
+      "v43StunArchive": "1IK3kd3jnRCztb9nn8KZq_seNw187ELnP"
     },
     {
       "slot": 16,
@@ -2493,12 +2502,12 @@
     "allSixWavesComplete": true
   },
   "latestV43": {
-    "providerClips": 18,
-    "providerFrames": 162,
-    "providerReportedGenerations": 18,
-    "keep": 8,
-    "review": 9,
-    "hold": 1,
+    "providerClips": 27,
+    "providerFrames": 243,
+    "providerReportedGenerations": 27,
+    "keep": 11,
+    "review": 13,
+    "hold": 3,
     "run": {
       "issues": [
         507,
@@ -2541,6 +2550,20 @@
         46152754377
       ],
       "archive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh",
+      "status": "COMPLETE_REVIEWED"
+    },
+    "stun": {
+      "issues": [
+        515,
+        516,
+        517
+      ],
+      "runs": [
+        46152974288,
+        46153172198,
+        46153348049
+      ],
+      "archive": "1IK3kd3jnRCztb9nn8KZq_seNw187ELnP",
       "status": "COMPLETE_REVIEWED"
     }
   }
