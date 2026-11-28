@@ -1,3 +1,9 @@
+# V47 CHECKPOINT — 2026-11-29
+V46 canonical Handoff recovered; raw baseline 141/1300 unchanged. Re-downloaded V46 24-cycle pack and WIND phase pack, exact SHA/ZIP CRC PASS. WIND S2/S3 actual up/down/recovery visible. Alpha-zero RGB excluded for pixel change comparison: S2 seam .696/.533, within-cycle median .695; S3 seam .766/.766, median .759. No automatic seam approval; no new provider frames.
+Remaining nine independent review: #577 negative input denied; #578 ambiguous before message send; #579 GET-only confirms SHA PASS, all three members found (52699/49247/49544 bytes), job idle, no message found. #580 parser failure before execution; fixed wrapper blob 55713a10019d001b5eea6546b8af55bf634d569a, dispatcher bc5afa1. #581 fresh bounded attempt, never replay consumed or ambiguous sends. Receipt at checkpoint:
+No receipt yet; no claim of model completion; GET-only next.
+No new PixelLab generation, Godot integration, owner art promotion or Windows Skill installation in this continuation. Central registry reconciled to V46 actual baseline, not the stale V44. Next prioritize successful independent review, targeted WATER SKILL and WOOD motion distinction, KO/REVIVE, new families. Preserve 30–36 generation target, not achieved in this checkpoint.
+---
 # V46 CURRENT — 2026-11-29
 
 **Completed: 16 actual provider units / 144 raw frames this round; 9 new baseline slots, 7 repair trial segments.** Raw baseline 141/1300, 16 selected identities, 67 missing within selected, 84 unassigned, 0 complete. No new owner-approved art. V45 24-slot manifest now fully consumed; all repair jobs finished; no pending provider jobs. No replay.
