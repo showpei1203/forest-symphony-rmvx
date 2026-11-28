@@ -1,0 +1,699 @@
+{
+  "schema": "FS_TB_V4_1_SOURCE_VERIFIED_DEFENSE_WAVES",
+  "date": "2026-11-28",
+  "rulesBlob": "8f8a83d59c552def7fcb289745c655d4e5cdbc51",
+  "ledgerBlob": "c1938b89192e6e2c9977f686a1abf32ff86da768",
+  "compilerBlob": "e4f664200eefe316bc0eae60ac09b7c025c30c61",
+  "promptMethod": "Reproduced inspected V4.1 CYCLE body prompt construction for HURT/GUARD only; offline, not provider validation.",
+  "sourceEvidence": "Drive Connector downloaded original three ZIPs; isolated Python hashlib, ZipFile.testzip and Pillow verified actual archive/identity SHA, RGBA binary alpha, canvas and bbox for all nine. No modification.",
+  "state": "OFFLINE_ONLY_NO_DISPATCH",
+  "maxWave": 3,
+  "expectedNewGenerationsIfExecuted": 18,
+  "actualNewGenerations": 0,
+  "waves": [
+    {
+      "family": "SHJ_FIRE_001",
+      "action": "hurt",
+      "jobs": [
+        {
+          "id": "SHJ_FIRE_001/S1/hurt",
+          "source": {
+            "archiveId": "1jirXBxCrvo93ZlbkV2tneXMW4SJls9Oi",
+            "archiveSha": "797efcabce3c153a6fc571f5653f7de04b2e3db9aa097848e1d57f354ef2becb",
+            "member": "S1/identity.png",
+            "sourceSha": "e8b0f5ddb230b9da57b87845af12c09e8c3556b7bed4e52a5f8fb4fc31fc0479",
+            "canvas": [
+              32,
+              40
+            ],
+            "bbox": [
+              5,
+              7,
+              27,
+              27
+            ],
+            "displaySize": [
+              19,
+              17
+            ],
+            "facing": "preserve exact native facing; not a certified SE45 rotation",
+            "alpha": "RGBA_BINARY"
+          },
+          "profile": "rolling_core",
+          "weightClass": "compact_rigid",
+          "stage": 1,
+          "prompt": "Same exact sprite. Keep rigid round core, exact face, markings and existing tiny feet; no new limbs. Short rigid-body recoil and wobble, feet catch the shift. Small form; tight, nimble range. short rigid momentum shift, no squash. Return to exact neutral. Same facing, 32x40 fixed canvas, full body inside. Preserve palette. Transparent background. Body only, no added objects or effects.",
+          "route": "CYCLE",
+          "first": "source",
+          "last": "source",
+          "durationMsProposal": 420,
+          "fx": null,
+          "qa": "One visible recoil and recovery, not idle or attack.",
+          "state": "SOURCE_VERIFIED_OFFLINE_REVIEW_ONLY"
+        },
+        {
+          "id": "SHJ_FIRE_001/S2/hurt",
+          "source": {
+            "archiveId": "1jirXBxCrvo93ZlbkV2tneXMW4SJls9Oi",
+            "archiveSha": "797efcabce3c153a6fc571f5653f7de04b2e3db9aa097848e1d57f354ef2becb",
+            "member": "S2/identity.png",
+            "sourceSha": "73ef344f44f83642b12cfe9d01dffdf74156bdbaf8fc1665cc5daa1c4517f394",
+            "canvas": [
+              32,
+              32
+            ],
+            "bbox": [
+              3,
+              2,
+              29,
+              26
+            ],
+            "displaySize": [
+              30,
+              28
+            ],
+            "facing": "native left-facing; display mirror only",
+            "alpha": "RGBA_BINARY"
+          },
+          "profile": "armored_quadruped",
+          "weightClass": "heavy_rigid",
+          "stage": 2,
+          "prompt": "Same exact sprite. Keep rigid armor, existing horns and four legs; no soft deformation. Heavy head recoil and foreleg bend, armor remains rigid. Medium form; controlled clear motion. short deliberate forceful movement, rigid body armor. Return to exact neutral. Same facing, 32x32 fixed canvas, full body inside. Preserve palette. Transparent background. Body only, no added objects or effects.",
+          "route": "CYCLE",
+          "first": "source",
+          "last": "source",
+          "durationMsProposal": 420,
+          "fx": null,
+          "qa": "One visible recoil and recovery, not idle or attack.",
+          "state": "SOURCE_VERIFIED_OFFLINE_REVIEW_ONLY"
+        },
+        {
+          "id": "SHJ_FIRE_001/S3/hurt",
+          "source": {
+            "archiveId": "1jirXBxCrvo93ZlbkV2tneXMW4SJls9Oi",
+            "archiveSha": "797efcabce3c153a6fc571f5653f7de04b2e3db9aa097848e1d57f354ef2becb",
+            "member": "S3/identity.png",
+            "sourceSha": "ac6d3d795338235064d72396d07517c1e0eb9a9d32ab4103f9fbef8a9cbd7749",
+            "canvas": [
+              32,
+              32
+            ],
+            "bbox": [
+              1,
+              1,
+              31,
+              27
+            ],
+            "displaySize": [
+              45,
+              39
+            ],
+            "facing": "native left-facing; display mirror only",
+            "alpha": "RGBA_BINARY"
+          },
+          "profile": "armored_quadruped",
+          "weightClass": "heavy_rigid",
+          "stage": 3,
+          "prompt": "Same exact sprite. Keep rigid armor, existing horns and four legs; no soft deformation. Heavy head recoil and foreleg bend, armor remains rigid. Large mature form; readable follow-through without increasing native size. short deliberate forceful movement, rigid body armor. Return to exact neutral. Same facing, 32x32 fixed canvas, full body inside, restrained movement at tight edges. Preserve palette. Transparent background. Body only, no added objects or effects.",
+          "route": "CYCLE",
+          "first": "source",
+          "last": "source",
+          "durationMsProposal": 420,
+          "fx": null,
+          "qa": "One visible recoil and recovery, not idle or attack.",
+          "state": "SOURCE_VERIFIED_OFFLINE_REVIEW_ONLY"
+        }
+      ]
+    },
+    {
+      "family": "SHJ_EARTH_001",
+      "action": "hurt",
+      "jobs": [
+        {
+          "id": "SHJ_EARTH_001/S1/hurt",
+          "source": {
+            "archiveId": "1npm-X1aj75WkRnEgVUZsZUKi-snltIoe",
+            "archiveSha": "4d447ba85a3efaf73b4dff23a4059add786a0e422d2fbb6278b77cc26bb5d7be",
+            "member": "S1/identity.png",
+            "sourceSha": "cb36815bcf71b6a23887068844cab4762d025a9644ee0f4d95311cd6164939bc",
+            "canvas": [
+              32,
+              32
+            ],
+            "bbox": [
+              1,
+              5,
+              31,
+              27
+            ],
+            "displaySize": [
+              26,
+              19
+            ],
+            "facing": "preserve exact native facing; not a certified SE45 rotation",
+            "alpha": "RGBA_BINARY"
+          },
+          "profile": "chelonian",
+          "weightClass": "heavy_rigid",
+          "stage": 1,
+          "prompt": "Same exact sprite. Keep shell rigid and intact, head and four legs articulate without passing through shell. Retract neck and flex front feet briefly, heavy shell barely moves. Small form; tight, nimble range. short deliberate forceful movement, rigid body armor. Return to exact neutral. Same facing, 32x32 fixed canvas, full body inside, restrained movement at tight edges. Preserve palette. Transparent background. Body only, no added objects or effects.",
+          "route": "CYCLE",
+          "first": "source",
+          "last": "source",
+          "durationMsProposal": 420,
+          "fx": null,
+          "qa": "One visible recoil and recovery, not idle or attack.",
+          "state": "SOURCE_VERIFIED_OFFLINE_REVIEW_ONLY"
+        },
+        {
+          "id": "SHJ_EARTH_001/S2/hurt",
+          "source": {
+            "archiveId": "1npm-X1aj75WkRnEgVUZsZUKi-snltIoe",
+            "archiveSha": "4d447ba85a3efaf73b4dff23a4059add786a0e422d2fbb6278b77cc26bb5d7be",
+            "member": "S2/identity.png",
+            "sourceSha": "20940b5ead18c7eafd937b9bc6c0b6a1e0b6331b5b6a8a74fdecbd43e5573254",
+            "canvas": [
+              48,
+              48
+            ],
+            "bbox": [
+              2,
+              9,
+              45,
+              40
+            ],
+            "displaySize": [
+              42,
+              30
+            ],
+            "facing": "preserve exact native facing; not a certified SE45 rotation",
+            "alpha": "RGBA_BINARY"
+          },
+          "profile": "chelonian",
+          "weightClass": "heavy_rigid",
+          "stage": 2,
+          "prompt": "Same exact sprite. Keep shell rigid and intact, head and four legs articulate without passing through shell. Retract neck and flex front feet briefly, heavy shell barely moves. Medium form; controlled clear motion. short deliberate forceful movement, rigid body armor. Return to exact neutral. Same facing, 48x48 fixed canvas, full body inside. Preserve palette. Transparent background. Body only, no added objects or effects.",
+          "route": "CYCLE",
+          "first": "source",
+          "last": "source",
+          "durationMsProposal": 420,
+          "fx": null,
+          "qa": "One visible recoil and recovery, not idle or attack.",
+          "state": "SOURCE_VERIFIED_OFFLINE_REVIEW_ONLY"
+        },
+        {
+          "id": "SHJ_EARTH_001/S3/hurt",
+          "source": {
+            "archiveId": "1npm-X1aj75WkRnEgVUZsZUKi-snltIoe",
+            "archiveSha": "4d447ba85a3efaf73b4dff23a4059add786a0e422d2fbb6278b77cc26bb5d7be",
+            "member": "S3/identity.png",
+            "sourceSha": "179b895046ab8b9ec4706df8ad4470375d5e2fc39968329d80e48bde77134754",
+            "canvas": [
+              64,
+              64
+            ],
+            "bbox": [
+              2,
+              12,
+              62,
+              55
+            ],
+            "displaySize": [
+              60,
+              43
+            ],
+            "facing": "preserve exact native facing; not a certified SE45 rotation",
+            "alpha": "RGBA_BINARY"
+          },
+          "profile": "chelonian",
+          "weightClass": "heavy_rigid",
+          "stage": 3,
+          "prompt": "Same exact sprite. Keep shell rigid and intact, head and four legs articulate without passing through shell. Retract neck and flex front feet briefly, heavy shell barely moves. Large mature form; readable follow-through without increasing native size. short deliberate forceful movement, rigid body armor. Return to exact neutral. Same facing, 64x64 fixed canvas, full body inside. Preserve palette. Transparent background. Body only, no added objects or effects.",
+          "route": "CYCLE",
+          "first": "source",
+          "last": "source",
+          "durationMsProposal": 420,
+          "fx": null,
+          "qa": "One visible recoil and recovery, not idle or attack.",
+          "state": "SOURCE_VERIFIED_OFFLINE_REVIEW_ONLY"
+        }
+      ]
+    },
+    {
+      "family": "SHJ_WIND_001",
+      "action": "hurt",
+      "jobs": [
+        {
+          "id": "SHJ_WIND_001/S1/hurt",
+          "source": {
+            "archiveId": "1PxHNtVmcL5wn701IDmkTqSGUB3RtZBJq",
+            "archiveSha": "8cd97e046d3acaa21e29c25aefc06a906e0748d7be3b4725f881a9ce403bf26c",
+            "member": "S1/identity.png",
+            "sourceSha": "345cab928834f7d3bdd26e7ca6560150ca64853a73640ebc534ef0cc918b2b7b",
+            "canvas": [
+              32,
+              32
+            ],
+            "bbox": [
+              4,
+              3,
+              28,
+              28
+            ],
+            "displaySize": [
+              23,
+              24
+            ],
+            "facing": "preserve exact native facing; not a certified SE45 rotation",
+            "alpha": "RGBA_BINARY"
+          },
+          "profile": "winged_wyvern",
+          "weightClass": "airborne_agile",
+          "stage": 1,
+          "prompt": "Same exact sprite. Keep two attached membrane wings, existing hind feet and tail; no new limbs. Brief backward pitch, uneven wingbeat and tail counterbalance, recover hover. Small form; tight, nimble range. controlled pitch and wing or hover motion, never imply unsupported foot steps. Return to exact neutral. Same facing, 32x32 fixed canvas, full body inside. Preserve palette. Transparent background. Body only, no added objects or effects.",
+          "route": "CYCLE",
+          "first": "source",
+          "last": "source",
+          "durationMsProposal": 420,
+          "fx": null,
+          "qa": "One visible recoil and recovery, not idle or attack.",
+          "state": "SOURCE_VERIFIED_OFFLINE_REVIEW_ONLY"
+        },
+        {
+          "id": "SHJ_WIND_001/S2/hurt",
+          "source": {
+            "archiveId": "1PxHNtVmcL5wn701IDmkTqSGUB3RtZBJq",
+            "archiveSha": "8cd97e046d3acaa21e29c25aefc06a906e0748d7be3b4725f881a9ce403bf26c",
+            "member": "S2/identity.png",
+            "sourceSha": "5198adb72707e7a8dc6e35a18948566fa0b2d34a5aceb05f47afbb722229da3d",
+            "canvas": [
+              48,
+              48
+            ],
+            "bbox": [
+              5,
+              4,
+              42,
+              43
+            ],
+            "displaySize": [
+              36,
+              38
+            ],
+            "facing": "preserve exact native facing; not a certified SE45 rotation",
+            "alpha": "RGBA_BINARY"
+          },
+          "profile": "winged_wyvern",
+          "weightClass": "airborne_agile",
+          "stage": 2,
+          "prompt": "Same exact sprite. Keep two attached membrane wings, existing hind feet and tail; no new limbs. Brief backward pitch, uneven wingbeat and tail counterbalance, recover hover. Medium form; controlled clear motion. controlled pitch and wing or hover motion, never imply unsupported foot steps. Return to exact neutral. Same facing, 48x48 fixed canvas, full body inside. Preserve palette. Transparent background. Body only, no added objects or effects.",
+          "route": "CYCLE",
+          "first": "source",
+          "last": "source",
+          "durationMsProposal": 420,
+          "fx": null,
+          "qa": "One visible recoil and recovery, not idle or attack.",
+          "state": "SOURCE_VERIFIED_OFFLINE_REVIEW_ONLY"
+        },
+        {
+          "id": "SHJ_WIND_001/S3/hurt",
+          "source": {
+            "archiveId": "1PxHNtVmcL5wn701IDmkTqSGUB3RtZBJq",
+            "archiveSha": "8cd97e046d3acaa21e29c25aefc06a906e0748d7be3b4725f881a9ce403bf26c",
+            "member": "S3/identity.png",
+            "sourceSha": "f57048e646adf744f5f7ed4e9797d119ed3b35ef32b7b0afead19bbac8d00a87",
+            "canvas": [
+              64,
+              64
+            ],
+            "bbox": [
+              4,
+              5,
+              55,
+              59
+            ],
+            "displaySize": [
+              51,
+              54
+            ],
+            "facing": "preserve exact native facing; not a certified SE45 rotation",
+            "alpha": "RGBA_BINARY"
+          },
+          "profile": "winged_wyvern",
+          "weightClass": "airborne_agile",
+          "stage": 3,
+          "prompt": "Same exact sprite. Keep two attached membrane wings, existing hind feet and tail; no new limbs. Brief backward pitch, uneven wingbeat and tail counterbalance, recover hover. Large mature form; readable follow-through without increasing native size. controlled pitch and wing or hover motion, never imply unsupported foot steps. Return to exact neutral. Same facing, 64x64 fixed canvas, full body inside. Preserve palette. Transparent background. Body only, no added objects or effects.",
+          "route": "CYCLE",
+          "first": "source",
+          "last": "source",
+          "durationMsProposal": 420,
+          "fx": null,
+          "qa": "One visible recoil and recovery, not idle or attack.",
+          "state": "SOURCE_VERIFIED_OFFLINE_REVIEW_ONLY"
+        }
+      ]
+    },
+    {
+      "family": "SHJ_FIRE_001",
+      "action": "guard",
+      "jobs": [
+        {
+          "id": "SHJ_FIRE_001/S1/guard",
+          "source": {
+            "archiveId": "1jirXBxCrvo93ZlbkV2tneXMW4SJls9Oi",
+            "archiveSha": "797efcabce3c153a6fc571f5653f7de04b2e3db9aa097848e1d57f354ef2becb",
+            "member": "S1/identity.png",
+            "sourceSha": "e8b0f5ddb230b9da57b87845af12c09e8c3556b7bed4e52a5f8fb4fc31fc0479",
+            "canvas": [
+              32,
+              40
+            ],
+            "bbox": [
+              5,
+              7,
+              27,
+              27
+            ],
+            "displaySize": [
+              19,
+              17
+            ],
+            "facing": "preserve exact native facing; not a certified SE45 rotation",
+            "alpha": "RGBA_BINARY"
+          },
+          "profile": "rolling_core",
+          "weightClass": "compact_rigid",
+          "stage": 1,
+          "prompt": "Same exact sprite. Keep rigid round core, exact face, markings and existing tiny feet; no new limbs. Lower body, tuck visible feet and present rigid mineral armor. Small form; tight, nimble range. short rigid momentum shift, no squash. Return to exact neutral. Same facing, 32x40 fixed canvas, full body inside. Preserve palette. Transparent background. Body only, no added objects or effects.",
+          "route": "CYCLE",
+          "first": "source",
+          "last": "source",
+          "durationMsProposal": 650,
+          "fx": null,
+          "qa": "Sustain recognizable protective pose mid-clip then relax.",
+          "state": "SOURCE_VERIFIED_OFFLINE_REVIEW_ONLY"
+        },
+        {
+          "id": "SHJ_FIRE_001/S2/guard",
+          "source": {
+            "archiveId": "1jirXBxCrvo93ZlbkV2tneXMW4SJls9Oi",
+            "archiveSha": "797efcabce3c153a6fc571f5653f7de04b2e3db9aa097848e1d57f354ef2becb",
+            "member": "S2/identity.png",
+            "sourceSha": "73ef344f44f83642b12cfe9d01dffdf74156bdbaf8fc1665cc5daa1c4517f394",
+            "canvas": [
+              32,
+              32
+            ],
+            "bbox": [
+              3,
+              2,
+              29,
+              26
+            ],
+            "displaySize": [
+              30,
+              28
+            ],
+            "facing": "native left-facing; display mirror only",
+            "alpha": "RGBA_BINARY"
+          },
+          "profile": "armored_quadruped",
+          "weightClass": "heavy_rigid",
+          "stage": 2,
+          "prompt": "Same exact sprite. Keep rigid armor, existing horns and four legs; no soft deformation. Lower horned head and brace all four feet, use existing armored shoulder. Medium form; controlled clear motion. short deliberate forceful movement, rigid body armor. Return to exact neutral. Same facing, 32x32 fixed canvas, full body inside. Preserve palette. Transparent background. Body only, no added objects or effects.",
+          "route": "CYCLE",
+          "first": "source",
+          "last": "source",
+          "durationMsProposal": 650,
+          "fx": null,
+          "qa": "Sustain recognizable protective pose mid-clip then relax.",
+          "state": "SOURCE_VERIFIED_OFFLINE_REVIEW_ONLY"
+        },
+        {
+          "id": "SHJ_FIRE_001/S3/guard",
+          "source": {
+            "archiveId": "1jirXBxCrvo93ZlbkV2tneXMW4SJls9Oi",
+            "archiveSha": "797efcabce3c153a6fc571f5653f7de04b2e3db9aa097848e1d57f354ef2becb",
+            "member": "S3/identity.png",
+            "sourceSha": "ac6d3d795338235064d72396d07517c1e0eb9a9d32ab4103f9fbef8a9cbd7749",
+            "canvas": [
+              32,
+              32
+            ],
+            "bbox": [
+              1,
+              1,
+              31,
+              27
+            ],
+            "displaySize": [
+              45,
+              39
+            ],
+            "facing": "native left-facing; display mirror only",
+            "alpha": "RGBA_BINARY"
+          },
+          "profile": "armored_quadruped",
+          "weightClass": "heavy_rigid",
+          "stage": 3,
+          "prompt": "Same exact sprite. Keep rigid armor, existing horns and four legs; no soft deformation. Lower horned head and brace all four feet, use existing armored shoulder. Large mature form; readable follow-through without increasing native size. short deliberate forceful movement, rigid body armor. Return to exact neutral. Same facing, 32x32 fixed canvas, full body inside, restrained movement at tight edges. Preserve palette. Transparent background. Body only, no added objects or effects.",
+          "route": "CYCLE",
+          "first": "source",
+          "last": "source",
+          "durationMsProposal": 650,
+          "fx": null,
+          "qa": "Sustain recognizable protective pose mid-clip then relax.",
+          "state": "SOURCE_VERIFIED_OFFLINE_REVIEW_ONLY"
+        }
+      ]
+    },
+    {
+      "family": "SHJ_EARTH_001",
+      "action": "guard",
+      "jobs": [
+        {
+          "id": "SHJ_EARTH_001/S1/guard",
+          "source": {
+            "archiveId": "1npm-X1aj75WkRnEgVUZsZUKi-snltIoe",
+            "archiveSha": "4d447ba85a3efaf73b4dff23a4059add786a0e422d2fbb6278b77cc26bb5d7be",
+            "member": "S1/identity.png",
+            "sourceSha": "cb36815bcf71b6a23887068844cab4762d025a9644ee0f4d95311cd6164939bc",
+            "canvas": [
+              32,
+              32
+            ],
+            "bbox": [
+              1,
+              5,
+              31,
+              27
+            ],
+            "displaySize": [
+              26,
+              19
+            ],
+            "facing": "preserve exact native facing; not a certified SE45 rotation",
+            "alpha": "RGBA_BINARY"
+          },
+          "profile": "chelonian",
+          "weightClass": "heavy_rigid",
+          "stage": 1,
+          "prompt": "Same exact sprite. Keep shell rigid and intact, head and four legs articulate without passing through shell. Pull head and limbs partially into shell, hold protective posture then recover. Small form; tight, nimble range. short deliberate forceful movement, rigid body armor. Return to exact neutral. Same facing, 32x32 fixed canvas, full body inside, restrained movement at tight edges. Preserve palette. Transparent background. Body only, no added objects or effects.",
+          "route": "CYCLE",
+          "first": "source",
+          "last": "source",
+          "durationMsProposal": 650,
+          "fx": null,
+          "qa": "Sustain recognizable protective pose mid-clip then relax.",
+          "state": "SOURCE_VERIFIED_OFFLINE_REVIEW_ONLY"
+        },
+        {
+          "id": "SHJ_EARTH_001/S2/guard",
+          "source": {
+            "archiveId": "1npm-X1aj75WkRnEgVUZsZUKi-snltIoe",
+            "archiveSha": "4d447ba85a3efaf73b4dff23a4059add786a0e422d2fbb6278b77cc26bb5d7be",
+            "member": "S2/identity.png",
+            "sourceSha": "20940b5ead18c7eafd937b9bc6c0b6a1e0b6331b5b6a8a74fdecbd43e5573254",
+            "canvas": [
+              48,
+              48
+            ],
+            "bbox": [
+              2,
+              9,
+              45,
+              40
+            ],
+            "displaySize": [
+              42,
+              30
+            ],
+            "facing": "preserve exact native facing; not a certified SE45 rotation",
+            "alpha": "RGBA_BINARY"
+          },
+          "profile": "chelonian",
+          "weightClass": "heavy_rigid",
+          "stage": 2,
+          "prompt": "Same exact sprite. Keep shell rigid and intact, head and four legs articulate without passing through shell. Pull head and limbs partially into shell, hold protective posture then recover. Medium form; controlled clear motion. short deliberate forceful movement, rigid body armor. Return to exact neutral. Same facing, 48x48 fixed canvas, full body inside. Preserve palette. Transparent background. Body only, no added objects or effects.",
+          "route": "CYCLE",
+          "first": "source",
+          "last": "source",
+          "durationMsProposal": 650,
+          "fx": null,
+          "qa": "Sustain recognizable protective pose mid-clip then relax.",
+          "state": "SOURCE_VERIFIED_OFFLINE_REVIEW_ONLY"
+        },
+        {
+          "id": "SHJ_EARTH_001/S3/guard",
+          "source": {
+            "archiveId": "1npm-X1aj75WkRnEgVUZsZUKi-snltIoe",
+            "archiveSha": "4d447ba85a3efaf73b4dff23a4059add786a0e422d2fbb6278b77cc26bb5d7be",
+            "member": "S3/identity.png",
+            "sourceSha": "179b895046ab8b9ec4706df8ad4470375d5e2fc39968329d80e48bde77134754",
+            "canvas": [
+              64,
+              64
+            ],
+            "bbox": [
+              2,
+              12,
+              62,
+              55
+            ],
+            "displaySize": [
+              60,
+              43
+            ],
+            "facing": "preserve exact native facing; not a certified SE45 rotation",
+            "alpha": "RGBA_BINARY"
+          },
+          "profile": "chelonian",
+          "weightClass": "heavy_rigid",
+          "stage": 3,
+          "prompt": "Same exact sprite. Keep shell rigid and intact, head and four legs articulate without passing through shell. Pull head and limbs partially into shell, hold protective posture then recover. Large mature form; readable follow-through without increasing native size. short deliberate forceful movement, rigid body armor. Return to exact neutral. Same facing, 64x64 fixed canvas, full body inside. Preserve palette. Transparent background. Body only, no added objects or effects.",
+          "route": "CYCLE",
+          "first": "source",
+          "last": "source",
+          "durationMsProposal": 650,
+          "fx": null,
+          "qa": "Sustain recognizable protective pose mid-clip then relax.",
+          "state": "SOURCE_VERIFIED_OFFLINE_REVIEW_ONLY"
+        }
+      ]
+    },
+    {
+      "family": "SHJ_WIND_001",
+      "action": "guard",
+      "jobs": [
+        {
+          "id": "SHJ_WIND_001/S1/guard",
+          "source": {
+            "archiveId": "1PxHNtVmcL5wn701IDmkTqSGUB3RtZBJq",
+            "archiveSha": "8cd97e046d3acaa21e29c25aefc06a906e0748d7be3b4725f881a9ce403bf26c",
+            "member": "S1/identity.png",
+            "sourceSha": "345cab928834f7d3bdd26e7ca6560150ca64853a73640ebc534ef0cc918b2b7b",
+            "canvas": [
+              32,
+              32
+            ],
+            "bbox": [
+              4,
+              3,
+              28,
+              28
+            ],
+            "displaySize": [
+              23,
+              24
+            ],
+            "facing": "preserve exact native facing; not a certified SE45 rotation",
+            "alpha": "RGBA_BINARY"
+          },
+          "profile": "winged_wyvern",
+          "weightClass": "airborne_agile",
+          "stage": 1,
+          "prompt": "Same exact sprite. Keep two attached membrane wings, existing hind feet and tail; no new limbs. Fold membranes inward around torso, stabilize hover, then reopen. Small form; tight, nimble range. controlled pitch and wing or hover motion, never imply unsupported foot steps. Return to exact neutral. Same facing, 32x32 fixed canvas, full body inside. Preserve palette. Transparent background. Body only, no added objects or effects.",
+          "route": "CYCLE",
+          "first": "source",
+          "last": "source",
+          "durationMsProposal": 650,
+          "fx": null,
+          "qa": "Sustain recognizable protective pose mid-clip then relax.",
+          "state": "SOURCE_VERIFIED_OFFLINE_REVIEW_ONLY"
+        },
+        {
+          "id": "SHJ_WIND_001/S2/guard",
+          "source": {
+            "archiveId": "1PxHNtVmcL5wn701IDmkTqSGUB3RtZBJq",
+            "archiveSha": "8cd97e046d3acaa21e29c25aefc06a906e0748d7be3b4725f881a9ce403bf26c",
+            "member": "S2/identity.png",
+            "sourceSha": "5198adb72707e7a8dc6e35a18948566fa0b2d34a5aceb05f47afbb722229da3d",
+            "canvas": [
+              48,
+              48
+            ],
+            "bbox": [
+              5,
+              4,
+              42,
+              43
+            ],
+            "displaySize": [
+              36,
+              38
+            ],
+            "facing": "preserve exact native facing; not a certified SE45 rotation",
+            "alpha": "RGBA_BINARY"
+          },
+          "profile": "winged_wyvern",
+          "weightClass": "airborne_agile",
+          "stage": 2,
+          "prompt": "Same exact sprite. Keep two attached membrane wings, existing hind feet and tail; no new limbs. Fold membranes inward around torso, stabilize hover, then reopen. Medium form; controlled clear motion. controlled pitch and wing or hover motion, never imply unsupported foot steps. Return to exact neutral. Same facing, 48x48 fixed canvas, full body inside. Preserve palette. Transparent background. Body only, no added objects or effects.",
+          "route": "CYCLE",
+          "first": "source",
+          "last": "source",
+          "durationMsProposal": 650,
+          "fx": null,
+          "qa": "Sustain recognizable protective pose mid-clip then relax.",
+          "state": "SOURCE_VERIFIED_OFFLINE_REVIEW_ONLY"
+        },
+        {
+          "id": "SHJ_WIND_001/S3/guard",
+          "source": {
+            "archiveId": "1PxHNtVmcL5wn701IDmkTqSGUB3RtZBJq",
+            "archiveSha": "8cd97e046d3acaa21e29c25aefc06a906e0748d7be3b4725f881a9ce403bf26c",
+            "member": "S3/identity.png",
+            "sourceSha": "f57048e646adf744f5f7ed4e9797d119ed3b35ef32b7b0afead19bbac8d00a87",
+            "canvas": [
+              64,
+              64
+            ],
+            "bbox": [
+              4,
+              5,
+              55,
+              59
+            ],
+            "displaySize": [
+              51,
+              54
+            ],
+            "facing": "preserve exact native facing; not a certified SE45 rotation",
+            "alpha": "RGBA_BINARY"
+          },
+          "profile": "winged_wyvern",
+          "weightClass": "airborne_agile",
+          "stage": 3,
+          "prompt": "Same exact sprite. Keep two attached membrane wings, existing hind feet and tail; no new limbs. Fold membranes inward around torso, stabilize hover, then reopen. Large mature form; readable follow-through without increasing native size. controlled pitch and wing or hover motion, never imply unsupported foot steps. Return to exact neutral. Same facing, 64x64 fixed canvas, full body inside. Preserve palette. Transparent background. Body only, no added objects or effects.",
+          "route": "CYCLE",
+          "first": "source",
+          "last": "source",
+          "durationMsProposal": 650,
+          "fx": null,
+          "qa": "Sustain recognizable protective pose mid-clip then relax.",
+          "state": "SOURCE_VERIFIED_OFFLINE_REVIEW_ONLY"
+        }
+      ]
+    }
+  ]
+}
