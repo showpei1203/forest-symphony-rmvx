@@ -1,3 +1,8 @@
+## 2026-11-28 — Owner separates T-C map production into independent conversation
+Continue existing T-C branch only. New independent launch handoff: [T_C_MAP_FACTORY_SPLIT_HANDOFF_20261128.md](../research/launch/T_C_MAP_FACTORY_SPLIT_HANDOFF_20261128.md). Initial target 12 complete Ground/PAR pairs across six biomes (maze + village), D37 new isolated art-only Ground then full PAR; D35 ART FAIL, D36 no valid artwork, no replay. No per-map Godot tests. T-B 100-monster task independent. Reference archive metadata verified link-shared; do not describe as owner-only. No new art, no spend, no runtime or merge in this handoff update.
+
+---
+
 ## 2026-11-28 latest owner instruction — no per-asset Godot validation
 Map factory no longer requires Godot runtime tests for every map. V3 active queue `control_tower/direct_candidates/fs_asset_factory_queue_v3.json` replaces NATIVE with PACKAGE; retain Ground/PAR source SHA, actual dimensions, alpha, same-canvas zero-offset composition, visual alignment and art QA, private Drive readback and Handoff. D36 failed image adapter still HOLD, no new Ground or PAR this turn. Do not rerun D35 or claim native PASS. Next isolated artwork-only Ground, then independent full transparent PAR.
 
