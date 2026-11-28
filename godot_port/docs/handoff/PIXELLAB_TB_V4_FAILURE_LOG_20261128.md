@@ -22,3 +22,6 @@ V4.1 planMissingV41 filters only exact MISSING, so existing HOLD/REVIEW never en
 - Moon M1 #511 native static three candidates, S1 selected candidate pending owner, S2 reverse facing and one tail, S3 only one tail/canine. #510 malformed negative denied. For new multi-tail identity specify separate branching silhouette and facing guide before paid transition. No automatic retry.
 - KO source-derived guides: EARTH three refined terminal keys KEEP_CANDIDATE, FIRE/WIND six HOLD including FIRE S3 canvas limit. Never shrink source or count guide as motion. No KO provider or REVIVE claimed.
 - Same-identity cross-action decoded pixel hash comparison over first 24 clips: each available action pair shares only one neutral frame; no exact reused full clip. Does not prove distinct semantic motion.
+
+## V4.3 final TAUNT closure
+#518-520 9 genuine clips, 3 KEEP candidate/3 REVIEW/3 HOLD. Wind all three HOLD: S1/S2 membrane collapse, S3 edge touch plus distorted membranes/9px shift. 36 total:14 KEEP/16 REVIEW/6 HOLD. All 54 same-identity action pairs share neutral F00 only; no identical sequence, no semantic guarantee. No pending V43, do not replay. Keep source-lock, distinct pose conditioning, separate visual gate.
