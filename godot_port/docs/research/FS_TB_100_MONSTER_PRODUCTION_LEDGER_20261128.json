@@ -38,18 +38,18 @@
     "selectedIdentities": 16,
     "unassigned": 84,
     "plannedSlots": 1300,
-    "existingBaselineSlots": 90,
-    "missingBaselineSlots": 1210,
-    "missingWithinSelected": 118,
+    "existingBaselineSlots": 99,
+    "missingBaselineSlots": 1201,
+    "missingWithinSelected": 109,
     "fullMotionSetsVerified": 0,
     "alternativeAttackClips": 11,
-    "rawBaselineFrames": 783,
+    "rawBaselineFrames": 864,
     "alternateRawFrames": 126,
     "latestL8Holds": 3,
     "latestL8Keep": 5,
     "latestL8Review": 1,
     "derivedMotionSlots": 3,
-    "distinctProviderMotionSlots": 87,
+    "distinctProviderMotionSlots": 96,
     "alternateKOClips": 3,
     "latestL9ProviderFrames": 27,
     "latestL9DerivedPlaybackSlots": 26,
@@ -62,7 +62,7 @@
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
     "throughput": "Whole-family and cross-family batches, each provider wave max 3 initially, use proven paths. Prioritize filling distinct missing slots and new family identities over marginal cosmetic revisions, cap retries, maintain two parallel planning lanes but no unattended paid dispatch.",
-    "next": "Continue fixed V43 SKILL/STUN/TAUNT. S1 moon selected candidate; S2/S3 HOLD. KO key guide candidates are not provider motion slots.",
+    "next": "Continue V43 STUN/TAUNT fixed waves; #515 FIRE STUN already submitted; no replay.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
     "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types."
   },
@@ -229,7 +229,7 @@
         "ko": "MISSING",
         "revive": "MISSING",
         "guard": "V41_REVIEW_WEAK_GUARD",
-        "skill": "MISSING",
+        "skill": "V43_REVIEW",
         "stun": "MISSING",
         "taunt": "MISSING",
         "charge": "MISSING",
@@ -238,7 +238,8 @@
       "complete": false,
       "v41HurtArchive": "1kPwt3hbiW56YaV06Jm67FlGalzahYPzX",
       "v41GuardArchive": "1u9Z0FkC9x1UUdcax3HSnJcfY7zEGMfB8",
-      "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo"
+      "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo",
+      "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh"
     },
     {
       "slot": 8,
@@ -255,7 +256,7 @@
         "ko": "MISSING",
         "revive": "MISSING",
         "guard": "V41_REVIEW_WRONG_GUARD_POSTURE",
-        "skill": "MISSING",
+        "skill": "V43_KEEP_CANDIDATE",
         "stun": "MISSING",
         "taunt": "MISSING",
         "charge": "MISSING",
@@ -264,7 +265,8 @@
       "complete": false,
       "v41HurtArchive": "1kPwt3hbiW56YaV06Jm67FlGalzahYPzX",
       "v41GuardArchive": "1u9Z0FkC9x1UUdcax3HSnJcfY7zEGMfB8",
-      "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo"
+      "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo",
+      "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh"
     },
     {
       "slot": 9,
@@ -281,7 +283,7 @@
         "ko": "MISSING",
         "revive": "MISSING",
         "guard": "V41_REVIEW_WRONG_GUARD_POSTURE",
-        "skill": "MISSING",
+        "skill": "V43_REVIEW",
         "stun": "MISSING",
         "taunt": "MISSING",
         "charge": "MISSING",
@@ -290,7 +292,8 @@
       "complete": false,
       "v41HurtArchive": "1kPwt3hbiW56YaV06Jm67FlGalzahYPzX",
       "v41GuardArchive": "1u9Z0FkC9x1UUdcax3HSnJcfY7zEGMfB8",
-      "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo"
+      "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo",
+      "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh"
     },
     {
       "slot": 10,
@@ -307,7 +310,7 @@
         "ko": "MISSING",
         "revive": "MISSING",
         "guard": "V41_KEEP_CANDIDATE",
-        "skill": "MISSING",
+        "skill": "V43_KEEP_CANDIDATE",
         "stun": "MISSING",
         "taunt": "MISSING",
         "charge": "MISSING",
@@ -316,7 +319,8 @@
       "complete": false,
       "v41HurtArchive": "1xY7RBU6YxOP7vmmjZ8OIHwn0JPoL5i_e",
       "v41GuardArchive": "1eeeIBrM2jmPSJPVuPpltbKfLFwkflS78",
-      "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo"
+      "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo",
+      "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh"
     },
     {
       "slot": 11,
@@ -333,7 +337,7 @@
         "ko": "MISSING",
         "revive": "MISSING",
         "guard": "V41_REVIEW_WEAK_GUARD",
-        "skill": "MISSING",
+        "skill": "V43_KEEP_CANDIDATE",
         "stun": "MISSING",
         "taunt": "MISSING",
         "charge": "MISSING",
@@ -342,7 +346,8 @@
       "complete": false,
       "v41HurtArchive": "1xY7RBU6YxOP7vmmjZ8OIHwn0JPoL5i_e",
       "v41GuardArchive": "1eeeIBrM2jmPSJPVuPpltbKfLFwkflS78",
-      "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo"
+      "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo",
+      "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh"
     },
     {
       "slot": 12,
@@ -359,7 +364,7 @@
         "ko": "MISSING",
         "revive": "MISSING",
         "guard": "V41_REVIEW_WEAK_GUARD",
-        "skill": "MISSING",
+        "skill": "V43_KEEP_CANDIDATE",
         "stun": "MISSING",
         "taunt": "MISSING",
         "charge": "MISSING",
@@ -368,7 +373,8 @@
       "complete": false,
       "v41HurtArchive": "1xY7RBU6YxOP7vmmjZ8OIHwn0JPoL5i_e",
       "v41GuardArchive": "1eeeIBrM2jmPSJPVuPpltbKfLFwkflS78",
-      "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo"
+      "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo",
+      "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh"
     },
     {
       "slot": 13,
@@ -385,7 +391,7 @@
         "ko": "MISSING",
         "revive": "MISSING",
         "guard": "V41_KEEP_CANDIDATE",
-        "skill": "MISSING",
+        "skill": "V43_REVIEW",
         "stun": "MISSING",
         "taunt": "MISSING",
         "charge": "MISSING",
@@ -394,7 +400,8 @@
       "complete": false,
       "v41HurtArchive": "1G3XjN_ps_gPmQ489j7cLJH-LNfWmEWzK",
       "v41GuardArchive": "1WECtNdkj1g-Dk0MN5QiO4tiXLkaGTAzJ",
-      "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo"
+      "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo",
+      "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh"
     },
     {
       "slot": 14,
@@ -411,7 +418,7 @@
         "ko": "MISSING",
         "revive": "MISSING",
         "guard": "V41_REVIEW_WEAK_GUARD",
-        "skill": "MISSING",
+        "skill": "V43_REVIEW",
         "stun": "MISSING",
         "taunt": "MISSING",
         "charge": "MISSING",
@@ -420,7 +427,8 @@
       "complete": false,
       "v41HurtArchive": "1G3XjN_ps_gPmQ489j7cLJH-LNfWmEWzK",
       "v41GuardArchive": "1WECtNdkj1g-Dk0MN5QiO4tiXLkaGTAzJ",
-      "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo"
+      "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo",
+      "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh"
     },
     {
       "slot": 15,
@@ -437,7 +445,7 @@
         "ko": "MISSING",
         "revive": "MISSING",
         "guard": "V41_HOLD_WING_SHAPE",
-        "skill": "MISSING",
+        "skill": "V43_REVIEW",
         "stun": "MISSING",
         "taunt": "MISSING",
         "charge": "MISSING",
@@ -446,7 +454,8 @@
       "complete": false,
       "v41HurtArchive": "1G3XjN_ps_gPmQ489j7cLJH-LNfWmEWzK",
       "v41GuardArchive": "1WECtNdkj1g-Dk0MN5QiO4tiXLkaGTAzJ",
-      "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo"
+      "v43RunArchive": "197WOOhlCtJyQUdRNh0lifRjCIEHAc6mo",
+      "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh"
     },
     {
       "slot": 16,
@@ -2484,11 +2493,11 @@
     "allSixWavesComplete": true
   },
   "latestV43": {
-    "providerClips": 9,
-    "providerFrames": 81,
-    "providerReportedGenerations": 9,
-    "keep": 4,
-    "review": 4,
+    "providerClips": 18,
+    "providerFrames": 162,
+    "providerReportedGenerations": 18,
+    "keep": 8,
+    "review": 9,
     "hold": 1,
     "run": {
       "issues": [
@@ -2519,6 +2528,20 @@
       "earthCandidateKeys": 3,
       "otherHold": 6,
       "motionSlotsAdded": 0
+    },
+    "skill": {
+      "issues": [
+        512,
+        513,
+        514
+      ],
+      "runs": [
+        46152415504,
+        46152621520,
+        46152754377
+      ],
+      "archive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh",
+      "status": "COMPLETE_REVIEWED"
     }
   }
 }
