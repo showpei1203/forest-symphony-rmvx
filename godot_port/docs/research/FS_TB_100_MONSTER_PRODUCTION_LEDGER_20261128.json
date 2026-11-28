@@ -38,18 +38,18 @@
     "selectedIdentities": 15,
     "unassigned": 85,
     "plannedSlots": 1300,
-    "existingBaselineSlots": 66,
-    "missingBaselineSlots": 1234,
-    "missingWithinSelected": 129,
+    "existingBaselineSlots": 69,
+    "missingBaselineSlots": 1231,
+    "missingWithinSelected": 126,
     "fullMotionSetsVerified": 0,
     "alternativeAttackClips": 11,
-    "rawBaselineFrames": 567,
+    "rawBaselineFrames": 594,
     "alternateRawFrames": 126,
     "latestL8Holds": 3,
     "latestL8Keep": 5,
     "latestL8Review": 1,
     "derivedMotionSlots": 3,
-    "distinctProviderMotionSlots": 63,
+    "distinctProviderMotionSlots": 66,
     "alternateKOClips": 3,
     "latestL9ProviderFrames": 27,
     "latestL9DerivedPlaybackSlots": 26,
@@ -62,7 +62,7 @@
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
     "throughput": "Whole-family and cross-family batches, each provider wave max 3 initially, use proven paths. Prioritize filling distinct missing slots and new family identities over marginal cosmetic revisions, cap retries, maintain two parallel planning lanes but no unattended paid dispatch.",
-    "next": "Continue exact V41 defense wave route, first read #498 (earth HURT) status, no replay of #497 or pending #498. Visual review candidate separate from source/alpha PASS. Then wind HURT and guard waves, existing KO key plan.",
+    "next": "Inspect exact #499 wind HURT run first, no replay. Continue fire, earth, wind GUARD after each preceding job returns. Repair only evidence-backed HOLD/REVIEW.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
     "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types."
   },
@@ -297,7 +297,7 @@
         "walk": "CANDIDATE",
         "run": "MISSING",
         "attack": "C3_OR_C4_KEEP_CANDIDATE",
-        "hurt": "MISSING",
+        "hurt": "V41_REVIEW_WEAK_RECOIL",
         "ko": "MISSING",
         "revive": "MISSING",
         "guard": "MISSING",
@@ -307,7 +307,8 @@
         "charge": "MISSING",
         "release": "MISSING"
       },
-      "complete": false
+      "complete": false,
+      "v41HurtArchive": "1xY7RBU6YxOP7vmmjZ8OIHwn0JPoL5i_e"
     },
     {
       "slot": 11,
@@ -320,7 +321,7 @@
         "walk": "CANDIDATE",
         "run": "MISSING",
         "attack": "C3_OR_C4_KEEP_CANDIDATE",
-        "hurt": "MISSING",
+        "hurt": "V41_KEEP_CANDIDATE",
         "ko": "MISSING",
         "revive": "MISSING",
         "guard": "MISSING",
@@ -330,7 +331,8 @@
         "charge": "MISSING",
         "release": "MISSING"
       },
-      "complete": false
+      "complete": false,
+      "v41HurtArchive": "1xY7RBU6YxOP7vmmjZ8OIHwn0JPoL5i_e"
     },
     {
       "slot": 12,
@@ -343,7 +345,7 @@
         "walk": "CANDIDATE",
         "run": "MISSING",
         "attack": "C4_SAFE_SELECTION_REVIEW",
-        "hurt": "MISSING",
+        "hurt": "V41_KEEP_CANDIDATE",
         "ko": "MISSING",
         "revive": "MISSING",
         "guard": "MISSING",
@@ -353,7 +355,8 @@
         "charge": "MISSING",
         "release": "MISSING"
       },
-      "complete": false
+      "complete": false,
+      "v41HurtArchive": "1xY7RBU6YxOP7vmmjZ8OIHwn0JPoL5i_e"
     },
     {
       "slot": 13,
@@ -2427,16 +2430,21 @@
     "ownerArt": "PENDING"
   },
   "latestV41": {
-    "confirmedGenerations": 3,
-    "providerClips": 3,
-    "providerFrames": 27,
-    "keep": 1,
-    "review": 1,
+    "confirmedGenerations": 6,
+    "providerClips": 6,
+    "providerFrames": 54,
+    "keep": 3,
+    "review": 2,
     "hold": 1,
     "archive": "1kPwt3hbiW56YaV06Jm67FlGalzahYPzX",
     "issue": 497,
     "run": 46147026239,
     "earthIssue": 498,
-    "earthStatus": "QUEUED_NOT_VERIFIED"
+    "earthStatus": "COMPLETED_REVIEWED",
+    "earthArchive": "1xY7RBU6YxOP7vmmjZ8OIHwn0JPoL5i_e",
+    "earthRun": 46147199717,
+    "windIssue": 499,
+    "windRun": 46150260082,
+    "windStatus": "COMPLETED_NOT_REVIEWED"
   }
 }
