@@ -38,21 +38,26 @@
     "selectedIdentities": 15,
     "unassigned": 85,
     "plannedSlots": 1300,
-    "existingBaselineSlots": 54,
-    "missingBaselineSlots": 1246,
-    "missingWithinSelected": 141,
+    "existingBaselineSlots": 57,
+    "missingBaselineSlots": 1243,
+    "missingWithinSelected": 138,
     "fullMotionSetsVerified": 0,
     "alternativeAttackClips": 11,
     "rawBaselineFrames": 486,
-    "alternateRawFrames": 99,
+    "alternateRawFrames": 126,
     "latestL8Holds": 3,
     "latestL8Keep": 5,
-    "latestL8Review": 1
+    "latestL8Review": 1,
+    "derivedMotionSlots": 3,
+    "distinctProviderMotionSlots": 54,
+    "alternateKOClips": 3,
+    "latestL9ProviderFrames": 27,
+    "latestL9DerivedPlaybackSlots": 26
   },
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
     "throughput": "Whole-family and cross-family batches, each provider wave max 3 initially, use proven paths. Prioritize filling distinct missing slots and new family identities over marginal cosmetic revisions, cap retries, maintain two parallel planning lanes but no unattended paid dispatch.",
-    "next": "L9 distinct KO terminal pose batch #478, only GET/retrieve already submitted jobs; validate KO then derive REVIVE from exact frame order if reasonable. Continue HURT/KO/GUARD other families; no replay.",
+    "next": "Use L9 distinct terminal KO and derived REVIVE route for other four families; produce HURT/GUARD with exact identity, no repeat L8 same-neutral KO. Then remaining RUN/SKILL/STUN/TAUNT/CHARGE/RELEASE. Advance new family lane in parallel.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
     "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types."
   },
@@ -69,8 +74,8 @@
         "run": "MISSING",
         "attack": "OWNER_ACCEPTED",
         "hurt": "L8_KEEP_CANDIDATE",
-        "ko": "L8_HOLD_NOT_COLLAPSED",
-        "revive": "MISSING",
+        "ko": "L9_KEEP_CANDIDATE",
+        "revive": "L9_DERIVED_REVERSE_REVIEW",
         "guard": "L8_KEEP_CANDIDATE",
         "skill": "MISSING",
         "stun": "MISSING",
@@ -79,7 +84,8 @@
         "release": "MISSING"
       },
       "complete": false,
-      "defenseArchive": "1JFbHDVijpl7rt9UbeWLqDeF6Xuv3AAmL"
+      "defenseArchive": "1JFbHDVijpl7rt9UbeWLqDeF6Xuv3AAmL",
+      "koReviveArchive": "1N4VNnshHsYF3b_pADHM2HbbfjBkeNA6g"
     },
     {
       "slot": 2,
@@ -93,8 +99,8 @@
         "run": "MISSING",
         "attack": "OWNER_ACCEPTED",
         "hurt": "L8_KEEP_CANDIDATE",
-        "ko": "L8_HOLD_NOT_COLLAPSED",
-        "revive": "MISSING",
+        "ko": "L9_SAFE_SELECTION_REVIEW",
+        "revive": "L9_DERIVED_REVERSE_REVIEW",
         "guard": "L8_KEEP_CANDIDATE",
         "skill": "MISSING",
         "stun": "MISSING",
@@ -103,7 +109,8 @@
         "release": "MISSING"
       },
       "complete": false,
-      "defenseArchive": "1JFbHDVijpl7rt9UbeWLqDeF6Xuv3AAmL"
+      "defenseArchive": "1JFbHDVijpl7rt9UbeWLqDeF6Xuv3AAmL",
+      "koReviveArchive": "1N4VNnshHsYF3b_pADHM2HbbfjBkeNA6g"
     },
     {
       "slot": 3,
@@ -117,8 +124,8 @@
         "run": "MISSING",
         "attack": "OWNER_ACCEPTED",
         "hurt": "L8_REVIEW_WEAK_RECOIL",
-        "ko": "L8_HOLD_NOT_COLLAPSED",
-        "revive": "MISSING",
+        "ko": "L9_KEEP_CANDIDATE",
+        "revive": "L9_DERIVED_REVERSE_REVIEW",
         "guard": "L8_KEEP_CANDIDATE",
         "skill": "MISSING",
         "stun": "MISSING",
@@ -127,7 +134,8 @@
         "release": "MISSING"
       },
       "complete": false,
-      "defenseArchive": "1JFbHDVijpl7rt9UbeWLqDeF6Xuv3AAmL"
+      "defenseArchive": "1JFbHDVijpl7rt9UbeWLqDeF6Xuv3AAmL",
+      "koReviveArchive": "1N4VNnshHsYF3b_pADHM2HbbfjBkeNA6g"
     },
     {
       "slot": 4,
@@ -2374,6 +2382,20 @@
     "newGenerations": 9,
     "ko": "HOLD_NOT_COLLAPSED",
     "l9Issue": 478,
-    "l9Status": "JOB_IDS_PRESENT_NOT_YET_VERIFIED_FRAMES"
+    "l9Status": "COMPLETED_NO_REPLAY"
+  },
+  "latestL9": {
+    "archive": "1N4VNnshHsYF3b_pADHM2HbbfjBkeNA6g",
+    "sha256": "0be518bbf1550e165a72b03a2eab4b92dd9b74711858a2dd400daaa94d88dcb6",
+    "newGenerations": 3,
+    "clips": 3,
+    "frames": 27,
+    "derivedRevive": 3,
+    "derivedPlaybackSlots": 26,
+    "issue": 478,
+    "s2EdgeExcluded": [
+      7
+    ],
+    "ownerArt": "PENDING"
   }
 }
