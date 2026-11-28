@@ -3049,7 +3049,7 @@
     "ownerApprovedNew": 0
   },
   "latestV46": {
-    "status": "V46_RAW_REPAIR_TRIALS_COMPLETE_ART_HOLD",
+    "status": "V46_COMPLETE_PROVIDER_AND_BOT_CANDIDATE_REVIEW_ART_HOLD",
     "newProviderClips": 9,
     "newProviderFrames": 81,
     "reportedGenerations": 9,
@@ -3465,7 +3465,14 @@
         "bytes": 119304,
         "status": "HOLD_SOURCE_PROMOTION_AND_VISUAL_REVIEW"
       },
-      "correctedReviewIssue": 576
+      "correctedReview": {
+        "issue": 576,
+        "receipt": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/576#issuecomment-7246912553",
+        "keeps": 6,
+        "status": "BOT_KEEP_CANDIDATES_ONLY",
+        "playbackVerifiedByBot": false,
+        "ownerApproval": false
+      }
     },
     "totalProviderUnitsThisRound": 16,
     "totalProviderFramesThisRound": 144,
