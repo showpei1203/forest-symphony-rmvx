@@ -1,6 +1,9 @@
 # 綠曲 Forest Symphony｜通用地圖生成引擎 v1 研發契約
 日期 2026-11-28；T-C 專屬分支；OWNER 最新方向：先成熟通用技術與 Prompt，暫不追求十二圖數量。狀態 COMPILER_CANDIDATE / ART_PIPELINE_NOT_QUALIFIED。不是已成熟的量產系統。
 
+## 2026-11-28 continued: artwork-only payload V2 (candidate)
+Actual text-only MausBot research #480 completed, 36s, Gemini via Antigravity. Findings are hypotheses. D39 rejected status poster again; current-chat image tool not suitable for explicit isolated payload in observed attempts. New source `godot_port/tc_factory/biomes/fs_scene_image_payload_v2.mjs` commit c8bbe2609657137f909c16dad429b7d360886752, 18 final offline checks. Only `providerPayload.prompt` is submitted as artwork text; never send metadata envelope, job history, Handoff, status, example comparisons, or entire conversation. References handled separately only through a qualified provider. Ground prompt excludes raised object names; terrain cues depend on archetype; Complete PAR prompt still requires accepted source and true transparent PNG. These are unvalidated candidate prompts, not a mature image engine. Details in CURRENT_HANDOFF. No live provider proof of revised payload.
+
 ## 最新實作增補（同輪最終版本）
 編譯器最新 commit b16dbdcf164729c8f1b85f6bc25609a54a2879c0 / blob 6936c05076e2e291beb0e3c4177680bb81e58c1d；原17項擴至29/29實際離線檢查，來源完整回讀相同。Ground prompt將非地表物件名稱替換成無名矩形預留區；groundGuideSVG去掉物件占地與腳點標記，PAR layoutSVG保留完整布局；水面在地表guide中覆蓋道路，森林側徑停於西岸，村屋門腳點各有連接路徑。兩階段共享座標與凍結blueprint。先前第3節所述未拆guide的問題已修改；模型是否接受參考並遵守，仍未實測。初次擴展檢查錯把地板材質hearth floor中合法的hearth當物件名；修正檢查為排除物件footprint語句，不更改藝術標準。無新圖、無Bot/Cherry真實推論、無付費API、無Godot。下一步實際接通原畫生成輸出，不再擴建無關測試工具。
 
