@@ -38,18 +38,18 @@
     "selectedIdentities": 16,
     "unassigned": 84,
     "plannedSlots": 1300,
-    "existingBaselineSlots": 185,
-    "missingBaselineSlots": 1115,
-    "missingWithinSelected": 23,
+    "existingBaselineSlots": 190,
+    "missingBaselineSlots": 1110,
+    "missingWithinSelected": 18,
     "fullMotionSetsVerified": 0,
     "alternativeAttackClips": 11,
-    "rawBaselineFrames": 1638,
+    "rawBaselineFrames": 1683,
     "alternateRawFrames": 126,
     "latestL8Holds": 3,
     "latestL8Keep": 5,
     "latestL8Review": 1,
     "derivedMotionSlots": 3,
-    "distinctProviderMotionSlots": 182,
+    "distinctProviderMotionSlots": 187,
     "alternateKOClips": 3,
     "latestL9ProviderFrames": 27,
     "latestL9DerivedPlaybackSlots": 26,
@@ -62,7 +62,7 @@
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
     "throughput": "Owner 2026-11-29: target 60–72 real provider animation units per round; at least half allocated to new species; existing max 3 per bounded provider wave, no unattended paid dispatch, no blind retry. Planned, raw, alternate and ART approved counts separate.",
-    "next": "Qualify separate bounded provider scopes without replay; art gate repairs/SE viewpoint; five KO then REVIVE from exact actual accepted F08, WATER S3 existing KO review; FIRE face gate remains. No paid dispatch until approved.",
+    "next": "Remaining selected missing 18: WIND six terminal actions, FIRE twelve behind face gate; change WIND guide method after two local articulation attempts, parallel original new identity production. Existing owner-approved sources frozen; no repeat completed KO/REVIVE.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
     "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types."
   },
@@ -163,8 +163,8 @@
         "run": "V45_HOLD_INDEPENDENT_VISUAL_PENDING",
         "attack": "C3_OR_C4_KEEP_CANDIDATE",
         "hurt": "V4_KEEP_CANDIDATE",
-        "ko": "MISSING",
-        "revive": "MISSING",
+        "ko": "V60_RAW_CANDIDATE_HOLD",
+        "revive": "V60_RAW_CANDIDATE_HOLD",
         "guard": "V4_KEEP_CANDIDATE",
         "skill": "V45_HOLD_INDEPENDENT_VISUAL_PENDING",
         "stun": "V46_HOLD_INDEPENDENT_VISUAL_PENDING",
@@ -177,7 +177,11 @@
       "v45Archive": "1NsS0aHNW9whVvsgfbCLIzITEg6de36rm",
       "v46Archive": "1EXIYFhB_f3xLe2CkuHL_CimbYfEH2IWL",
       "v46EyeRepairCandidateArchive": "1hqQwaCmu-XNzFS49J29XyjPZVmklPjF3",
-      "chargeReleaseCandidateArchive": "1xgHhSSaftpFB365gSstVsMFCBe-BEB9x"
+      "chargeReleaseCandidateArchive": "1xgHhSSaftpFB365gSstVsMFCBe-BEB9x",
+      "v60TerminalCandidates": {
+        "ko": "1_bzkCN6JQ98SJZ78BYG1IsE82u1YsnM2",
+        "revive": "1eaq8ISqjAnz5XnI2zl40wLyDjAFR7Kjf"
+      }
     },
     {
       "slot": 5,
@@ -221,7 +225,7 @@
         "attack": "C4_SAFE_SELECTION_REVIEW",
         "hurt": "V4_REVIEW_RECOIL_READABILITY",
         "ko": "V50_RAW_CANDIDATE_HOLD",
-        "revive": "MISSING",
+        "revive": "V60_RAW_CANDIDATE_HOLD",
         "guard": "V4_KEEP_CANDIDATE",
         "skill": "V45_HOLD_INDEPENDENT_VISUAL_PENDING",
         "stun": "V46_HOLD_INDEPENDENT_VISUAL_PENDING",
@@ -234,7 +238,10 @@
       "v45Archive": "1NsS0aHNW9whVvsgfbCLIzITEg6de36rm",
       "v46Archive": "1EXIYFhB_f3xLe2CkuHL_CimbYfEH2IWL",
       "chargeReleaseCandidateArchive": "1xgHhSSaftpFB365gSstVsMFCBe-BEB9x",
-      "koCandidateArchive": "1xqRdEh3MnW0iHrpflu7gKgBG53qRsXs6"
+      "koCandidateArchive": "1xqRdEh3MnW0iHrpflu7gKgBG53qRsXs6",
+      "v60TerminalCandidates": {
+        "revive": "1JVursJottjcpYo0nN157TtmTvwVqyk39"
+      }
     },
     {
       "slot": 7,
@@ -538,8 +545,8 @@
         "run": "V49_RAW_CANDIDATE_HOLD",
         "attack": "V49_RAW_CANDIDATE_HOLD",
         "hurt": "V49_RAW_CANDIDATE_HOLD",
-        "ko": "MISSING",
-        "revive": "MISSING",
+        "ko": "V60_RAW_CANDIDATE_HOLD",
+        "revive": "V60_RAW_CANDIDATE_HOLD",
         "guard": "V49_RAW_CANDIDATE_HOLD",
         "skill": "V49_RAW_CANDIDATE_HOLD",
         "stun": "V49_RAW_CANDIDATE_HOLD",
@@ -550,7 +557,11 @@
       "complete": false,
       "sourceSha256": "91e33ac9c8f8d33b86faaf841a46add2777f7b20a1644f390ed328a58e3014a1",
       "motionCandidateArchive": "18J1LX0enN0StgJ6RAM5IaCNlNRR7O_XL",
-      "chargeReleaseCandidateArchive": "1tr7eYeM5rQle0_I3WITCcG9YsAnDw1_M"
+      "chargeReleaseCandidateArchive": "1tr7eYeM5rQle0_I3WITCcG9YsAnDw1_M",
+      "v60TerminalCandidates": {
+        "ko": "1vX99Dvt1xQNJHk2PGc5eh6-JOH_GUGVo",
+        "revive": "1Oc9hF0fPtT9rn0My3O8ar7_17ygSyQgE"
+      }
     },
     {
       "slot": 17,
@@ -5822,5 +5833,121 @@
     "hostSkillInstall": "NOT_RUN",
     "cloudReadback": "SHA256_CRC_OWNER_ONLY_PASS",
     "next": "Qualify separate bounded provider scopes without replay; art gate repairs/SE viewpoint; five KO then REVIVE from exact actual accepted F08, WATER S3 existing KO review; FIRE face gate remains. No paid dispatch until approved."
+  },
+  "latestV60": {
+    "status": "V60_FIVE_REAL_PROVIDER_MOTIONS_VERIFIED_ART_HOLD",
+    "roundTarget": [
+      60,
+      72
+    ],
+    "newProviderJobs": 5,
+    "newRawFrames": 45,
+    "reportedGenerations": 5,
+    "newBaselineSlots": 5,
+    "newOwnerApproved": 0,
+    "jobReceipts": [
+      {
+        "slot": "MOON_S1_KO",
+        "identity": "SHJ_MOON_001/S1",
+        "action": "ko",
+        "id": "1vX99Dvt1xQNJHk2PGc5eh6-JOH_GUGVo",
+        "sha": "31837afc272cd3b6b89c63d0863f4d49db7ed197b3efc760ea3a83cfdec0368a",
+        "job": "bf230881-82c5-4a59-a04a-c0d0b7690766",
+        "issue": 686,
+        "F08": "9f5fa3dac8b3435febfc9a0fb395e8dbe9f4a82562b7efab7de91eb1d264c58c"
+      },
+      {
+        "slot": "WATER_S1_KO",
+        "identity": "SHJ_WATER_001/S1",
+        "action": "ko",
+        "id": "1_bzkCN6JQ98SJZ78BYG1IsE82u1YsnM2",
+        "sha": "4e3a4a157109ebaacd29efbeadbbb709599951755a22999c21724ee19b6c5b39",
+        "job": "c69193f8-9aa4-4093-a15c-cbff6374b4fd",
+        "issue": 686,
+        "F08": "3ab6c89639c229fb7ad004a88dfb877b3818e262674087d0be4b6f004954deb1"
+      },
+      {
+        "slot": "MOON_S1_REVIVE",
+        "identity": "SHJ_MOON_001/S1",
+        "action": "revive",
+        "id": "1Oc9hF0fPtT9rn0My3O8ar7_17ygSyQgE",
+        "sha": "affee356733e33b450568d9d263d7a424e83a1fba88e2176faeb1d586994816c",
+        "job": "ab9e7d64-9c9f-435e-9ce9-97cd8e9424ef",
+        "issue": 689,
+        "returnDelta": [
+          45,
+          371
+        ]
+      },
+      {
+        "slot": "WATER_S1_REVIVE",
+        "identity": "SHJ_WATER_001/S1",
+        "action": "revive",
+        "id": "1eaq8ISqjAnz5XnI2zl40wLyDjAFR7Kjf",
+        "sha": "3d9785475f40b2e098722e635817585c3de4371f077fccdb4e02c5683a81e97c",
+        "job": "7b716643-6b3c-4e24-878b-ac4267f99f5b",
+        "issue": 689,
+        "returnDelta": [
+          34,
+          589
+        ]
+      },
+      {
+        "slot": "WATER_S3_REVIVE",
+        "identity": "SHJ_WATER_001/S3",
+        "action": "revive",
+        "id": "1JVursJottjcpYo0nN157TtmTvwVqyk39",
+        "sha": "8ef51e8f9211044e6326a52f541aa00ac7c381cfbaf7b5df21205e0d14ddb9d4",
+        "job": "99770ae4-ef46-46e9-afb3-27bc73c0a9ae",
+        "issue": 689,
+        "returnDelta": [
+          34,
+          719
+        ]
+      }
+    ],
+    "pack": {
+      "id": "1YPhxhHcRJWVgl2FwNu_EOqDqBfCdHlFw",
+      "sha256": "e5be20037b897e681678014b95a7bd7762d600a30aed0a7e5d514d7ee35cb963",
+      "bytes": 261888,
+      "entries": 12
+    },
+    "windStudies": [
+      {
+        "id": "1c8uIqT1VTpwVPO943uMHjJpsho64pVE_",
+        "sha256": "149c7c5feed478e77ef24d5cfdffacfd925d06ebec6ba35dcae439890d1d0ffe",
+        "bytes": 42253,
+        "candidates": 6,
+        "art": "HOLD"
+      },
+      {
+        "id": "1zjJVd6RecG15u7apSWpOGc_M0-Ia_ivg",
+        "sha256": "5087d034b981411e4a30c5df75a2d7cd346c74c82fa1a97f8dc81973a488d36a",
+        "bytes": 37480,
+        "candidates": 6,
+        "art": "HOLD"
+      }
+    ],
+    "review": {
+      "issue": 691,
+      "negative": 690,
+      "status": "REQUEST_CREATED_RECEIPT_NOT_YET_AVAILABLE",
+      "independentComplete": false
+    },
+    "koPreflight": 685,
+    "koNegative": 684,
+    "revivePreflight": 688,
+    "reviveNegative": 687,
+    "providerScopesConsumed": [
+      686,
+      689
+    ],
+    "primary": "All 5 new animations have meaningful fall or rise, ART HOLD pending independent and owner approval; Moon return 12.1% needs correction, Water return 5.8% and 4.7%.",
+    "rawIntegrity": "45/45 source provider PNG byte equality, unique per clip, binary alpha, single connected, edge clear, exact visible F00 for all. Three exact KO F08 -> REVIVE F00 joins 0px; S3 KO historical reference not new.",
+    "godot": "NOT_RUN_PER_OWNER",
+    "hostSkillInstall": "NOT_RUN",
+    "noReplay": true,
+    "next": "Remaining selected missing 18: WIND six terminal actions, FIRE twelve behind face gate; change WIND guide method after two local articulation attempts, parallel original new identity production. Existing owner-approved sources frozen; no repeat completed KO/REVIVE.",
+    "rawCompleteSelectedForms": 10
   }
 }
