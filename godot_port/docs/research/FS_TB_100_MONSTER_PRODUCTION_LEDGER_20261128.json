@@ -62,7 +62,7 @@
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
     "throughput": "Owner 2026-11-29: target 60–72 real provider animation units per round; at least half allocated to new species; existing max 3 per bounded provider wave, no unattended paid dispatch, no blind retry. Planned, raw, alternate and ART approved counts separate.",
-    "next": "18 raw-missing selected slots plus S3 rejected pair: different WIND grounded key method, FIRE face gate; S3 must truly ground and close eye before new qualified KO/REVIVE candidate. Parallel new identities; consumed jobs never replayed.",
+    "next": "Different source-pose route for wind (pose-conditioned PixelLab or explicit grounded endpoint), text-only/stronger perspective control for fish and deer; confirm #695 actual runner outcome before any recovery, no blind replay. Serialize dispatches on single-concurrency Runner. Prioritize actual motion production, no promotion.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
     "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types."
   },
@@ -5990,5 +5990,138 @@
     "noReplay": true,
     "next": "18 raw-missing selected slots plus S3 rejected pair: different WIND grounded key method, FIRE face gate; S3 must truly ground and close eye before new qualified KO/REVIVE candidate. Parallel new identities; consumed jobs never replayed.",
     "rawCompleteSelectedForms": 10
+  },
+  "latestV61": {
+    "status": "V61_SIX_REAL_PIXFLUX_STATIC_CANDIDATES_ART_HOLD",
+    "ownerDirection": "Use PixelLab more; prefer provider redraw over repeated geometric distortion.",
+    "actualStaticJobs": 6,
+    "reportedGenerations": 6,
+    "newMotionJobs": 0,
+    "newBaselineSlots": 0,
+    "selectedIdentities": 0,
+    "sourcePreflight": 693,
+    "negative": 692,
+    "records": {
+      "WIND_S1": {
+        "status": "PROVIDER_IMAGE_SAVED",
+        "posts": 1,
+        "source_sha256": "345cab928834f7d3bdd26e7ca6560150ca64853a73640ebc534ef0cc918b2b7b",
+        "prompt_sha256": "803a740c89e4f83d7c06bfe6e097c061802efc5f291234e8805b9a1d38bf1de4",
+        "png_sha256": "9b9075f9df0dd59e170e0e41e167a558a57a12d835a213ee5060179c0dc3b3b7",
+        "bytes": 732,
+        "width": 32,
+        "height": 32,
+        "stage": "WIND_S1",
+        "reported_generations": 1,
+        "raw_sha256": "64790c914a6617122226a4a7baab8750ac9e14b61ce0e2fad181161d6cb8b34b",
+        "owner_art": "PENDING"
+      },
+      "WIND_S2": {
+        "status": "PROVIDER_IMAGE_SAVED",
+        "posts": 1,
+        "source_sha256": "5198adb72707e7a8dc6e35a18948566fa0b2d34a5aceb05f47afbb722229da3d",
+        "prompt_sha256": "ce601626a8fa0588f4b763e18aa2c72b038b408960845a612f589259e7cefd25",
+        "png_sha256": "074416b240a2887fb3948b1f8cbfb053cb403aecdf4630be1e7e579e3368f74e",
+        "bytes": 978,
+        "width": 48,
+        "height": 48,
+        "stage": "WIND_S2",
+        "reported_generations": 1,
+        "raw_sha256": "976d81b99749afaf4934131a41f6340e4222345eb8059deafb694f13ded58169",
+        "owner_art": "PENDING"
+      },
+      "WIND_S3": {
+        "status": "PROVIDER_IMAGE_SAVED",
+        "posts": 1,
+        "source_sha256": "f57048e646adf744f5f7ed4e9797d119ed3b35ef32b7b0afead19bbac8d00a87",
+        "prompt_sha256": "b5e1e17b7fecf57039121eb7c02283ecd1c9b1a78326721847b57d304d69ee66",
+        "png_sha256": "ae09353a3c51f279da5d3bb824c52628dc4ad27a78f4a65e3288a5eba5a6ef58",
+        "bytes": 1871,
+        "width": 64,
+        "height": 64,
+        "stage": "WIND_S3",
+        "reported_generations": 1,
+        "raw_sha256": "3e1f91144e01e29910d5cd467fa90a47597a102dd5b743cf3a3ad0c0c348df5b",
+        "owner_art": "PENDING"
+      },
+      "LINGYU_S1": {
+        "status": "PROVIDER_IMAGE_SAVED",
+        "posts": 1,
+        "source_sha256": "201005bc586f316e49d40edd7ad9eec69243153f6f9bd6089b0dd993352019d0",
+        "prompt_sha256": "1408d42d119cfab3e13dcfaccb8eb3028f05b73f255183beb0f01cb213b081bf",
+        "png_sha256": "a81981cfca5d72ef2e39fa493c02ba555c0da06169a0ef1442d1478e2e009363",
+        "bytes": 646,
+        "width": 32,
+        "height": 32,
+        "stage": "LINGYU_S1",
+        "reported_generations": 1,
+        "raw_sha256": "df3aa627e10044f186db7f4bc20bcf7104b5758b44cbe8d087b3bda6018438e6",
+        "owner_art": "PENDING"
+      },
+      "LINGYU_S2": {
+        "status": "PROVIDER_IMAGE_SAVED",
+        "posts": 1,
+        "source_sha256": "816ac0b5f6610f38062835a490a990354ac94c9e5bfaf63c1edea054cc8736ea",
+        "prompt_sha256": "c8342052f18d2d1795d7ee93d77479f0de4e5a0999288c99aedcf1793331d202",
+        "png_sha256": "479dc1e647c8ebc6e6d598c6970d5151f03c8246d3f9c7ed22178d3da76bf148",
+        "bytes": 1358,
+        "width": 48,
+        "height": 48,
+        "stage": "LINGYU_S2",
+        "reported_generations": 1,
+        "raw_sha256": "a15f2384e2509ea9e1520f299a04f6d12b4034cd8823c5fd5384b8dee942aa2f",
+        "owner_art": "PENDING"
+      },
+      "LINGYU_S3": {
+        "status": "PROVIDER_IMAGE_SAVED",
+        "posts": 1,
+        "source_sha256": "6fba17c4785f4db4f6273eba0d5dac9996e913ea7e0508342699aa6fb4cc234d",
+        "prompt_sha256": "ff1dff81f74d59765a562d6537d41844e1277e3518880ddb76bdb9852685929a",
+        "png_sha256": "8dbb3656e1cd0b2084c4fdb0a0582ccff0fc5af7628e3162b5df4b922e74df72",
+        "bytes": 2607,
+        "width": 64,
+        "height": 64,
+        "stage": "LINGYU_S3",
+        "reported_generations": 1,
+        "raw_sha256": "9361bee43760f19d1f4bc3ad196a0b5aa57207e3fdf71a7091cf5fe5893e2ce0",
+        "owner_art": "PENDING"
+      }
+    },
+    "pack": {
+      "id": "1bA0_VToN2ehcma9r6-1DEtFj2hdO3M2y",
+      "sha256": "1e93b7706b6f8d6a078cbc7ff58b4d356c05490c67747c971fb2aa56e2cea25d",
+      "bytes": 94439,
+      "entries": 21
+    },
+    "wind": {
+      "issue": 694,
+      "strength": 120,
+      "status": "REJECT_AS_KO_STILL_AIRBORNE",
+      "maskIoU": [
+        0.465,
+        0.52,
+        0.697
+      ]
+    },
+    "lingyu": {
+      "issue": 696,
+      "strength": 110,
+      "status": "ART_HOLD_S1_CANDIDATE_S2_S3_EYE_AND_PROFILE_PROBLEMS",
+      "maskIoUComparedPrior": [
+        0.771,
+        0.834,
+        0.817
+      ]
+    },
+    "fuzhu": {
+      "issue": 695,
+      "status": "NO_RECEIPT_NO_REPLAY",
+      "suspected": "Shared runner concurrency can replace a pending job; actual cause unverified, no raw or reservation seen on inspected Drive page."
+    },
+    "technical": "6/6 exact provider response PNG byte matches, native dimensions, binary alpha, one component, edge clear; private ZIP SHA/CRC exact readback",
+    "independentReview": "NOT_RUN_FOR_V61",
+    "godot": "NOT_RUN_PER_OWNER",
+    "hostSkillInstall": "NOT_RUN",
+    "next": "Different source-pose route for wind (pose-conditioned PixelLab or explicit grounded endpoint), text-only/stronger perspective control for fish and deer; confirm #695 actual runner outcome before any recovery, no blind replay. Serialize dispatches on single-concurrency Runner. Prioritize actual motion production, no promotion."
   }
 }
