@@ -62,7 +62,7 @@
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
     "throughput": "Preserve 30–36 real-animation round target; parallel planning and batch reviewer packets, max 3 per bounded provider wave. Raw coverage, candidate and owner approval are distinct. Do not batch-repeat broken source identities; repair only affected candidates, no unattended paid dispatch.",
-    "next": "V5.1 prioritize new identities + existing KO/REVIVE; 24 new-form action slots conditional on source art, 12 Water/Wind/Moon missing; Fire face gate before 12 dependent missing slots. No repeat of consumed V49/V50 scopes. Earth S2 RELEASE derived eye patch HOLD. Fresh Wind/Moon/patch BOT review pending.",
+    "next": "V5.1 six actual new static candidates pending art; source-pinned MANTIS morphology correction, APE S2 floor mask and orientation review; terminal source preflight 3 specs PASS, independent guide review blocked by QA model change and platform tool safety block, do not bypass. No provider submit on terminal; prioritize valid new forms and exact actual KO F08 revive. No replay consumed static scopes.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
     "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types."
   },
@@ -5142,5 +5142,64 @@
     },
     "pendingProviderJobs": 0,
     "ownerApprovedNew": 0
+  },
+  "latestV51Static": {
+    "status": "SIX_RAW_STATIC_CANDIDATES_ART_HOLD_TERMINAL_PREFLIGHT_PASS",
+    "staticUnits": 6,
+    "animationUnits": 0,
+    "selectedNew": 0,
+    "preflightIssue": 623,
+    "negativeIssue": 624,
+    "staticIssues": [
+      625,
+      627
+    ],
+    "terminalPreflightIssue": 628,
+    "failedReviewIssue": 629,
+    "rosterIssue": 630,
+    "reportedGenerations": 6,
+    "rawPack": {
+      "id": "1mt3HTuKQVOblVlb4WQns0S4N0eMJZVgU",
+      "sha256": "d9f103ec1ff9eccbb3806b968c01ba7cc8192a5186dc143c047b49713c61c6a5",
+      "bytes": 40407
+    },
+    "guidePack": {
+      "id": "1I2tr0xjKiuHRBZXEoX1gLzAhqgDknIr0",
+      "sha256": "83ba94fd61480a0e9e4110ec34ac8d54b15fbca596f8997f9c1a0ff980fdb7b3",
+      "bytes": 15296
+    },
+    "mantisInitPack": {
+      "id": "14yw0EgBAA0m33aP1HkYTz9ebNyXL5uwa",
+      "sha256": "84099770f95298724a99abfa7e453ee0a832413827b5238d7c90b90e1217dcb6",
+      "bytes": 3765
+    },
+    "apeMask": {
+      "id": "1N8MP5VSCpF73MDw-PyGiIJqn2JXYoZhZ",
+      "sha256": "315882939f350822506682e9f0116ad0d0229087daa01d8276c675c1eb2b37ae",
+      "bytes": 21851,
+      "removedPixels": 81
+    },
+    "candidateFamilies": {
+      "MANTIS": [
+        "HOLD forelimbs",
+        "HOLD anchor candidate",
+        "REJECT scorpion"
+      ],
+      "APE": [
+        "HOLD tail decision",
+        "HOLD mask candidate",
+        "HOLD frontal orientation"
+      ]
+    },
+    "terminalSpecs": [
+      "MOON_S1_KO",
+      "WATER_S1_KO",
+      "WATER_S2_REVIVE"
+    ],
+    "terminalPreflight": "PASS",
+    "terminalSubmit": "NOT_RUN",
+    "botReview": "NOT_RUN_MODEL_CHANGED_SCOPE_REJECTED",
+    "modelObserved": "antigravity/gemini-4-neon",
+    "pendingProviderJobs": 0
   }
 }
