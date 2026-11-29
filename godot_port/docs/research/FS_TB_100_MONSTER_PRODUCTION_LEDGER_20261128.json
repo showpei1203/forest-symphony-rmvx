@@ -62,10 +62,11 @@
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
     "throughput": "Owner 2026-11-29: target 60–72 real provider animation units per round; at least half allocated to new species; existing max 3 per bounded provider wave, no unattended paid dispatch, no blind retry. Planned, raw, alternate and ART approved counts separate.",
-    "next": "Owner rejected V67 leopard/raptor overly simplified art. Redesign both from higher quality PMD visual benchmark, no rejected guide conditioning. Review new native static art before motions; prioritize missing terminal actions only with qualified sources.",
+    "next": "Confirm actual frozen visual reference pack and independent review; new genuine qualified provider stills must pass ten-axis cross-family style gate before motion. V67 rejected guides prohibited. Continue missing terminal actions only for qualified identities.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
     "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types.",
-    "eyeArtGate": "godot_port/docs/production/FS_TB_EYE_ART_GATE_20261129.md"
+    "eyeArtGate": "godot_port/docs/production/FS_TB_EYE_ART_GATE_20261129.md",
+    "styleLock": "godot_port/docs/production/FS_TB_STYLE_LOCK_V1_20261129.md"
   },
   "rows": [
     {
@@ -6880,5 +6881,24 @@
     "godot": "NOT_RUN",
     "ownerArt": "ART_NG_OWNER_REJECTED",
     "guideUse": "PROHIBITED_CONDITIONING_OR_ANIMATION"
+  },
+  "latestV68": {
+    "status": "PROVISIONAL_REFERENCE_PACK_OFFLINE_GUARD",
+    "references": 21,
+    "positiveCandidates": 5,
+    "cautions": 7,
+    "pmdObservationOnly": 3,
+    "ownerRejectedNegatives": 6,
+    "syntheticPositive": 1,
+    "syntheticNegative": 13,
+    "actualRejectedHeld": 6,
+    "actualProviderMotions": 0,
+    "actualProviderStills": 0,
+    "independentReview": "NOT_RUN",
+    "benchmarkOwnerConfirmation": "NOT_RUN",
+    "providerIntegration": "NOT_RUN",
+    "baselineSlots": 190,
+    "provisionalTrialMotions": 19,
+    "ownerApprovedComplete": 0
   }
 }
