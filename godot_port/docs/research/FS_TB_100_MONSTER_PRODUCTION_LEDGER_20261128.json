@@ -62,7 +62,7 @@
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
     "throughput": "Preserve 30–36 real-animation round target; parallel planning and batch reviewer packets, max 3 per bounded provider wave. Raw coverage, candidate and owner approval are distinct. Do not batch-repeat broken source identities; repair only affected candidates, no unattended paid dispatch.",
-    "next": "V52 water S2 true revive raw 13/13 HOLD; original V51 reservation consumed no replay. 185/1300 raw, 16 selected. FIRE source face and six IDLE/WALK transfer candidates, 15 ATTACK frames HOLD; Earth three RUN repaired candidates. Prioritize new viable APE/MANTIS source conditioning and independent art review; continue Moon/Water/Wind missing KO/REVIVE only after endpoint review. Do not bypass prior model scope safety block or count derived alternatives as new slots.",
+    "next": "V53: exact GET-only recovery #646; 3 anchored static source preflight #647 PASS but no paid dispatch; negative guard before new exact batch. Complete provisional APE S1/S2 missing 8 actions after identity/endpoint checks; no replay #640–645. WIND terminal guides HOLD. Keep selected baseline 185 separate from 18 provisional actual clips.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
     "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types."
   },
@@ -5273,5 +5273,109 @@
     "botReview": "NOT_RUN_PRIOR_MODEL_SCOPE_BLOCK_UNCHANGED",
     "godot": "NOT_RUN",
     "pendingProviderJobs": 0
+  },
+  "latestV53": {
+    "status": "18_ACTUAL_PROVISIONAL_APE_CLIPS_ART_HOLD",
+    "newProviderUnits": 18,
+    "newBaselineSlots": 0,
+    "rawFrames": 162,
+    "reportedGenerations": 18,
+    "preflightIssue": 638,
+    "negativeIssue": 639,
+    "providerIssues": [
+      640,
+      641,
+      642,
+      643,
+      644,
+      645
+    ],
+    "pendingProviderJobs": 0,
+    "provisionalForms": [
+      {
+        "id": "APE_S1",
+        "actions": [
+          "idle",
+          "walk",
+          "run",
+          "attack",
+          "hurt",
+          "guard",
+          "skill",
+          "stun",
+          "taunt"
+        ],
+        "missing": [
+          "ko",
+          "revive",
+          "charge",
+          "release"
+        ],
+        "art": "HOLD",
+        "pack": {
+          "id": "1yhDnDrnHia_PH0zwpMi-pttx4WAjcb4B",
+          "bytes": 346639,
+          "sha256": "b69e519e2e94afb541d23ab03a700c4b9aba061274dfc0259db048b617544480"
+        }
+      },
+      {
+        "id": "APE_S2",
+        "actions": [
+          "idle",
+          "walk",
+          "run",
+          "attack",
+          "hurt",
+          "guard",
+          "skill",
+          "stun",
+          "taunt"
+        ],
+        "missing": [
+          "ko",
+          "revive",
+          "charge",
+          "release"
+        ],
+        "art": "HOLD",
+        "pack": {
+          "id": "1RABbjqMVtEhJg0KciIxeC3M8EFXe5_JU",
+          "bytes": 862797,
+          "sha256": "fba32b5203db146c91a0a4e5fbe18c3581346bafe9c834643e1318e53269c90b"
+        }
+      }
+    ],
+    "primary": {
+      "keep": 5,
+      "review": 8,
+      "hold": 5
+    },
+    "bot": {
+      "issue": 646,
+      "status": "RUNNING_READ_SAME_JOB_NO_REPLAY",
+      "thread": "52ba1add-b7ef-4e95-8be2-d0704fc88a96",
+      "message": "f0a187b1-802a-4951-bcc1-848f7ae4b297",
+      "since": 1795929323053
+    },
+    "anchoredStatic": {
+      "issue": 647,
+      "status": "PREFLIGHT_PASS_NOT_SUBMITTED",
+      "specs": [
+        "MANTIS_S1",
+        "MANTIS_S3",
+        "APE_S3"
+      ],
+      "providerPosts": 0
+    },
+    "windGuides": {
+      "id": "1fD7QuUywxvP8uE7gMqaQBYErRzWiD3mA",
+      "sha256": "3fa04a44f87e1ec302a071c66cd3dba316ed17499285dcc644e5adcf970790aa",
+      "status": "HOLD"
+    },
+    "apeS3Guide": {
+      "id": "1Spw4HtZ4hAN1JuGZxEGRjcfuCKsZPIGl",
+      "sha256": "2132981b8432659e134627b19d3b9f0a98b7cde02dcaf19c1d4333c05993a64f"
+    },
+    "godot": "NOT_RUN"
   }
 }
