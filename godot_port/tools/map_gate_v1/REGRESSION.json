@@ -1,0 +1,119 @@
+{
+  "count": 19,
+  "results": [
+    {
+      "case": "D55 original Ground gate",
+      "stage": "PILOT_GROUND_LOCKED",
+      "expected": "PILOT_GROUND_LOCKED",
+      "pass": true
+    },
+    {
+      "case": "D55 native tech passes but actual composite HOLD",
+      "stage": "PAIR_ART_HOLD",
+      "expected": "PAIR_ART_HOLD",
+      "pass": true
+    },
+    {
+      "case": "D54 missing south wall regression",
+      "stage": "PAIR_TECH_HOLD",
+      "expected": "PAIR_TECH_HOLD",
+      "pass": true
+    },
+    {
+      "case": "D53 new Ground cannot inherit previous approval",
+      "stage": "GROUND_HOLD",
+      "expected": "GROUND_HOLD",
+      "pass": true
+    },
+    {
+      "case": "a_top_down_pixel_art_rpg_tileset_style_floor_plan.png",
+      "stage": "GROUND_HOLD",
+      "expected": "GROUND_HOLD",
+      "pass": true
+    },
+    {
+      "case": "a_highly_detailed_top_down_pixel_art_rpg_interior.png",
+      "stage": "GROUND_HOLD",
+      "expected": "GROUND_HOLD",
+      "pass": true
+    },
+    {
+      "case": "FS_TC_D55_VILLAGE_GROUND_MISROUTE_REJECTED.png",
+      "stage": "GROUND_HOLD",
+      "expected": "GROUND_HOLD",
+      "pass": true
+    },
+    {
+      "case": "FS_TC_D55_FOREST_GROUND_MISROUTE_REJECTED.png",
+      "stage": "GROUND_HOLD",
+      "expected": "GROUND_HOLD",
+      "pass": true
+    },
+    {
+      "case": "FS_TC_D55_INN_GROUND_MISROUTE_REJECTED.png",
+      "stage": "GROUND_HOLD",
+      "expected": "GROUND_HOLD",
+      "pass": true
+    },
+    {
+      "case": "FS_TC_D53_PAR_A_REJECTED.png",
+      "stage": "PAIR_TECH_HOLD",
+      "expected": "PAIR_TECH_HOLD",
+      "pass": true
+    },
+    {
+      "case": "FS_TC_D53_PAR_B_REJECTED.png",
+      "stage": "PAIR_TECH_HOLD",
+      "expected": "PAIR_TECH_HOLD",
+      "pass": true
+    },
+    {
+      "case": "FS_TC_D54_B_MISROUTE_REJECTED.png",
+      "stage": "PAIR_TECH_HOLD",
+      "expected": "PAIR_TECH_HOLD",
+      "pass": true
+    },
+    {
+      "case": "FS_TC_D54_C_MISROUTE_REJECTED.png",
+      "stage": "PAIR_TECH_HOLD",
+      "expected": "PAIR_TECH_HOLD",
+      "pass": true
+    },
+    {
+      "case": "stale BOT approval",
+      "stage": "GROUND_HOLD",
+      "expected": "GROUND_HOLD",
+      "pass": true
+    },
+    {
+      "case": "missing BOT approval",
+      "stage": "GROUND_HOLD",
+      "expected": "GROUND_HOLD",
+      "pass": true
+    },
+    {
+      "case": "reference review pending",
+      "stage": "GROUND_HOLD",
+      "expected": "GROUND_HOLD",
+      "pass": true
+    },
+    {
+      "case": "changed composite pixel",
+      "stage": "PAIR_TECH_HOLD",
+      "expected": "PAIR_TECH_HOLD",
+      "pass": true
+    },
+    {
+      "case": "false transparent layer",
+      "stage": "PAIR_TECH_HOLD",
+      "expected": "PAIR_TECH_HOLD",
+      "pass": true
+    },
+    {
+      "case": "resized PAR",
+      "stage": "PAIR_TECH_HOLD",
+      "expected": "PAIR_TECH_HOLD",
+      "pass": true
+    }
+  ]
+}
