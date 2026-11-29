@@ -1,0 +1,245 @@
+// D70 candidate; no provider calls. Synthetic tests are not image approvals.
+const core={
+  "style": "Classic handcrafted detailed 2D JRPG pixel-art environment matching the attached Forest Symphony style reference: three-quarter overhead orthographic view, coherent actor-relative scale and pixel density, crisp clustered pixel textures, consistent lighting and material-specific palette. No perspective vanishing point or UI.",
+  "ground": "Paint only the continuous terrain architecture and walkable surface: land, water, paths, natural cliffs, integrated cave openings, terrain steps and ramps, floor materials, rugs, flat markings and low walkable ground detail where appropriate. Preserve the requested geography, entrances, elevation and story-specific topology, including narrow or complicated terrain. Do not simplify terrain for later objects. No independent raised objects, freestanding furniture, tree trunks, buildings, constructed interior walls, characters or baked-in object shadows. One complete opaque PNG, no text, labels, panels or guide marks.",
+  "par": "Draw one complete independent object-only layer on a truly transparent canvas. The first attached image is the exact immutable Ground placement reference, not part of the output. Preserve its native canvas, origin, framing, scale and perspective. Draw all requested non-Ground objects, each with its complete physically supported base and visible structure. Never repaint, crop, shift, scale or reproduce the terrain. Keep paths, entrances and elevation transitions usable. Adapt object size and shape to the real terrain instead of changing terrain. Distinguish solid contact footprint from projected silhouette: supported roofs, crowns and overhangs may extend beyond their base without floating supports. Low walkable plants, floor decals, rugs, terrain cliffs and cave openings already in Ground must not be duplicated. Background and gaps must have alpha zero; solid interiors visually opaque, natural edge alpha only. No guide marks, checkerboard, ground mats, terrain, labels, frames, panels or characters. Return only one complete transparent PNG.",
+  "guide": "If a placement guide is attached as the second image, its markings indicate physical contacts, reserved travel surfaces and exact required endpoints, not artwork or total projected object bounds. Follow mandatory contacts precisely; optional anchors are suggestions, not quotas or exclusive zones. A bridge is a designed span: deck and open ends must join both actual landings, with supports appropriate to the span. Never extend a bridge beyond marked terminals. A door threshold must directly join its actual approach; do not obstruct the opening. Any additional style reference is style only, never an atlas to paste."
+};
+const modules={
+  "terrain": {
+    "g": "Use the specified landforms, rock strata, water boundaries and elevation transitions; let the geography remain irregular.",
+    "p": "Place only standing natural objects or specified structures, scaled to their actual supported surfaces; match local materials."
+  },
+  "maze": {
+    "g": "Honor branches, loops, dead ends, entrances and any intended barriers or crossings. Keep terrain-only corridors recognizable.",
+    "p": "Create natural irregular object clusters and sightlines; preserve the specified routes and intentional obstacles, never seal an unintended exit."
+  },
+  "settlement": {
+    "g": "Use the requested streets, plazas, courtyards, terraces and door approaches as terrain surfaces, without buildings or stalls.",
+    "p": "Construct complete buildings, fences, market props and other specified objects. Align foundations and entrance thresholds with real plots and approaches; leave walkable aisles. Roof overhang is distinct from foundation."
+  },
+  "interior": {
+    "g": "Draw a roofless cutaway floor plan with room boundaries expressed by floor edges/materials, thresholds, rugs and circulation; no constructed upright wall or furniture. Preserve room shape and floor-level changes.",
+    "p": "Draw the complete intended constructed walls, partitions, doors, furniture and elevated fixtures aligned to the actual floor edges. Keep door gaps and aisles; maintain visible wall continuity where intended. Flat rugs remain Ground."
+  },
+  "cave": {
+    "g": "Retain cavern floors, rock-face terrain, natural openings, pools, ledges and slopes as integral terrain; do not add freestanding columns or props.",
+    "p": "Add freestanding rock columns, stalagmites, crystals, bridges and requested props only; do not duplicate integrated cave mouths or cliff faces. Preserve cavern passages."
+  }
+};
+const biomes={
+  "forest": {
+    "g": "Moss, soil, natural trails and low woodland plants.",
+    "p": "Varied trees and raised woodland objects; dense overlapping irregular crowns where requested, no vegetation carpet."
+  },
+  "snow": {
+    "g": "Snow, ice, frozen soil and cold rock textures.",
+    "p": "Snow-laden trees, grounded ice columns and specified structures; no floating icicles unless visibly attached."
+  },
+  "desert": {
+    "g": "Sand, dry channels, sandstone, gravel and oasis water if requested.",
+    "p": "Supported sandstone structures, palms, rock pillars and requested props; no repeated ground sand mats."
+  },
+  "volcanic": {
+    "g": "Basalt, ash, lava channels and rock ledges.",
+    "p": "Heat-weathered structures and raised rock objects; supports must suit actual lava and rock boundaries."
+  },
+  "wetland": {
+    "g": "Mud, shallow water, reeds at ground level and winding channels.",
+    "p": "Raised rooted vegetation, stilt structures and boardwalks where requested; feet and supports must be credible."
+  },
+  "coast": {
+    "g": "Sand, cliffs, rocky shore, surf and paths.",
+    "p": "Raised shore objects, docks or piers if requested, with actual shoreline contact."
+  },
+  "urban": {
+    "g": "Paving, courtyards, alleys, stairs and material boundaries.",
+    "p": "Complete buildings, raised street fixtures and other requested objects; entrances connect to actual streets."
+  },
+  "interior": {
+    "g": "Floorboards, stone, tiles, rugs and thresholds appropriate to the scene.",
+    "p": "Walls, furniture, doors, shelves and raised fixtures appropriate to the actual room."
+  },
+  "cavern": {
+    "g": "Cavern rock, mineral floor, pools and natural ledges.",
+    "p": "Freestanding crystals, rock pillars and specified structures, with supported bases."
+  }
+};
+function compile(s,stage,frozen=null){
+ const assert=(v,m)=>{if(!v)throw Error(m)};
+ const clean=t=>typeof t==="string"&&t.trim().length>0&&t.length<=2000&&!/[<>]/.test(t)&&!/\b(?:dashboard|infographic|handoff|progress report|pipeline|workflow diagram)\b/i.test(t);
+ assert(s&&/^[A-Z0-9_]+$/.test(s.id)&&Object.hasOwn(modules,s.type)&&Object.hasOwn(biomes,s.biome),"scene id/type/biome");
+ assert(Array.isArray(s.size)&&s.size.length===2&&s.size.every(n=>Number.isInteger(n)&&n>=256&&n<=4096),"size");
+ assert(clean(s.terrain)&&clean(s.objects)&&clean(s.mood),"art fields");
+ assert(!/\b(?:simplify|flatten|widen|redesign|regenerate)\s+(?:the\s+)?(?:ground|terrain)\s+(?:for|to fit|to accommodate)\b/i.test(s.objects),"ground adaptation forbidden");
+ assert(["ground","par"].includes(stage),"stage");
+ let dims=s.size;
+ if(stage==="par"){
+   assert(frozen&&/^[a-f0-9]{64}$/.test(frozen.sha256)&&frozen.opaque===true&&Array.isArray(frozen.size)&&frozen.size.length===2&&frozen.size.every(n=>Number.isInteger(n)&&n>=256&&n<=4096),"actual ground pin required");
+   assert(frozen.sceneId===s.id&&frozen.origin==="top-left","ground identity/origin");
+   assert(frozen.primary==="PASS"&&frozen.bot==="PASS","dual ground gate");
+   assert(clean(frozen.observation),"actual ground observations");
+   if(frozen.guide)assert(frozen.guide.groundSHA256===frozen.sha256&&JSON.stringify(frozen.guide.size)===JSON.stringify(frozen.size)&&/^[a-f0-9]{64}$/.test(frozen.guide.sha256),"guide pin mismatch");
+   dims=frozen.size;
+ }
+ const size=`Canvas ${dims[0]} × ${dims[1]} pixels.`;
+ const g=stage==="ground";
+ const prompt=g?[core.style,s.mood,size,s.terrain,modules[s.type].g,biomes[s.biome].g,core.ground].join("\n\n"):[core.style,size,s.mood,"Actual terrain: "+frozen.observation,"Requested objects: "+s.objects,modules[s.type].p,biomes[s.biome].p,core.par,frozen.guide?core.guide:"Use actual ground landmarks for contact points; a separate placement guide is not supplied. Exact required contacts must be specified from the real terrain before generation."].join("\n\n");
+ return {stage,sceneId:s.id,prompt,referenceOrder:g?["style reference","optional story-driven terrain guide"]:["exact frozen Ground",...(frozen.guide?["same-size placement guide"]:[]),"optional object art style reference"],size:dims,groundSHA256:g?null:frozen.sha256,guideSHA256:g?null:frozen.guide?.sha256||null,dispatch:false};
+}
+const scenes=[
+  {
+    "id": "D70_TEST_FOREST",
+    "type": "maze",
+    "biome": "forest",
+    "size": [
+      1448,
+      1086
+    ],
+    "mood": "Ancient dense elven woodland.",
+    "terrain": "Winding trail with narrow irregular terraces, two ramps, a lower passage behind a high ledge, branching routes and a clearing. Preserve the complex topology.",
+    "objects": "Dense natural groups of varied broadleaf trees, small trees on narrow ledges, mature trees on stable broad areas, raised stumps where appropriate."
+  },
+  {
+    "id": "D70_TEST_SNOW",
+    "type": "maze",
+    "biome": "snow",
+    "size": [
+      1448,
+      1086
+    ],
+    "mood": "Quiet frozen mountain ravine.",
+    "terrain": "Two winding snow trails across uneven ridges, a frozen pool, steep cliffs, a narrow pass and a dead-end overlook.",
+    "objects": "Snowy conifers, rooted ice columns and a small trail sign, leaving passage clear."
+  },
+  {
+    "id": "D70_TEST_DESERT",
+    "type": "terrain",
+    "biome": "desert",
+    "size": [
+      1448,
+      1086
+    ],
+    "mood": "Wind-carved ochre canyon.",
+    "terrain": "Dry braided stream, steep sandstone ridges, a narrow winding ledge and two different-height plateaus.",
+    "objects": "Irregular standing rock pillars and sparse palms in suitable moist pockets."
+  },
+  {
+    "id": "D70_TEST_LAVA",
+    "type": "terrain",
+    "biome": "volcanic",
+    "size": [
+      1448,
+      1086
+    ],
+    "mood": "Ancient basalt lava gorge.",
+    "terrain": "Diagonal lava channel cutting the route into two distinct landings, jagged basalt terraces and a narrow side trail.",
+    "objects": "One raised stone bridge with precisely matched open ends, standing basalt columns and sparse scorched trunks."
+  },
+  {
+    "id": "D70_TEST_VILLAGE",
+    "type": "settlement",
+    "biome": "forest",
+    "size": [
+      1448,
+      1086
+    ],
+    "mood": "A hillside woodland village.",
+    "terrain": "Winding hillside streets on three irregular terraces, stepped connections, a small plaza, dead-end yards and varied approaches. No regularized plots.",
+    "objects": "Timber-stone homes with doors aligned to actual approaches, a market canopy, fences, trees and raised lanterns."
+  },
+  {
+    "id": "D70_TEST_OASIS",
+    "type": "settlement",
+    "biome": "desert",
+    "size": [
+      1448,
+      1086
+    ],
+    "mood": "A warm desert oasis settlement.",
+    "terrain": "Irregular oasis shore, courtyard network, two narrow alleys, raised sandstone terrace and a southern entrance.",
+    "objects": "Sandstone homes, market awnings, palms, raised well structure and door thresholds facing the actual lanes."
+  },
+  {
+    "id": "D70_TEST_INN",
+    "type": "interior",
+    "biome": "interior",
+    "size": [
+      1280,
+      928
+    ],
+    "mood": "A welcoming timber inn.",
+    "terrain": "Irregular L-shaped roofless floor plan, plank floor, stone hearth pad, flat rugs, a narrow service corridor, distinct rooms and south entry threshold.",
+    "objects": "Complete constructed walls and partition doors, hearth on the stone pad, counter, tables, beds and shelves; clear all doorways and circulation."
+  },
+  {
+    "id": "D70_TEST_TEMPLE",
+    "type": "interior",
+    "biome": "interior",
+    "size": [
+      1280,
+      928
+    ],
+    "mood": "An ancient stone sanctuary.",
+    "terrain": "Asymmetric cutaway stone floor plan with raised sanctuary reached by stairs, two side rooms, tiled aisles and entrance thresholds.",
+    "objects": "Complete walls, door frames, altar, standing pillars, benches and raised fixtures aligned to actual floor."
+  },
+  {
+    "id": "D70_TEST_CAVE",
+    "type": "cave",
+    "biome": "cavern",
+    "size": [
+      1448,
+      1086
+    ],
+    "mood": "A crystalline subterranean passage.",
+    "terrain": "Natural cavern openings, an underground pool, irregular ledges and branching rock-floor corridors.",
+    "objects": "Freestanding crystals, stalagmites and a raised crossing if supported by actual banks."
+  },
+  {
+    "id": "D70_TEST_WETLAND",
+    "type": "maze",
+    "biome": "wetland",
+    "size": [
+      1448,
+      1086
+    ],
+    "mood": "A misty marsh maze.",
+    "terrain": "Braided water channels, uneven muddy islands, winding approaches and two disconnected banks for a required crossing.",
+    "objects": "Raised wetland trees, supported wooden boardwalk crossing and sparse tall reeds that do not block routes."
+  },
+  {
+    "id": "D70_TEST_COAST",
+    "type": "terrain",
+    "biome": "coast",
+    "size": [
+      1448,
+      1086
+    ],
+    "mood": "A rugged coastal headland.",
+    "terrain": "Rocky shoreline, cliff-top route, beach path and natural sea cave opening.",
+    "objects": "A dock connected to an actual shore landing, coastal shrubs tall enough to occlude, and raised rocks."
+  },
+  {
+    "id": "D70_TEST_CITY",
+    "type": "settlement",
+    "biome": "urban",
+    "size": [
+      1448,
+      1086
+    ],
+    "mood": "A lively medieval hill town.",
+    "terrain": "Asymmetric paved streets and stairs, narrow alley, upper plaza and two entrances.",
+    "objects": "Complete shops and houses with aligned doorways, street lanterns, market stalls and fences."
+  }
+];
+const fixture=s=>({sceneId:s.id,sha256:"a".repeat(64),opaque:true,size:[...s.size],origin:"top-left",primary:"PASS",bot:"PASS",observation:"Synthetic test witness only; actual observed landings and door approaches.",guide:{groundSHA256:"a".repeat(64),size:[...s.size],sha256:"b".repeat(64)}});
+function tests(){
+ let results=[];const check=(name,fn)=>{try{if(!fn())throw Error("false");results.push({name,pass:true})}catch(e){results.push({name,pass:false,error:String(e)})}};
+ const rejects=(name,fn)=>check(name,()=>{try{fn();return false}catch(e){return true}});
+ for(const s of scenes){const g=compile(s,"ground"),p=compile(s,"par",fixture(s));check(s.id+" ground excludes object brief",()=>!g.prompt.includes(s.objects)&&g.prompt.includes(s.terrain)&&g.prompt.includes("opaque PNG"));check(s.id+" par pinned separate transparent",()=>p.prompt.includes(s.objects)&&p.prompt.includes("transparent PNG")&&p.groundSHA256==="a".repeat(64)&&!p.dispatch);check(s.id+" references ordered",()=>p.referenceOrder[0]==="exact frozen Ground"&&p.referenceOrder[1]==="same-size placement guide");}
+ const s=scenes[0],f=fixture(s);
+ rejects("missing actual Ground",()=>compile(s,"par"));rejects("wrong Ground scene",()=>compile(s,"par",{...f,sceneId:"OTHER"}));rejects("primary HOLD",()=>compile(s,"par",{...f,primary:"HOLD"}));rejects("BOT missing",()=>compile(s,"par",{...f,bot:"NOT_RUN"}));rejects("nonopaque Ground",()=>compile(s,"par",{...f,opaque:false}));rejects("invalid hash",()=>compile(s,"par",{...f,sha256:"bad"}));rejects("wrong guide size",()=>compile(s,"par",{...f,guide:{...f.guide,size:[1000,1000]}}));rejects("stale guide hash",()=>compile(s,"par",{...f,guide:{...f.guide,groundSHA256:"c".repeat(64)}}));rejects("bad origin",()=>compile(s,"par",{...f,origin:"center"}));rejects("invalid scene type",()=>compile({...s,type:"random"},"ground"));rejects("ground simplification instruction",()=>compile({...s,objects:"Simplify the terrain to fit large trees."},"par",f));rejects("infographic contamination",()=>compile({...s,terrain:"Make a dashboard"},"ground"));rejects("bad stage",()=>compile(s,"both"));
+ check("actual native size replaces requested size",()=>{const z=compile(s,"par",{...f,size:[1473,1068],guide:null});return z.size[0]===1473&&z.prompt.includes("1473 × 1068")});check("no guide optional",()=>compile(s,"par",{...f,guide:null}).referenceOrder.length===2);return results;
+}
+export {compile,core,modules,biomes,scenes,tests};
