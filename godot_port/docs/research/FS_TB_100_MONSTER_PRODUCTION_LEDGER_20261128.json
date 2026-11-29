@@ -62,7 +62,7 @@
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
     "throughput": "Owner 2026-11-29: target 60–72 real provider animation units per round; at least half allocated to new species; existing max 3 per bounded provider wave, no unattended paid dispatch, no blind retry. Planned, raw, alternate and ART approved counts separate.",
-    "next": "V58 genuine six static candidates, both consumed scopes no replay. Preserve 60–72 actual motions/round, 72 conditional queue blocked on accepted identity; source conditioning strength300 retained profile, evaluate true SE/eyes before motion, await exact postreview #681 (read only). Existing missing KO/REVIVE lane. No promotion to baseline.",
+    "next": "Qualify separate bounded provider scopes without replay; art gate repairs/SE viewpoint; five KO then REVIVE from exact actual accepted F08, WATER S3 existing KO review; FIRE face gate remains. No paid dispatch until approved.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
     "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types."
   },
@@ -5751,5 +5751,76 @@
     },
     "godot": "NOT_RUN",
     "hostSkillInstall": "NOT_RUN"
+  },
+  "latestV59": {
+    "status": "V59_STATIC_REPAIR_AND_KO_OFFLINE_PREFLIGHT_ART_HOLD",
+    "review": {
+      "issue": 683,
+      "sourceIssue": 681,
+      "mode": "GET_ONLY_EXISTING_MESSAGE",
+      "model": "gemini-3.8-flash",
+      "messageBound": true,
+      "rootCompleted": true,
+      "oracleMatched": true,
+      "dispatch": false,
+      "keep": [
+        "FUZHU_S1",
+        "FUZHU_S3",
+        "LINGYU_S1"
+      ],
+      "hold": [
+        "FUZHU_S2",
+        "LINGYU_S2"
+      ],
+      "reject": [
+        "LINGYU_S3"
+      ],
+      "primaryDisagreement": "FUZHU S3 eye not readable; hold"
+    },
+    "repair": {
+      "id": "1rWWXS2VrS8DnPRv3ucDmKvE8TM5fasI_",
+      "sha256": "5e2a8e665dbe85cd9068b5a34064e3295e15b03386d9ad57ee3b775082ea2812",
+      "bytes": 36953,
+      "entries": 11,
+      "derivedStatic": 4,
+      "changedPixels": {
+        "FUZHU_S2": 66,
+        "FUZHU_S3": 47,
+        "LINGYU_S2": 248,
+        "LINGYU_S3": 316
+      },
+      "alphaUnchanged": true,
+      "sourcePaletteOnly": true,
+      "art": "HOLD"
+    },
+    "ko": {
+      "id": "16rCwNA7PUEjbiPbnKTAw1G3i77z0lGZB",
+      "sha256": "23b605173818d2dcaa5c4b64909d610b3dbc97291535fc40571db7ebbbeacf03",
+      "bytes": 46187,
+      "entries": 13,
+      "pairs": 5,
+      "negativePass": 4,
+      "slots": [
+        "MOON_S1",
+        "WATER_S1",
+        "WIND_S1",
+        "WIND_S2",
+        "WIND_S3"
+      ],
+      "sourceWarnings": "WIND S1/S2 each 1 isolated original opaque pixel",
+      "art": "HOLD"
+    },
+    "newProviderMotionJobs": 0,
+    "newProviderStaticJobs": 0,
+    "newBaselineSlots": 0,
+    "newSelectedIdentities": 0,
+    "roundTarget": [
+      60,
+      72
+    ],
+    "godot": "NOT_RUN_PER_OWNER",
+    "hostSkillInstall": "NOT_RUN",
+    "cloudReadback": "SHA256_CRC_OWNER_ONLY_PASS",
+    "next": "Qualify separate bounded provider scopes without replay; art gate repairs/SE viewpoint; five KO then REVIVE from exact actual accepted F08, WATER S3 existing KO review; FIRE face gate remains. No paid dispatch until approved."
   }
 }
