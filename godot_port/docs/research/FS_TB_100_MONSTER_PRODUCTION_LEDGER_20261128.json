@@ -62,7 +62,7 @@
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
     "throughput": "Owner 2026-11-29: target 60–72 real provider animation units per round; at least half allocated to new species; existing max 3 per bounded provider wave, no unattended paid dispatch, no blind retry. Planned, raw, alternate and ART approved counts separate.",
-    "next": "Use Q-eye design, not square oversized universal stamp. Independently review actual repaired frames and static sources, preserve expression and eye position, fix remaining anatomy. Resume PixelLab only after healthy read-only balance; no blind replay, eight scoped candidates remain not generated. Increase production across diverse readable-eye identities.",
+    "next": "Independently review stage-aware eye candidates; resolve LINGYU ornament ambiguity and WIND S3 detail before expansion; qualify exact new source and endpoint prompts; prioritize new forms and missing KO/REVIVE. No replay of old forced-open or large-eye prompts.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
     "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types.",
     "eyeArtGate": "godot_port/docs/production/FS_TB_EYE_ART_GATE_20261129.md"
@@ -6846,5 +6846,21 @@
     "skillHostInstall": "NOT_RUN",
     "evidence": "Private control tower and owner-only Drive",
     "next": "Expression-aware species-specific poses and source-level eye continuity; hold old incompatible prompt; new identities and missing KO/REVIVE"
+  },
+  "latestV66": {
+    "status": "ART_HOLD",
+    "reviewedForms": 9,
+    "revisedCandidates": 7,
+    "retainedPrevious": 2,
+    "rgbChangesVersusRaw": 124,
+    "offlineDrafts": 117,
+    "actualProviderMotions": 0,
+    "actualProviderFrames": 0,
+    "baselineSlots": 190,
+    "provisionalTrialMotions": 19,
+    "ownerApprovedComplete": 0,
+    "independentReview": "NOT_RUN",
+    "hostInstall": "NOT_RUN",
+    "godot": "NOT_RUN"
   }
 }
