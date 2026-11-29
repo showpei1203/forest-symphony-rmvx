@@ -1,0 +1,955 @@
+{
+  "schema": 1,
+  "date": "2026-11-29",
+  "ownerDecision": "User adopted new-species-first and doubled round target to 60–72 real animations",
+  "roundTarget": [
+    60,
+    72
+  ],
+  "planned": 72,
+  "newSpeciesJobs": 48,
+  "missingJobs": 23,
+  "repairJobs": 1,
+  "actualProviderJobs": 0,
+  "automaticDispatch": false,
+  "maximumConcurrentWave": 3,
+  "maximumPlannedWaves": 24,
+  "gate": "Plan only; no approved source, no runtime submit until scoped provider preflight and balance; failed unknown-charge requests are not retried.",
+  "sourceLedgerBlob": "bf6bbc7c84952723a654bffa721a196c5ed875c2",
+  "privateGuideRef": "Private cloud source archive; contact sheet pending ART.",
+  "jobs": [
+    {
+      "id": "V56_FUZHU_S1_IDLE",
+      "lane": "NEW_IDENTITY",
+      "identity": "FUZHU/S1",
+      "motion": "idle",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Subtle chest breathing, alert ears, fixed hooves; antlers remain rigid. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_FUZHU_S1_WALK",
+      "lane": "NEW_IDENTITY",
+      "identity": "FUZHU/S1",
+      "motion": "walk",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Four-hoof alternating walk, explicit near/far leg phase, stable head and antlers. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_FUZHU_S1_RUN",
+      "lane": "NEW_IDENTITY",
+      "identity": "FUZHU/S1",
+      "motion": "run",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Fast bounding gallop, compressed and extended legs with suspension, no sliding. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_FUZHU_S1_ATTACK",
+      "lane": "NEW_IDENTITY",
+      "identity": "FUZHU/S1",
+      "motion": "attack",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Lower antlers, thrust from front hooves, clear impact pose then recover. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_FUZHU_S1_HURT",
+      "lane": "NEW_IDENTITY",
+      "identity": "FUZHU/S1",
+      "motion": "hurt",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Brief physical recoil, knees bend, antlers intact, no effects. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_FUZHU_S1_GUARD",
+      "lane": "NEW_IDENTITY",
+      "identity": "FUZHU/S1",
+      "motion": "guard",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Plant all hooves, lower neck, brace shoulder and antlers. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_FUZHU_S1_SKILL",
+      "lane": "NEW_IDENTITY",
+      "identity": "FUZHU/S1",
+      "motion": "skill",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Rear slightly, then stomp with front hooves, distinct from head thrust. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_FUZHU_S1_STUN",
+      "lane": "NEW_IDENTITY",
+      "identity": "FUZHU/S1",
+      "motion": "stun",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Unsteady stance and head droop, legs grounded, recover without stars. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_FUZHU_S2_IDLE",
+      "lane": "NEW_IDENTITY",
+      "identity": "FUZHU/S2",
+      "motion": "idle",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Subtle chest breathing, alert ears, fixed hooves; antlers remain rigid. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_FUZHU_S2_WALK",
+      "lane": "NEW_IDENTITY",
+      "identity": "FUZHU/S2",
+      "motion": "walk",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Four-hoof alternating walk, explicit near/far leg phase, stable head and antlers. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_FUZHU_S2_RUN",
+      "lane": "NEW_IDENTITY",
+      "identity": "FUZHU/S2",
+      "motion": "run",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Fast bounding gallop, compressed and extended legs with suspension, no sliding. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_FUZHU_S2_ATTACK",
+      "lane": "NEW_IDENTITY",
+      "identity": "FUZHU/S2",
+      "motion": "attack",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Lower antlers, thrust from front hooves, clear impact pose then recover. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_FUZHU_S2_HURT",
+      "lane": "NEW_IDENTITY",
+      "identity": "FUZHU/S2",
+      "motion": "hurt",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Brief physical recoil, knees bend, antlers intact, no effects. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_FUZHU_S2_GUARD",
+      "lane": "NEW_IDENTITY",
+      "identity": "FUZHU/S2",
+      "motion": "guard",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Plant all hooves, lower neck, brace shoulder and antlers. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_FUZHU_S2_SKILL",
+      "lane": "NEW_IDENTITY",
+      "identity": "FUZHU/S2",
+      "motion": "skill",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Rear slightly, then stomp with front hooves, distinct from head thrust. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_FUZHU_S2_STUN",
+      "lane": "NEW_IDENTITY",
+      "identity": "FUZHU/S2",
+      "motion": "stun",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Unsteady stance and head droop, legs grounded, recover without stars. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_FUZHU_S3_IDLE",
+      "lane": "NEW_IDENTITY",
+      "identity": "FUZHU/S3",
+      "motion": "idle",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Subtle chest breathing, alert ears, fixed hooves; antlers remain rigid. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_FUZHU_S3_WALK",
+      "lane": "NEW_IDENTITY",
+      "identity": "FUZHU/S3",
+      "motion": "walk",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Four-hoof alternating walk, explicit near/far leg phase, stable head and antlers. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_FUZHU_S3_RUN",
+      "lane": "NEW_IDENTITY",
+      "identity": "FUZHU/S3",
+      "motion": "run",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Fast bounding gallop, compressed and extended legs with suspension, no sliding. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_FUZHU_S3_ATTACK",
+      "lane": "NEW_IDENTITY",
+      "identity": "FUZHU/S3",
+      "motion": "attack",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Lower antlers, thrust from front hooves, clear impact pose then recover. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_FUZHU_S3_HURT",
+      "lane": "NEW_IDENTITY",
+      "identity": "FUZHU/S3",
+      "motion": "hurt",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Brief physical recoil, knees bend, antlers intact, no effects. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_FUZHU_S3_GUARD",
+      "lane": "NEW_IDENTITY",
+      "identity": "FUZHU/S3",
+      "motion": "guard",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Plant all hooves, lower neck, brace shoulder and antlers. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_FUZHU_S3_SKILL",
+      "lane": "NEW_IDENTITY",
+      "identity": "FUZHU/S3",
+      "motion": "skill",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Rear slightly, then stomp with front hooves, distinct from head thrust. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_FUZHU_S3_STUN",
+      "lane": "NEW_IDENTITY",
+      "identity": "FUZHU/S3",
+      "motion": "stun",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Unsteady stance and head droop, legs grounded, recover without stars. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_LINGYU_S1_IDLE",
+      "lane": "NEW_IDENTITY",
+      "identity": "LINGYU/S1",
+      "motion": "idle",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Gentle suspended tail and pectoral fin undulation, fixed body identity. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_LINGYU_S1_WALK",
+      "lane": "NEW_IDENTITY",
+      "identity": "LINGYU/S1",
+      "motion": "walk",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Slow alternating fin strokes, low amplitude tail propulsion, no legs. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_LINGYU_S1_RUN",
+      "lane": "NEW_IDENTITY",
+      "identity": "LINGYU/S1",
+      "motion": "run",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Strong rapid tail beats and wide fin strokes, distinct fast swim/hover motion. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_LINGYU_S1_ATTACK",
+      "lane": "NEW_IDENTITY",
+      "identity": "LINGYU/S1",
+      "motion": "attack",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Coil tail and snap forward in a bite; body bends, fins attached; recover. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_LINGYU_S1_HURT",
+      "lane": "NEW_IDENTITY",
+      "identity": "LINGYU/S1",
+      "motion": "hurt",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Recoil body, fold near fin briefly, return; no bubbles. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_LINGYU_S1_GUARD",
+      "lane": "NEW_IDENTITY",
+      "identity": "LINGYU/S1",
+      "motion": "guard",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Tuck pectoral fins and angle armored flank forward, brace tail. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_LINGYU_S1_SKILL",
+      "lane": "NEW_IDENTITY",
+      "identity": "LINGYU/S1",
+      "motion": "skill",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Broad tail sweep with clear physical stroke, distinct from bite; no magic effects. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_LINGYU_S1_STUN",
+      "lane": "NEW_IDENTITY",
+      "identity": "LINGYU/S1",
+      "motion": "stun",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Uneven body tilt, weak fin flutter, return upright; no stars. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_LINGYU_S2_IDLE",
+      "lane": "NEW_IDENTITY",
+      "identity": "LINGYU/S2",
+      "motion": "idle",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Gentle suspended tail and pectoral fin undulation, fixed body identity. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_LINGYU_S2_WALK",
+      "lane": "NEW_IDENTITY",
+      "identity": "LINGYU/S2",
+      "motion": "walk",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Slow alternating fin strokes, low amplitude tail propulsion, no legs. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_LINGYU_S2_RUN",
+      "lane": "NEW_IDENTITY",
+      "identity": "LINGYU/S2",
+      "motion": "run",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Strong rapid tail beats and wide fin strokes, distinct fast swim/hover motion. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_LINGYU_S2_ATTACK",
+      "lane": "NEW_IDENTITY",
+      "identity": "LINGYU/S2",
+      "motion": "attack",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Coil tail and snap forward in a bite; body bends, fins attached; recover. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_LINGYU_S2_HURT",
+      "lane": "NEW_IDENTITY",
+      "identity": "LINGYU/S2",
+      "motion": "hurt",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Recoil body, fold near fin briefly, return; no bubbles. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_LINGYU_S2_GUARD",
+      "lane": "NEW_IDENTITY",
+      "identity": "LINGYU/S2",
+      "motion": "guard",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Tuck pectoral fins and angle armored flank forward, brace tail. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_LINGYU_S2_SKILL",
+      "lane": "NEW_IDENTITY",
+      "identity": "LINGYU/S2",
+      "motion": "skill",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Broad tail sweep with clear physical stroke, distinct from bite; no magic effects. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_LINGYU_S2_STUN",
+      "lane": "NEW_IDENTITY",
+      "identity": "LINGYU/S2",
+      "motion": "stun",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Uneven body tilt, weak fin flutter, return upright; no stars. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_LINGYU_S3_IDLE",
+      "lane": "NEW_IDENTITY",
+      "identity": "LINGYU/S3",
+      "motion": "idle",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Gentle suspended tail and pectoral fin undulation, fixed body identity. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_LINGYU_S3_WALK",
+      "lane": "NEW_IDENTITY",
+      "identity": "LINGYU/S3",
+      "motion": "walk",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Slow alternating fin strokes, low amplitude tail propulsion, no legs. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_LINGYU_S3_RUN",
+      "lane": "NEW_IDENTITY",
+      "identity": "LINGYU/S3",
+      "motion": "run",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Strong rapid tail beats and wide fin strokes, distinct fast swim/hover motion. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_LINGYU_S3_ATTACK",
+      "lane": "NEW_IDENTITY",
+      "identity": "LINGYU/S3",
+      "motion": "attack",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Coil tail and snap forward in a bite; body bends, fins attached; recover. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_LINGYU_S3_HURT",
+      "lane": "NEW_IDENTITY",
+      "identity": "LINGYU/S3",
+      "motion": "hurt",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Recoil body, fold near fin briefly, return; no bubbles. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_LINGYU_S3_GUARD",
+      "lane": "NEW_IDENTITY",
+      "identity": "LINGYU/S3",
+      "motion": "guard",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Tuck pectoral fins and angle armored flank forward, brace tail. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_LINGYU_S3_SKILL",
+      "lane": "NEW_IDENTITY",
+      "identity": "LINGYU/S3",
+      "motion": "skill",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Broad tail sweep with clear physical stroke, distinct from bite; no magic effects. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_LINGYU_S3_STUN",
+      "lane": "NEW_IDENTITY",
+      "identity": "LINGYU/S3",
+      "motion": "stun",
+      "prompt": "Same approved source creature, same native canvas, facing, eyes and silhouette. Uneven body tilt, weak fin flutter, return upright; no stars. Body only; transparent background; no floor, particles, detached FX or new appendages.",
+      "dependsOn": [
+        "NEW_STATIC_PROVIDER_IDENTITY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_GUIDE_ONLY"
+    },
+    {
+      "id": "V56_SHJ_WATER_001_S1_KO",
+      "lane": "MISSING",
+      "identity": "SHJ_WATER_001/S1",
+      "motion": "ko",
+      "dependsOn": [
+        "GROUNDED_TERMINAL_GUIDE_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_PREREQUISITES"
+    },
+    {
+      "id": "V56_SHJ_WATER_001_S1_REVIVE",
+      "lane": "MISSING",
+      "identity": "SHJ_WATER_001/S1",
+      "motion": "revive",
+      "dependsOn": [
+        "EXACT_ACTUAL_KO_F08",
+        "KO_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_PREREQUISITES"
+    },
+    {
+      "id": "V56_SHJ_WATER_001_S3_REVIVE",
+      "lane": "MISSING",
+      "identity": "SHJ_WATER_001/S3",
+      "motion": "revive",
+      "dependsOn": [
+        "EXACT_ACTUAL_KO_F08",
+        "KO_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_PREREQUISITES"
+    },
+    {
+      "id": "V56_SHJ_FIRE_001_S1_KO",
+      "lane": "MISSING",
+      "identity": "SHJ_FIRE_001/S1",
+      "motion": "ko",
+      "dependsOn": [
+        "FACE_SOURCE_ACCEPTANCE",
+        "GROUNDED_TERMINAL_GUIDE_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_PREREQUISITES"
+    },
+    {
+      "id": "V56_SHJ_FIRE_001_S1_REVIVE",
+      "lane": "MISSING",
+      "identity": "SHJ_FIRE_001/S1",
+      "motion": "revive",
+      "dependsOn": [
+        "FACE_SOURCE_ACCEPTANCE",
+        "EXACT_ACTUAL_KO_F08",
+        "KO_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_PREREQUISITES"
+    },
+    {
+      "id": "V56_SHJ_FIRE_001_S1_CHARGE",
+      "lane": "MISSING",
+      "identity": "SHJ_FIRE_001/S1",
+      "motion": "charge",
+      "dependsOn": [
+        "FACE_SOURCE_ACCEPTANCE",
+        "CLEAN_READY_KEY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_PREREQUISITES"
+    },
+    {
+      "id": "V56_SHJ_FIRE_001_S1_RELEASE",
+      "lane": "MISSING",
+      "identity": "SHJ_FIRE_001/S1",
+      "motion": "release",
+      "dependsOn": [
+        "FACE_SOURCE_ACCEPTANCE",
+        "EXACT_ACTUAL_CHARGE_F08",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_PREREQUISITES"
+    },
+    {
+      "id": "V56_SHJ_FIRE_001_S2_KO",
+      "lane": "MISSING",
+      "identity": "SHJ_FIRE_001/S2",
+      "motion": "ko",
+      "dependsOn": [
+        "FACE_SOURCE_ACCEPTANCE",
+        "GROUNDED_TERMINAL_GUIDE_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_PREREQUISITES"
+    },
+    {
+      "id": "V56_SHJ_FIRE_001_S2_REVIVE",
+      "lane": "MISSING",
+      "identity": "SHJ_FIRE_001/S2",
+      "motion": "revive",
+      "dependsOn": [
+        "FACE_SOURCE_ACCEPTANCE",
+        "EXACT_ACTUAL_KO_F08",
+        "KO_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_PREREQUISITES"
+    },
+    {
+      "id": "V56_SHJ_FIRE_001_S2_CHARGE",
+      "lane": "MISSING",
+      "identity": "SHJ_FIRE_001/S2",
+      "motion": "charge",
+      "dependsOn": [
+        "FACE_SOURCE_ACCEPTANCE",
+        "CLEAN_READY_KEY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_PREREQUISITES"
+    },
+    {
+      "id": "V56_SHJ_FIRE_001_S2_RELEASE",
+      "lane": "MISSING",
+      "identity": "SHJ_FIRE_001/S2",
+      "motion": "release",
+      "dependsOn": [
+        "FACE_SOURCE_ACCEPTANCE",
+        "EXACT_ACTUAL_CHARGE_F08",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_PREREQUISITES"
+    },
+    {
+      "id": "V56_SHJ_FIRE_001_S3_KO",
+      "lane": "MISSING",
+      "identity": "SHJ_FIRE_001/S3",
+      "motion": "ko",
+      "dependsOn": [
+        "FACE_SOURCE_ACCEPTANCE",
+        "GROUNDED_TERMINAL_GUIDE_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_PREREQUISITES"
+    },
+    {
+      "id": "V56_SHJ_FIRE_001_S3_REVIVE",
+      "lane": "MISSING",
+      "identity": "SHJ_FIRE_001/S3",
+      "motion": "revive",
+      "dependsOn": [
+        "FACE_SOURCE_ACCEPTANCE",
+        "EXACT_ACTUAL_KO_F08",
+        "KO_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_PREREQUISITES"
+    },
+    {
+      "id": "V56_SHJ_FIRE_001_S3_CHARGE",
+      "lane": "MISSING",
+      "identity": "SHJ_FIRE_001/S3",
+      "motion": "charge",
+      "dependsOn": [
+        "FACE_SOURCE_ACCEPTANCE",
+        "CLEAN_READY_KEY_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_PREREQUISITES"
+    },
+    {
+      "id": "V56_SHJ_FIRE_001_S3_RELEASE",
+      "lane": "MISSING",
+      "identity": "SHJ_FIRE_001/S3",
+      "motion": "release",
+      "dependsOn": [
+        "FACE_SOURCE_ACCEPTANCE",
+        "EXACT_ACTUAL_CHARGE_F08",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_PREREQUISITES"
+    },
+    {
+      "id": "V56_SHJ_WIND_001_S1_KO",
+      "lane": "MISSING",
+      "identity": "SHJ_WIND_001/S1",
+      "motion": "ko",
+      "dependsOn": [
+        "GROUNDED_TERMINAL_GUIDE_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_PREREQUISITES"
+    },
+    {
+      "id": "V56_SHJ_WIND_001_S1_REVIVE",
+      "lane": "MISSING",
+      "identity": "SHJ_WIND_001/S1",
+      "motion": "revive",
+      "dependsOn": [
+        "EXACT_ACTUAL_KO_F08",
+        "KO_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_PREREQUISITES"
+    },
+    {
+      "id": "V56_SHJ_WIND_001_S2_KO",
+      "lane": "MISSING",
+      "identity": "SHJ_WIND_001/S2",
+      "motion": "ko",
+      "dependsOn": [
+        "GROUNDED_TERMINAL_GUIDE_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_PREREQUISITES"
+    },
+    {
+      "id": "V56_SHJ_WIND_001_S2_REVIVE",
+      "lane": "MISSING",
+      "identity": "SHJ_WIND_001/S2",
+      "motion": "revive",
+      "dependsOn": [
+        "EXACT_ACTUAL_KO_F08",
+        "KO_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_PREREQUISITES"
+    },
+    {
+      "id": "V56_SHJ_WIND_001_S3_KO",
+      "lane": "MISSING",
+      "identity": "SHJ_WIND_001/S3",
+      "motion": "ko",
+      "dependsOn": [
+        "GROUNDED_TERMINAL_GUIDE_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_PREREQUISITES"
+    },
+    {
+      "id": "V56_SHJ_WIND_001_S3_REVIVE",
+      "lane": "MISSING",
+      "identity": "SHJ_WIND_001/S3",
+      "motion": "revive",
+      "dependsOn": [
+        "EXACT_ACTUAL_KO_F08",
+        "KO_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_PREREQUISITES"
+    },
+    {
+      "id": "V56_SHJ_MOON_001_S1_KO",
+      "lane": "MISSING",
+      "identity": "SHJ_MOON_001/S1",
+      "motion": "ko",
+      "dependsOn": [
+        "GROUNDED_TERMINAL_GUIDE_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_PREREQUISITES"
+    },
+    {
+      "id": "V56_SHJ_MOON_001_S1_REVIVE",
+      "lane": "MISSING",
+      "identity": "SHJ_MOON_001/S1",
+      "motion": "revive",
+      "dependsOn": [
+        "EXACT_ACTUAL_KO_F08",
+        "KO_VISUAL_KEEP",
+        "EXACT_APPROVED_SOURCE_SHA",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "BLOCKED_PREREQUISITES"
+    },
+    {
+      "id": "V56_EARTH_S3_RUN_EYE",
+      "lane": "REPAIR",
+      "identity": "SHJ_EARTH_001/S3",
+      "motion": "run",
+      "dependsOn": [
+        "REVIEW_EXISTING_V52_LOCAL_EYE_REPAIR",
+        "NO_REPLAY",
+        "BOUNDED_SCOPE_PREFLIGHT"
+      ],
+      "status": "REVIEW_EXISTING_CANDIDATE_FIRST"
+    }
+  ]
+}
