@@ -10,7 +10,7 @@
   "newSpeciesJobs": 48,
   "missingJobs": 23,
   "repairJobs": 1,
-  "actualProviderJobs": 0,
+  "actualProviderJobs": 5,
   "automaticDispatch": false,
   "maximumConcurrentWave": 3,
   "maximumPlannedWaves": 24,
@@ -652,7 +652,11 @@
         "EXACT_APPROVED_SOURCE_SHA",
         "BOUNDED_SCOPE_PREFLIGHT"
       ],
-      "status": "BLOCKED_PREREQUISITES"
+      "status": "V60_ACTUAL_PROVIDER_COMPLETE_ART_HOLD_NO_REPLAY",
+      "providerJobId": "c69193f8-9aa4-4093-a15c-cbff6374b4fd",
+      "rawArchive": "1_bzkCN6JQ98SJZ78BYG1IsE82u1YsnM2",
+      "rawArchiveSHA256": "4e3a4a157109ebaacd29efbeadbbb709599951755a22999c21724ee19b6c5b39",
+      "issue": 686
     },
     {
       "id": "V56_SHJ_WATER_001_S1_REVIVE",
@@ -665,7 +669,11 @@
         "EXACT_APPROVED_SOURCE_SHA",
         "BOUNDED_SCOPE_PREFLIGHT"
       ],
-      "status": "BLOCKED_PREREQUISITES"
+      "status": "V60_ACTUAL_PROVIDER_COMPLETE_ART_HOLD_NO_REPLAY",
+      "providerJobId": "7b716643-6b3c-4e24-878b-ac4267f99f5b",
+      "rawArchive": "1eaq8ISqjAnz5XnI2zl40wLyDjAFR7Kjf",
+      "rawArchiveSHA256": "3d9785475f40b2e098722e635817585c3de4371f077fccdb4e02c5683a81e97c",
+      "issue": 689
     },
     {
       "id": "V56_SHJ_WATER_001_S3_REVIVE",
@@ -678,7 +686,11 @@
         "EXACT_APPROVED_SOURCE_SHA",
         "BOUNDED_SCOPE_PREFLIGHT"
       ],
-      "status": "BLOCKED_PREREQUISITES"
+      "status": "V60_ACTUAL_PROVIDER_COMPLETE_ART_HOLD_NO_REPLAY",
+      "providerJobId": "99770ae4-ef46-46e9-afb3-27bc73c0a9ae",
+      "rawArchive": "1JVursJottjcpYo0nN157TtmTvwVqyk39",
+      "rawArchiveSHA256": "8ef51e8f9211044e6326a52f541aa00ac7c381cfbaf7b5df21205e0d14ddb9d4",
+      "issue": 689
     },
     {
       "id": "V56_SHJ_FIRE_001_S1_KO",
@@ -924,7 +936,11 @@
         "EXACT_APPROVED_SOURCE_SHA",
         "BOUNDED_SCOPE_PREFLIGHT"
       ],
-      "status": "BLOCKED_PREREQUISITES"
+      "status": "V60_ACTUAL_PROVIDER_COMPLETE_ART_HOLD_NO_REPLAY",
+      "providerJobId": "bf230881-82c5-4a59-a04a-c0d0b7690766",
+      "rawArchive": "1vX99Dvt1xQNJHk2PGc5eh6-JOH_GUGVo",
+      "rawArchiveSHA256": "31837afc272cd3b6b89c63d0863f4d49db7ed197b3efc760ea3a83cfdec0368a",
+      "issue": 686
     },
     {
       "id": "V56_SHJ_MOON_001_S1_REVIVE",
@@ -937,7 +953,11 @@
         "EXACT_APPROVED_SOURCE_SHA",
         "BOUNDED_SCOPE_PREFLIGHT"
       ],
-      "status": "BLOCKED_PREREQUISITES"
+      "status": "V60_ACTUAL_PROVIDER_COMPLETE_ART_HOLD_NO_REPLAY",
+      "providerJobId": "ab9e7d64-9c9f-435e-9ce9-97cd8e9424ef",
+      "rawArchive": "1Oc9hF0fPtT9rn0My3O8ar7_17ygSyQgE",
+      "rawArchiveSHA256": "affee356733e33b450568d9d263d7a424e83a1fba88e2176faeb1d586994816c",
+      "issue": 689
     },
     {
       "id": "V56_EARTH_S3_RUN_EYE",
@@ -951,5 +971,12 @@
       ],
       "status": "REVIEW_EXISTING_CANDIDATE_FIRST"
     }
-  ]
+  ],
+  "v60": {
+    "completedNew": 5,
+    "artApproved": 0,
+    "pack": "1YPhxhHcRJWVgl2FwNu_EOqDqBfCdHlFw",
+    "remainingPlanned": 67,
+    "automaticDispatch": false
+  }
 }
