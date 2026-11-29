@@ -38,18 +38,18 @@
     "selectedIdentities": 16,
     "unassigned": 84,
     "plannedSlots": 1300,
-    "existingBaselineSlots": 184,
-    "missingBaselineSlots": 1116,
-    "missingWithinSelected": 24,
+    "existingBaselineSlots": 185,
+    "missingBaselineSlots": 1115,
+    "missingWithinSelected": 23,
     "fullMotionSetsVerified": 0,
     "alternativeAttackClips": 11,
-    "rawBaselineFrames": 1629,
+    "rawBaselineFrames": 1638,
     "alternateRawFrames": 126,
     "latestL8Holds": 3,
     "latestL8Keep": 5,
     "latestL8Review": 1,
     "derivedMotionSlots": 3,
-    "distinctProviderMotionSlots": 181,
+    "distinctProviderMotionSlots": 182,
     "alternateKOClips": 3,
     "latestL9ProviderFrames": 27,
     "latestL9DerivedPlaybackSlots": 26,
@@ -62,7 +62,7 @@
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
     "throughput": "Preserve 30–36 real-animation round target; parallel planning and batch reviewer packets, max 3 per bounded provider wave. Raw coverage, candidate and owner approval are distinct. Do not batch-repeat broken source identities; repair only affected candidates, no unattended paid dispatch.",
-    "next": "V5.1 six actual new static candidates pending art; source-pinned MANTIS morphology correction, APE S2 floor mask and orientation review; terminal source preflight 3 specs PASS, independent guide review blocked by QA model change and platform tool safety block, do not bypass. No provider submit on terminal; prioritize valid new forms and exact actual KO F08 revive. No replay consumed static scopes.",
+    "next": "V52 water S2 true revive raw 13/13 HOLD; original V51 reservation consumed no replay. 185/1300 raw, 16 selected. FIRE source face and six IDLE/WALK transfer candidates, 15 ATTACK frames HOLD; Earth three RUN repaired candidates. Prioritize new viable APE/MANTIS source conditioning and independent art review; continue Moon/Water/Wind missing KO/REVIVE only after endpoint review. Do not bypass prior model scope safety block or count derived alternatives as new slots.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
     "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types."
   },
@@ -192,7 +192,7 @@
         "attack": "C3_OR_C4_KEEP_CANDIDATE",
         "hurt": "V4_HOLD_BAKED_CYAN_MUZZLE",
         "ko": "V50_RAW_CANDIDATE_HOLD",
-        "revive": "MISSING",
+        "revive": "V52_RAW_CANDIDATE_HOLD",
         "guard": "V4_KEEP_CANDIDATE",
         "skill": "V45_HOLD_INDEPENDENT_VISUAL_PENDING",
         "stun": "V46_HOLD_INDEPENDENT_VISUAL_PENDING",
@@ -205,7 +205,8 @@
       "v45Archive": "1NsS0aHNW9whVvsgfbCLIzITEg6de36rm",
       "v46Archive": "1EXIYFhB_f3xLe2CkuHL_CimbYfEH2IWL",
       "chargeReleaseCandidateArchive": "1xgHhSSaftpFB365gSstVsMFCBe-BEB9x",
-      "koCandidateArchive": "15AKG3PvfFLveLiFKDuECeA3z0cx038EG"
+      "koCandidateArchive": "15AKG3PvfFLveLiFKDuECeA3z0cx038EG",
+      "reviveCandidateArchive": "1W2IoFSkS3Y2_3g28LRXRxzHe2YWueoND"
     },
     {
       "slot": 6,
@@ -263,7 +264,9 @@
       "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh",
       "v43StunArchive": "1IK3kd3jnRCztb9nn8KZq_seNw187ELnP",
       "v43TauntArchive": "15FMJ1619S3gAjp_75Eb0vKZgVhpa9cif",
-      "v46RepairCandidateArchive": "1g2H9orOnymOIHHW2B7m3cM_r_zw1ygER"
+      "v46RepairCandidateArchive": "1g2H9orOnymOIHHW2B7m3cM_r_zw1ygER",
+      "v52FaceCandidateArchive": "1zd-_7J1Z2JW2BOg3hpgIBirI21RPDXz1",
+      "v52FaceTransferCandidateArchive": "1klByZX5fdXyvqz8Uz8r8zZ2M2SMa2JCo"
     },
     {
       "slot": 8,
@@ -293,7 +296,9 @@
       "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh",
       "v43StunArchive": "1IK3kd3jnRCztb9nn8KZq_seNw187ELnP",
       "v43TauntArchive": "15FMJ1619S3gAjp_75Eb0vKZgVhpa9cif",
-      "v46RepairCandidateArchive": "1g2H9orOnymOIHHW2B7m3cM_r_zw1ygER"
+      "v46RepairCandidateArchive": "1g2H9orOnymOIHHW2B7m3cM_r_zw1ygER",
+      "v52FaceCandidateArchive": "1zd-_7J1Z2JW2BOg3hpgIBirI21RPDXz1",
+      "v52FaceTransferCandidateArchive": "1klByZX5fdXyvqz8Uz8r8zZ2M2SMa2JCo"
     },
     {
       "slot": 9,
@@ -323,7 +328,9 @@
       "v43SkillArchive": "17B4G0KqaX-7QUM22xw53rciH-S8ACMZh",
       "v43StunArchive": "1IK3kd3jnRCztb9nn8KZq_seNw187ELnP",
       "v43TauntArchive": "15FMJ1619S3gAjp_75Eb0vKZgVhpa9cif",
-      "v46RepairCandidateArchive": "1g2H9orOnymOIHHW2B7m3cM_r_zw1ygER"
+      "v46RepairCandidateArchive": "1g2H9orOnymOIHHW2B7m3cM_r_zw1ygER",
+      "v52FaceCandidateArchive": "1zd-_7J1Z2JW2BOg3hpgIBirI21RPDXz1",
+      "v52FaceTransferCandidateArchive": "1klByZX5fdXyvqz8Uz8r8zZ2M2SMa2JCo"
     },
     {
       "slot": 10,
@@ -356,7 +363,8 @@
       "koCandidateArchive": "1Sshc0KyrAiCfIkRU7l5o-eEVkHVK8Cgr",
       "reviveCandidateStatus": "V48_DERIVED_REVERSE_UNCOUNTED_HOLD",
       "reviveCandidateArchive": "1xkaWF3F6F5ddIXZDUmEHDesjgU8nW9L9",
-      "motionCandidateArchive": "1c39cTOACwwBHhd1za4gOp5uqypfbTOSo"
+      "motionCandidateArchive": "1c39cTOACwwBHhd1za4gOp5uqypfbTOSo",
+      "v52RunEyeCandidateArchive": "1zd-_7J1Z2JW2BOg3hpgIBirI21RPDXz1"
     },
     {
       "slot": 11,
@@ -389,7 +397,8 @@
       "koCandidateArchive": "1Sshc0KyrAiCfIkRU7l5o-eEVkHVK8Cgr",
       "reviveCandidateStatus": "V48_DERIVED_REVERSE_UNCOUNTED_HOLD",
       "reviveCandidateArchive": "17q5L1stT4tRaDGpdXcxz9eYsIP6u5YXS",
-      "motionCandidateArchive": "1c39cTOACwwBHhd1za4gOp5uqypfbTOSo"
+      "motionCandidateArchive": "1c39cTOACwwBHhd1za4gOp5uqypfbTOSo",
+      "v52RunEyeCandidateArchive": "1zd-_7J1Z2JW2BOg3hpgIBirI21RPDXz1"
     },
     {
       "slot": 12,
@@ -422,7 +431,8 @@
       "koCandidateArchive": "1Sshc0KyrAiCfIkRU7l5o-eEVkHVK8Cgr",
       "reviveCandidateStatus": "V48_DERIVED_REVERSE_UNCOUNTED_HOLD",
       "reviveCandidateArchive": "1MRGA4cY0G38GG6sYkMoQd3zBcdKup8wc",
-      "motionCandidateArchive": "1c39cTOACwwBHhd1za4gOp5uqypfbTOSo"
+      "motionCandidateArchive": "1c39cTOACwwBHhd1za4gOp5uqypfbTOSo",
+      "v52RunEyeCandidateArchive": "1zd-_7J1Z2JW2BOg3hpgIBirI21RPDXz1"
     },
     {
       "slot": 13,
@@ -5200,6 +5210,68 @@
     "terminalSubmit": "NOT_RUN",
     "botReview": "NOT_RUN_MODEL_CHANGED_SCOPE_REJECTED",
     "modelObserved": "antigravity/gemini-4-neon",
+    "pendingProviderJobs": 0
+  },
+  "latestV52": {
+    "status": "WATER_S2_TRUE_REVIVE_RAW_AND_NATIVE_FACE_REPAIR_CANDIDATES_ART_HOLD",
+    "newProviderUnits": 1,
+    "newBaselineSlots": 1,
+    "rawFrames": 9,
+    "reportedGenerations": 1,
+    "preflightIssue": 633,
+    "negativeIssue": 634,
+    "providerIssue": 635,
+    "jobId": "feba7875-bc22-43da-b4d2-8095796ee363",
+    "reviveRaw": {
+      "id": "1QMcEfrUygwZeLAmFNj7zT20-iOsiBxWz",
+      "sha256": "96348419945eba8a7568b247ad9076e25449b50d91abc1576e8606ae14caaeb4",
+      "bytes": 26392
+    },
+    "revivePack": {
+      "id": "1W2IoFSkS3Y2_3g28LRXRxzHe2YWueoND",
+      "sha256": "e107e8ee6ab1c3a11a87376c1e52ab2934987e6501ff0d4aaf4fee90c88b1824",
+      "bytes": 128537,
+      "joinChangedPixels": 0,
+      "returnChangedPixels": 60,
+      "returnUnionPixels": 692
+    },
+    "faceAndRunPack": {
+      "id": "1zd-_7J1Z2JW2BOg3hpgIBirI21RPDXz1",
+      "sha256": "2e123a93fc54d9e52f0d719278ec19916baeca8b6016421df6a5ca163fec921a",
+      "bytes": 366572,
+      "earthRun": [
+        2,
+        17,
+        19
+      ],
+      "fireIdentity": [
+        6,
+        7,
+        10
+      ],
+      "derivedClipCount": 3
+    },
+    "fireTransferHistorical": {
+      "id": "1eS3iTG2o9zv0yELEeVMkIZ2WDUGf9uoM",
+      "sha256": "441395d6cb509b3c6b5072d08209ab9fd9885fa758de07a2b6213fb895bbe68b",
+      "bytes": 679837,
+      "matched": 56,
+      "held": 25
+    },
+    "fireTransferCurrent": {
+      "id": "1klByZX5fdXyvqz8Uz8r8zZ2M2SMa2JCo",
+      "sha256": "01dcf96911505ecdf797c9e09dff4134c9e805017fe98826ab6c02f075b72cb0",
+      "bytes": 681451,
+      "matched": 66,
+      "held": 15,
+      "fullTransferCandidates": 6,
+      "partialAttackCandidates": 3,
+      "manualAnchors": 10,
+      "changedPixels": 484
+    },
+    "newIdentityCount": 0,
+    "botReview": "NOT_RUN_PRIOR_MODEL_SCOPE_BLOCK_UNCHANGED",
+    "godot": "NOT_RUN",
     "pendingProviderJobs": 0
   }
 }
