@@ -686,11 +686,12 @@
         "EXACT_APPROVED_SOURCE_SHA",
         "BOUNDED_SCOPE_PREFLIGHT"
       ],
-      "status": "V60_ACTUAL_PROVIDER_COMPLETE_ART_HOLD_NO_REPLAY",
+      "status": "V60_ACTUAL_PROVIDER_COMPLETE_BOT_REJECT_NO_REPLAY",
       "providerJobId": "99770ae4-ef46-46e9-afb3-27bc73c0a9ae",
       "rawArchive": "1JVursJottjcpYo0nN157TtmTvwVqyk39",
       "rawArchiveSHA256": "8ef51e8f9211044e6326a52f541aa00ac7c381cfbaf7b5df21205e0d14ddb9d4",
-      "issue": 689
+      "issue": 689,
+      "reviewIssue": 691
     },
     {
       "id": "V56_SHJ_FIRE_001_S1_KO",
@@ -977,6 +978,9 @@
     "artApproved": 0,
     "pack": "1YPhxhHcRJWVgl2FwNu_EOqDqBfCdHlFw",
     "remainingPlanned": 67,
-    "automaticDispatch": false
+    "automaticDispatch": false,
+    "reviewIssue": 691,
+    "newKeepCandidates": 4,
+    "newSemanticRejects": 1
   }
 }
