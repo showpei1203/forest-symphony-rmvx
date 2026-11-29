@@ -62,7 +62,7 @@
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
     "throughput": "Preserve 30–36 real-animation round target; parallel planning and batch reviewer packets, max 3 per bounded provider wave. Raw coverage, candidate and owner approval are distinct. Do not batch-repeat broken source identities; repair only affected candidates, no unattended paid dispatch.",
-    "next": "V55: recover exact #669 receipt; no replay #668 HTTP500, account failed requests; S1/S2 13/13 provisional raw each, art HOLD. Finish gait loop after qualification, S2 return-to-neutral and eye repairs. Deliberate morphology guide for S3/Mantis. Selected baseline 185 separate from 26 provisional distinct and 2 half alternatives.",
+    "next": "V55 final: #669 completed independent receipt, seven KEEP candidates, S1 WALK eye F05 HOLD; primary RUN disconnected fragment and S2 revive return HOLD retained. No replay #668/669. Complete gait via qualified different method and morphology guide, keep baseline 185 separate from 26 provisional.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
     "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types."
   },
@@ -5597,7 +5597,22 @@
     },
     "bot": {
       "issue": 669,
-      "status": "ISSUED_RECEIPT_PENDING"
+      "status": "ACTUAL_INDEPENDENT_RECEIPT_COMPLETE",
+      "model": "antigravity/gemini-3.8-flash",
+      "keep": 7,
+      "hold": 1,
+      "reject": 0,
+      "held": [
+        "S1_WALK_EYE"
+      ],
+      "rootCompleted": true,
+      "messageBound": true,
+      "oracleMatched": true,
+      "elapsedSeconds": 135,
+      "usage": "UNKNOWN",
+      "thread": "2de07445-8de9-49df-8a46-f242a59affe6",
+      "message": "b8472238-731f-4893-83cf-89af1b3e40eb",
+      "missed": "S2_RUN_F05_8_DISCONNECTED_PIXELS"
     },
     "godot": "NOT_RUN",
     "hostSkillInstall": "NOT_RUN"
