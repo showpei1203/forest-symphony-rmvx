@@ -1,3 +1,8 @@
+## 2026-11-29 | OWNER ART REJECT V67
+Owner explicitly rejects both LEOPARD and RAPTOR V67 families: art is excessively simplified and unattractive. All six V67 guides ART_NG_OWNER_REJECTED; do not condition PixelLab, animate, promote or cosmetically polish these rejected geometric designs. Preserve raw evidence only. Redesign from morphology and high-quality PMD-style visual benchmark; native pixel readability, rich silhouette/material detail, stage-appropriate moderate eyes, evolved anatomy and true SE 3/4 remain required. Concept and final native sprite separately checked. No additional generations or baseline promotion implied.
+
+---
+
 ## V67 | 2026-11-29 | two new Shanhai-inspired guide families
 - Six original native-coordinate morphology guides: leopard (one/three/five tails) and horned raptor, stages 1–3. Native 32/48/64, all binary alpha, single connected, edge clear. Private archive/preview exact SHA/CRC and owner-only readback. Primary visual: angular, side-biased, not PMD-quality; juvenile horn ambiguous and adult raptor anatomy/feather detail needs refinement. ART_HOLD, guide-only, no identity promotion. New families are provisional design choices.
 - Existing fixed provider scopes consumed, unknown or incompatible with current eye/pose rules. #695 remains open with no receipt; no blind replay. No compatible newly qualified paid scope, no actual provider jobs or fresh independent review. 0/60–72 actual animations, 190/1300 baseline, 19 provisional motions, zero complete owner-approved. No Godot, host installation or merge. Next source-conditioned static qualification and review, then parallel new identities and missing terminal actions. Private evidence in owner control tower.
