@@ -1,0 +1,218 @@
+{
+  "id": "inn_d58_par_retry_v2",
+  "canvas": [
+    1536,
+    1024
+  ],
+  "pilot_only": true,
+  "reference_style": "PILOT_ONLY_NO_INTERIOR_REFERENCE",
+  "conditioning_evidence": null,
+  "ground_sha256": "972995c0f6ec71050ca2ef0133f628c090d7d83507518a63ae32ee7379986075",
+  "ground_reviews": {
+    "chatgpt": {
+      "sha256": "972995c0f6ec71050ca2ef0133f628c090d7d83507518a63ae32ee7379986075",
+      "verdict": "KEEP",
+      "evidence": "D57 actual image inspection, 6-scene outdoor reference contact sheet reviewed; interior pilot only. Wood-only UL, compact stone pad, dark flat margin, no raised structures."
+    },
+    "bot": {
+      "sha256": "972995c0f6ec71050ca2ef0133f628c090d7d83507518a63ae32ee7379986075",
+      "verdict": "KEEP",
+      "evidence": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/637"
+    }
+  },
+  "pair_reviews": {},
+  "rejected_sha256": [
+    "30df9b3ca6da0830143a21b26e01b90b4ae402fd5e9ba1ed360fb8425cd7ddfa",
+    "5af7a3cfce25d567f8ec502bd98d06e101e37dcbc2654f33dbe467d53abd8afe",
+    "6cb489aebe4553a0d8d5a1fe28601f045c7e0013d9d1d75f0b36785439df2d55",
+    "6ed450e2cf5d3b198c1cdd3e0352323400ee9ae78521508f765cc109cdafb0d8",
+    "915846b26ba3f46f20746cff7f029cdeb7296011c708a9748d12e968f5b1394f",
+    "95a45f620d26fe074678970c8c159e4c71382cf0566ad3768194ee37518ddb28",
+    "d5f186f2d18d13eca2575567e9e34fb28d8bbb4e3a57fd86d0918edcb6a9b5b8",
+    "d9c61d37d5bef6cb06eb0150d709fd35071d16c74d72ef8d364827319e881568",
+    "fb4f16c8c0340a403afb50d99c40e30bce0a5cdbfa9846992437aba838e95634",
+    "5d52c45b712bcc85607a7b31dbb293c33287337446a7de3761071f07fa753631",
+    "30cf47cc9261162f478ef73dd24c0f9f3172beac6662d1f80d38456bee03af4a",
+    "e4d0fed098bbb2be6628366aa2f381b09925ebd1e22a40a071550f1f3ae86b0b",
+    "62a0f76633618eedd3abeaaf5d27107560be728097c0f8763f2fa94bbce3cc07",
+    "43ec47260bd940d5b085e04f2c181b347633ab0c72acef161e7268d08dba4214"
+  ],
+  "regions": {
+    "south_left": {
+      "xyxy": [
+        80,
+        920,
+        600,
+        1000
+      ],
+      "min": 0.95
+    },
+    "south_right": {
+      "xyxy": [
+        900,
+        920,
+        1450,
+        1000
+      ],
+      "min": 0.95
+    },
+    "door_core": {
+      "xyxy": [
+        680,
+        940,
+        800,
+        1024
+      ],
+      "max": 0
+    },
+    "central_corridor": {
+      "xyxy": [
+        690,
+        350,
+        840,
+        880
+      ],
+      "max": 0.01
+    },
+    "hearth_beyond_pad": {
+      "xyxy": [
+        1160,
+        320,
+        1460,
+        345
+      ],
+      "max": 0.01
+    }
+  },
+  "design": {
+    "room_footprint": [
+      32,
+      16,
+      1504,
+      1008
+    ],
+    "exterior": "flat dark non-walkable margin, no raised structures",
+    "reception_reserved": [
+      104,
+      100,
+      500,
+      356
+    ],
+    "no_rug_under_fixed_reception": [
+      74,
+      97,
+      367,
+      215
+    ],
+    "hearth_pad_target": [
+      1200,
+      155,
+      1472,
+      300
+    ],
+    "stone_exclusion_bookshelf": [
+      1020,
+      175,
+      1100,
+      280
+    ],
+    "central_rug": [
+      420,
+      350,
+      1058,
+      668
+    ],
+    "door_opening": [
+      665,
+      935,
+      811,
+      1024
+    ],
+    "floor_semantics": "only flat terrain, no wall posts or furniture",
+    "review": "check actual pixels and material boundaries manually; keep old D53 and D55 immutable. New Ground requires dual review before new whole PAR. Regions must be revalidated if layout changes.",
+    "actual_ground_anchor_notes": "Visual approximate dark outer margin 22px sides and top; stone x1200..1473 y160..300; central rug x420..1058 y292..668; bottom threshold x638..895 y934..1024. Keep south wall, door center, corridor, no stone under bookshelf; recheck actual PAR.",
+    "d58_notes": "New extra limits are provisional inn-specific design constraints, not universal art rules; purposeful furniture-on-rug in another scene requires a separate contract. Routes are image-space study mask, not Godot collision. Keep full rugs and circulation clear in this inn. Preserve old wall and hearth checks."
+  },
+  "extra_checks": {
+    "zero_alpha_fraction_range": [
+      0.3,
+      0.85
+    ],
+    "clear_regions": {
+      "central_rug_full": {
+        "xyxy": [
+          420,
+          292,
+          1058,
+          668
+        ],
+        "max": 0.01
+      },
+      "lower_left_rug": {
+        "xyxy": [
+          75,
+          754,
+          342,
+          886
+        ],
+        "max": 0.1
+      },
+      "lower_right_rug": {
+        "xyxy": [
+          1190,
+          754,
+          1458,
+          886
+        ],
+        "max": 0.1
+      }
+    },
+    "route_mask": [
+      [
+        65,
+        180,
+        1470,
+        900
+      ],
+      [
+        665,
+        890,
+        811,
+        1024
+      ]
+    ],
+    "route_points": {
+      "entry": [
+        740,
+        990
+      ],
+      "central": [
+        740,
+        500
+      ],
+      "reception_front": [
+        430,
+        390
+      ],
+      "hearth_front": [
+        1320,
+        355
+      ],
+      "left_table_front": [
+        360,
+        510
+      ],
+      "right_table_front": [
+        1130,
+        550
+      ]
+    },
+    "route_radii": [
+      8,
+      16,
+      24,
+      32
+    ],
+    "required_route_radius": 24
+  }
+}
