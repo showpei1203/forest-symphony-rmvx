@@ -7,6 +7,8 @@
 
 **Mandatory before every image generation or image edit.**
 
+**Monster T-B mandatory STYLE LOCK (owner 2026-11-29):** Before new monster art or motion production, read [STYLE LOCK V1](godot_port/docs/production/FS_TB_STYLE_LOCK_V1_20261129.md) and [Eye ART gate](godot_port/docs/production/FS_TB_EYE_ART_GATE_20261129.md). This is a hard visual gate, separate from engineering checks. V67 rejected geometric guides may not condition or animate; no production expansion from unqualified style references or rejected candidates. No schedule or provider outage exception.
+
 1. Read Google Drive shared `SHARED_GAME_ASSET_GENERATION_AUTHORITY`.
 2. Read Drive `Forest Symphony/00_Project_Authority/ASSET_GENERATION_PRECHECK_FS`.
 3. Apply the latest FS Style DNA / accepted benchmark / sealed visual authority.
