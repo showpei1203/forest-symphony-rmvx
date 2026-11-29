@@ -1,3 +1,9 @@
+## V66 | 2026-11-29 | stage-aware eye proportion candidates
+- Nine source-pinned forms inspected at native and enlarged size; seven revised (two prior WIND candidates retained). 124 changed RGB pixels across nine vs original, exact alpha and dimensions, originals and previous retained. FUZHU S3 less juvenile, LINGYU eye vs ornament still ambiguous, WIND S3 detail limited. All ART_HOLD, independent review NOT_RUN. Private Drive three objects exact SHA/CRC and owner-only readback.
+- 117 unique offline motion draft specs for 9 forms x 13 actions with stage and expression guidance, species-specific motion, exact source pins and KO/REVIVE, CHARGE/RELEASE dependencies; 9 assertions passed. All HOLD_STATIC_ART_REVIEW, no dispatch or qualified endpoints. Actual provider 0/60–72; no replay old large-eye or forced-open prompts. 190/1300 baseline, 19 provisional trials unchanged, zero complete owner-approved. No Godot, host install or merge. Private evidence in owner control tower.
+
+---
+
 ## 2026-11-29 | Owner eye-proportion refinement (after V65)
 - Q-style eyes must remain moderate and species-appropriate; S1 can be more rounded/expressive, S2 intermediate, S3 mature and proportionate with reduced juvenile chibi impression where appropriate. PMD evolutionary families remain the style reference. No fixed universal ratio, no mandatory tiny or angry adult eyes; preserve readability and stage identity.
 - Active eye ART gate and canonical fs-monster-evolution Skill source updated and exact readback verified. Re-review provisional forms at native size side by side before motion expansion. Hold prior oversized or forced-open-eye prompts for revision. This is a design rule update only; no new generation, image editing, independent art review, host install, Godot or approval. V65 counts and receipts unchanged.
