@@ -1,3 +1,8 @@
+## 2026-11-29 | Cross-family STYLE_LOCK gate after owner V67 rejection
+Root cause: changed production method to crude programmatic geometry when no qualified new PixelLab scope existed; technical checks did not establish art quality. No V67 conditioning. Canonical monster-evolution Skill now requires frozen actual high-quality FS/PMD visual comparison references with provenance, native and nearest-neighbor cross-family contact sheet, consistent SE 3/4, contour, lighting, material clusters, detail density and maturity; new model/tool changes require limited style qualification before animation expansion. Do not assume historical candidates approved. Independent visual review and owner gate separate. Procedural art cannot substitute for production-quality character art. Source policy update only; benchmark assembly, new generation, review, installation and operational qualification NOT_RUN. Counts unchanged.
+
+---
+
 ## 2026-11-29 | OWNER ART REJECT V67
 Owner explicitly rejects both LEOPARD and RAPTOR V67 families: art is excessively simplified and unattractive. All six V67 guides ART_NG_OWNER_REJECTED; do not condition PixelLab, animate, promote or cosmetically polish these rejected geometric designs. Preserve raw evidence only. Redesign from morphology and high-quality PMD-style visual benchmark; native pixel readability, rich silhouette/material detail, stage-appropriate moderate eyes, evolved anatomy and true SE 3/4 remain required. Concept and final native sprite separately checked. No additional generations or baseline promotion implied.
 
