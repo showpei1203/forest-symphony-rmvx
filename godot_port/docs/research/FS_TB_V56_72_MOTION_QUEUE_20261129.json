@@ -55,7 +55,11 @@
         "EXACT_APPROVED_SOURCE_SHA",
         "BOUNDED_SCOPE_PREFLIGHT"
       ],
-      "status": "BLOCKED_GUIDE_ONLY"
+      "status": "V63_ACTUAL_PROVIDER_COMPLETE_EYE_NG_NO_REPLAY",
+      "providerJobId": "fd13e5da-2ee1-4075-905a-77007a32f8ad",
+      "rawArchive": "1aD187-QYKKERgaa_Ol668zeuXMyY2dCH",
+      "rawArchiveSHA256": "e14851d6630e001dabbaf59af581388249fe98ed7e81b8554917e79fb9c39de8",
+      "eye": "EYE_NG"
     },
     {
       "id": "V56_FUZHU_S1_ATTACK",
@@ -81,7 +85,11 @@
         "EXACT_APPROVED_SOURCE_SHA",
         "BOUNDED_SCOPE_PREFLIGHT"
       ],
-      "status": "BLOCKED_GUIDE_ONLY"
+      "status": "V63_ACTUAL_PROVIDER_COMPLETE_EYE_NG_NO_REPLAY",
+      "providerJobId": "e951474b-ac21-48d7-9fe9-cee902ba0458",
+      "rawArchive": "1qx_yXXr5a5m-NiLqRtq978m_GNRa_F5y",
+      "rawArchiveSHA256": "dad51bf9fb3db6773c93ccf3ba0406fa6412e1fbaa579188d10573c459548740",
+      "eye": "EYE_NG"
     },
     {
       "id": "V56_FUZHU_S1_GUARD",
@@ -94,7 +102,11 @@
         "EXACT_APPROVED_SOURCE_SHA",
         "BOUNDED_SCOPE_PREFLIGHT"
       ],
-      "status": "BLOCKED_GUIDE_ONLY"
+      "status": "V63_ACTUAL_PROVIDER_COMPLETE_EYE_NG_NO_REPLAY",
+      "providerJobId": "5b3973b0-3ef0-490b-bb7e-f4a91b01879f",
+      "rawArchive": "1iqB-KpJ2LOhh9ZrUDH8c6CIX8Fo7lpab",
+      "rawArchiveSHA256": "651bd5a79ce5906cc80392cee5db3dba7a6dd4453bbe60c7c735f2a3c4239067",
+      "eye": "EYE_NG"
     },
     {
       "id": "V56_FUZHU_S1_SKILL",
@@ -107,7 +119,7 @@
         "EXACT_APPROVED_SOURCE_SHA",
         "BOUNDED_SCOPE_PREFLIGHT"
       ],
-      "status": "BLOCKED_GUIDE_ONLY"
+      "status": "BLOCKED_OWNER_EYE_GATE_SOURCE_REPAIR"
     },
     {
       "id": "V56_FUZHU_S1_STUN",
@@ -120,7 +132,7 @@
         "EXACT_APPROVED_SOURCE_SHA",
         "BOUNDED_SCOPE_PREFLIGHT"
       ],
-      "status": "BLOCKED_GUIDE_ONLY"
+      "status": "BLOCKED_OWNER_EYE_GATE_SOURCE_REPAIR"
     },
     {
       "id": "V56_FUZHU_S2_IDLE",
@@ -367,7 +379,11 @@
         "EXACT_APPROVED_SOURCE_SHA",
         "BOUNDED_SCOPE_PREFLIGHT"
       ],
-      "status": "BLOCKED_GUIDE_ONLY"
+      "status": "V63_ACTUAL_PROVIDER_COMPLETE_EYE_NG_NO_REPLAY",
+      "providerJobId": "25cc19a2-6167-493e-b578-486c9406990d",
+      "rawArchive": "12MJgzHJn7L6gyJFNMAVw9Jk1diWG-Ju6",
+      "rawArchiveSHA256": "a8404a6b41070148856a0a2c09d8db629e9181045499d3090fbcbe8bb5b5c6ff",
+      "eye": "EYE_NG"
     },
     {
       "id": "V56_LINGYU_S1_ATTACK",
@@ -393,7 +409,11 @@
         "EXACT_APPROVED_SOURCE_SHA",
         "BOUNDED_SCOPE_PREFLIGHT"
       ],
-      "status": "BLOCKED_GUIDE_ONLY"
+      "status": "V63_ACTUAL_PROVIDER_COMPLETE_EYE_NG_NO_REPLAY",
+      "providerJobId": "a6426d73-834c-45d3-9f5c-69b90452b011",
+      "rawArchive": "1wGfo9EocZmoxGUlJtvTO2jGcW-BEIxO4",
+      "rawArchiveSHA256": "c1ff7c8981685f5e836ff44ffb23be1a4888a3801eb3e718152e5fef2a6c3be8",
+      "eye": "EYE_NG"
     },
     {
       "id": "V56_LINGYU_S1_GUARD",
@@ -406,7 +426,11 @@
         "EXACT_APPROVED_SOURCE_SHA",
         "BOUNDED_SCOPE_PREFLIGHT"
       ],
-      "status": "BLOCKED_GUIDE_ONLY"
+      "status": "V63_ACTUAL_PROVIDER_COMPLETE_EYE_NG_NO_REPLAY",
+      "providerJobId": "ffb22b88-3e9e-4de5-b2ae-99519846374f",
+      "rawArchive": "1WwLFLX2-qrZPU29nYXUHQCoKdn2HqPWN",
+      "rawArchiveSHA256": "f9318d823c8ef4ab24b489de2d65063ceedc54332af7c1d5fbd81bf171ed8a53",
+      "eye": "EYE_NG"
     },
     {
       "id": "V56_LINGYU_S1_SKILL",
@@ -419,7 +443,11 @@
         "EXACT_APPROVED_SOURCE_SHA",
         "BOUNDED_SCOPE_PREFLIGHT"
       ],
-      "status": "BLOCKED_GUIDE_ONLY"
+      "status": "V63_ACTUAL_PROVIDER_COMPLETE_EYE_NG_NO_REPLAY",
+      "providerJobId": "377dd033-e406-4a83-b26c-6f54d6830fc2",
+      "rawArchive": "1FtxRJv4JDk50y5s40hB5z2cTORvAlw76",
+      "rawArchiveSHA256": "ff72bf1d2454ba43851c8677c31772c4cc72ef3328a8d9e4da1fc54bfa258a71",
+      "eye": "EYE_NG"
     },
     {
       "id": "V56_LINGYU_S1_STUN",
@@ -432,7 +460,11 @@
         "EXACT_APPROVED_SOURCE_SHA",
         "BOUNDED_SCOPE_PREFLIGHT"
       ],
-      "status": "BLOCKED_GUIDE_ONLY"
+      "status": "V63_ACTUAL_PROVIDER_COMPLETE_EYE_NG_NO_REPLAY",
+      "providerJobId": "090477ae-29b2-48ae-a5c2-a62046be24ec",
+      "rawArchive": "1vZYJD6HHyV68OIEWktoGBgtFrjZxFza4",
+      "rawArchiveSHA256": "08cc6d0a45700fcf745a5fe873bba2b39b74f8fcdb113dba728377acd76febbf",
+      "eye": "EYE_NG"
     },
     {
       "id": "V56_LINGYU_S2_IDLE",
@@ -982,5 +1014,20 @@
     "reviewIssue": 691,
     "newKeepCandidates": 4,
     "newSemanticRejects": 1
+  },
+  "v63": {
+    "actualProviderJobs": 11,
+    "matchedOriginalQueueSlots": 8,
+    "eyeNG": 11,
+    "pack": "1wn8EB6TCyjyvWJKhknz5iqgc4mwmFeB5",
+    "eyePack": "1hDmIkFaJ6yMtvsegYkxBjm8aP3B9oecQ",
+    "deferred": [
+      "FUZHU_S1_SKILL",
+      "FUZHU_S1_STUN",
+      "FUZHU_S1_TAUNT",
+      "FUZHU_S1_CHARGE",
+      "FUZHU_S1_RELEASE"
+    ],
+    "automaticDispatch": false
   }
 }
