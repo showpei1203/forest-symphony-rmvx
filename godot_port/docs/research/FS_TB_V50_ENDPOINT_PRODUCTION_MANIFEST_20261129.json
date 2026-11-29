@@ -1,0 +1,442 @@
+{
+  "version": 50,
+  "maxUnits": 21,
+  "newSlots": 19,
+  "repairUnits": 2,
+  "status": "CANDIDATE_TRIAL_ONLY",
+  "notes": "Source keys visually inspected. Water S2/S3 KO guide independent manual observations positive but owner pending. S1 KO rejected. Earth revive starts exact existing actual KO F08 not reverse. Water S2 seven-pixel clean key review supported; no duplicate old conditioning. Wind ready poses are provisional, not repair of RUN. Moon pair uses exact real F02. No owner art promotion.",
+  "specs": [
+    {
+      "key": "EARTH_S1_REVIVE",
+      "scope": "earth_revive",
+      "source": [
+        "FS_V48_EARTH_KO_REVIVE_CANDIDATES.zip",
+        "1ee73038c559ac7403736c81b151adaad61b627e84a0e188a07e5a7575d411ac",
+        "S1/ko/F08.png",
+        "19c05e37700c48267409ab550a2d73f2dd1da6d52aaa305a154f3b4588a49d8e",
+        [
+          32,
+          32
+        ],
+        "S1/source.png",
+        "cb36815bcf71b6a23887068844cab4762d025a9644ee0f4d95311cd6164939bc"
+      ],
+      "endArchive": null,
+      "seed": 2026115001,
+      "prompt": "Same exact creature. From exact collapsed pose slowly open eye, plant four existing legs, push the rigid shell upward with visible effort, raise head and settle into exact living stance. No jump or shell deformation. Keep feet grounded. Not reverse playback; deliberate recovery. Native 32x32 canvas, original colors and facing, no new anatomy or particles, transparent background. Body only, no added objects or effects.",
+      "kind": "NEW_RAW_SLOT_CANDIDATE"
+    },
+    {
+      "key": "EARTH_S2_REVIVE",
+      "scope": "earth_revive",
+      "source": [
+        "FS_V48_EARTH_KO_REVIVE_CANDIDATES.zip",
+        "1ee73038c559ac7403736c81b151adaad61b627e84a0e188a07e5a7575d411ac",
+        "S2/ko/F08.png",
+        "262d1aa773f572c334f45017b3177e3bb2f95b2e02414d52176a99bc02527abe",
+        [
+          48,
+          48
+        ],
+        "S2/source.png",
+        "20940b5ead18c7eafd937b9bc6c0b6a1e0b6331b5b6a8a74fdecbd43e5573254"
+      ],
+      "endArchive": null,
+      "seed": 2026115002,
+      "prompt": "Same exact creature. From exact collapsed pose slowly open eye, plant four existing legs, push the rigid shell upward with visible effort, raise head and settle into exact living stance. No jump or shell deformation. Keep feet grounded. Not reverse playback; deliberate recovery. Native 48x48 canvas, original colors and facing, no new anatomy or particles, transparent background. Body only, no added objects or effects.",
+      "kind": "NEW_RAW_SLOT_CANDIDATE"
+    },
+    {
+      "key": "EARTH_S3_REVIVE",
+      "scope": "earth_revive",
+      "source": [
+        "FS_V48_EARTH_KO_REVIVE_CANDIDATES.zip",
+        "1ee73038c559ac7403736c81b151adaad61b627e84a0e188a07e5a7575d411ac",
+        "S3/ko/F08.png",
+        "31aceefeb7dde220475799b492c3257119b60cc681db05fde33d1650a2e8dc7c",
+        [
+          64,
+          64
+        ],
+        "S3/source.png",
+        "179b895046ab8b9ec4706df8ad4470375d5e2fc39968329d80e48bde77134754"
+      ],
+      "endArchive": null,
+      "seed": 2026115003,
+      "prompt": "Same exact creature. From exact collapsed pose slowly open eye, plant four existing legs, push the rigid shell upward with visible effort, raise head and settle into exact living stance. No jump or shell deformation. Keep feet grounded. Not reverse playback; deliberate recovery. Native 64x64 canvas, original colors and facing, no new anatomy or particles, transparent background. Body only, no added objects or effects.",
+      "kind": "NEW_RAW_SLOT_CANDIDATE"
+    },
+    {
+      "key": "EARTH_S1_CHARGE",
+      "scope": "earth_charge",
+      "source": [
+        "FS_EARTH_E3_COMPLETE_ASSET_PACK.zip",
+        "4d447ba85a3efaf73b4dff23a4059add786a0e422d2fbb6278b77cc26bb5d7be",
+        "S1/identity.png",
+        "cb36815bcf71b6a23887068844cab4762d025a9644ee0f4d95311cd6164939bc",
+        [
+          32,
+          32
+        ],
+        "S1/attack/F03.png",
+        "53d0b8472232e402638b430bb4e40b2242d644407dee5cc0d7fcc878d288b777"
+      ],
+      "endArchive": null,
+      "seed": 2026115004,
+      "prompt": "Same exact creature. Plant four feet, lower chin and coil neck into ready pose, load weight through legs, hold. Keep stone shell rigid; no attack, slide or roll. Native 32x32 canvas, original colors and facing, no new anatomy or particles, transparent background. Body only, no added objects or effects.",
+      "kind": "NEW_RAW_SLOT_CANDIDATE"
+    },
+    {
+      "key": "EARTH_S2_CHARGE",
+      "scope": "earth_charge",
+      "source": [
+        "FS_EARTH_E3_COMPLETE_ASSET_PACK.zip",
+        "4d447ba85a3efaf73b4dff23a4059add786a0e422d2fbb6278b77cc26bb5d7be",
+        "S2/identity.png",
+        "20940b5ead18c7eafd937b9bc6c0b6a1e0b6331b5b6a8a74fdecbd43e5573254",
+        [
+          48,
+          48
+        ],
+        "S2/attack/F03.png",
+        "9347c5efe4a655ae391d4738d6fc31e063e31ad9db3a88b8d4c4f1c751ed9a11"
+      ],
+      "endArchive": null,
+      "seed": 2026115005,
+      "prompt": "Same exact creature. Plant four feet, lower chin and coil neck into ready pose, load weight through legs, hold. Keep stone shell rigid; no attack, slide or roll. Native 48x48 canvas, original colors and facing, no new anatomy or particles, transparent background. Body only, no added objects or effects.",
+      "kind": "NEW_RAW_SLOT_CANDIDATE"
+    },
+    {
+      "key": "EARTH_S3_CHARGE",
+      "scope": "earth_charge",
+      "source": [
+        "FS_EARTH_E3_COMPLETE_ASSET_PACK.zip",
+        "4d447ba85a3efaf73b4dff23a4059add786a0e422d2fbb6278b77cc26bb5d7be",
+        "S3/identity.png",
+        "179b895046ab8b9ec4706df8ad4470375d5e2fc39968329d80e48bde77134754",
+        [
+          64,
+          64
+        ],
+        "S3/attack/F04.png",
+        "103328260a2b1e257e1e83ab1d77ac747d8903332d5b70969e926471bcd556b3"
+      ],
+      "endArchive": null,
+      "seed": 2026115006,
+      "prompt": "Same exact creature. Plant four feet, lower chin and coil neck into ready pose, load weight through legs, hold. Keep stone shell rigid; no attack, slide or roll. Native 64x64 canvas, original colors and facing, no new anatomy or particles, transparent background. Body only, no added objects or effects.",
+      "kind": "NEW_RAW_SLOT_CANDIDATE"
+    },
+    {
+      "key": "EARTH_S1_RELEASE",
+      "scope": "earth_release",
+      "source": [
+        "FS_EARTH_E3_COMPLETE_ASSET_PACK.zip",
+        "4d447ba85a3efaf73b4dff23a4059add786a0e422d2fbb6278b77cc26bb5d7be",
+        "S1/attack/F03.png",
+        "53d0b8472232e402638b430bb4e40b2242d644407dee5cc0d7fcc878d288b777",
+        [
+          32,
+          32
+        ],
+        "S1/identity.png",
+        "cb36815bcf71b6a23887068844cab4762d025a9644ee0f4d95311cd6164939bc"
+      ],
+      "endArchive": null,
+      "seed": 2026115007,
+      "prompt": "Same exact creature. From braced posture make one decisive short head thrust, then withdraw and regain exact neutral, four feet stay close to support, keep shell rigid. Native 32x32 canvas, original colors and facing, no new anatomy or particles, transparent background. Body only, no added objects or effects.",
+      "kind": "NEW_RAW_SLOT_CANDIDATE"
+    },
+    {
+      "key": "EARTH_S2_RELEASE",
+      "scope": "earth_release",
+      "source": [
+        "FS_EARTH_E3_COMPLETE_ASSET_PACK.zip",
+        "4d447ba85a3efaf73b4dff23a4059add786a0e422d2fbb6278b77cc26bb5d7be",
+        "S2/attack/F03.png",
+        "9347c5efe4a655ae391d4738d6fc31e063e31ad9db3a88b8d4c4f1c751ed9a11",
+        [
+          48,
+          48
+        ],
+        "S2/identity.png",
+        "20940b5ead18c7eafd937b9bc6c0b6a1e0b6331b5b6a8a74fdecbd43e5573254"
+      ],
+      "endArchive": null,
+      "seed": 2026115008,
+      "prompt": "Same exact creature. From braced posture make one decisive short head thrust, then withdraw and regain exact neutral, four feet stay close to support, keep shell rigid. Native 48x48 canvas, original colors and facing, no new anatomy or particles, transparent background. Body only, no added objects or effects.",
+      "kind": "NEW_RAW_SLOT_CANDIDATE"
+    },
+    {
+      "key": "EARTH_S3_RELEASE",
+      "scope": "earth_release",
+      "source": [
+        "FS_EARTH_E3_COMPLETE_ASSET_PACK.zip",
+        "4d447ba85a3efaf73b4dff23a4059add786a0e422d2fbb6278b77cc26bb5d7be",
+        "S3/attack/F04.png",
+        "103328260a2b1e257e1e83ab1d77ac747d8903332d5b70969e926471bcd556b3",
+        [
+          64,
+          64
+        ],
+        "S3/identity.png",
+        "179b895046ab8b9ec4706df8ad4470375d5e2fc39968329d80e48bde77134754"
+      ],
+      "endArchive": null,
+      "seed": 2026115009,
+      "prompt": "Same exact creature. From braced posture make one decisive short head thrust, then withdraw and regain exact neutral, four feet stay close to support, keep shell rigid. Native 64x64 canvas, original colors and facing, no new anatomy or particles, transparent background. Body only, no added objects or effects.",
+      "kind": "NEW_RAW_SLOT_CANDIDATE"
+    },
+    {
+      "key": "WIND_S1_CHARGE",
+      "scope": "wind_charge",
+      "source": [
+        "FS_WIND_A3_COMPLETE_ASSET_PACK.zip",
+        "8cd97e046d3acaa21e29c25aefc06a906e0748d7be3b4725f881a9ce403bf26c",
+        "S1/identity.png",
+        "345cab928834f7d3bdd26e7ca6560150ca64853a73640ebc534ef0cc918b2b7b",
+        [
+          32,
+          32
+        ],
+        "S1/attack/F01.png",
+        "5067c5c24641323bab3714a165ad96f98b3a326711e3b6dff4d536b9299c063b"
+      ],
+      "endArchive": null,
+      "seed": 2026115010,
+      "prompt": "Same exact creature. Draw existing wings backward into supplied poised key, coil tail and hold tension, no strike, no rolling or whole-image translation. Preserve both membrane attachments and eye. Native 32x32 canvas, original colors and facing, no new anatomy or particles, transparent background. Body only, no added objects or effects.",
+      "kind": "NEW_RAW_SLOT_CANDIDATE"
+    },
+    {
+      "key": "WIND_S2_CHARGE",
+      "scope": "wind_charge",
+      "source": [
+        "FS_WIND_A3_COMPLETE_ASSET_PACK.zip",
+        "8cd97e046d3acaa21e29c25aefc06a906e0748d7be3b4725f881a9ce403bf26c",
+        "S2/identity.png",
+        "5198adb72707e7a8dc6e35a18948566fa0b2d34a5aceb05f47afbb722229da3d",
+        [
+          48,
+          48
+        ],
+        "S2/attack/F01.png",
+        "71bcc5e7e6676a6a4db64827db82f92687f1a4c2895cf4cbcc0c7a3c3b576f07"
+      ],
+      "endArchive": null,
+      "seed": 2026115011,
+      "prompt": "Same exact creature. Draw existing wings backward into supplied poised key, coil tail and hold tension, no strike, no rolling or whole-image translation. Preserve both membrane attachments and eye. Native 48x48 canvas, original colors and facing, no new anatomy or particles, transparent background. Body only, no added objects or effects.",
+      "kind": "NEW_RAW_SLOT_CANDIDATE"
+    },
+    {
+      "key": "WIND_S3_CHARGE",
+      "scope": "wind_charge",
+      "source": [
+        "FS_WIND_A3_COMPLETE_ASSET_PACK.zip",
+        "8cd97e046d3acaa21e29c25aefc06a906e0748d7be3b4725f881a9ce403bf26c",
+        "S3/identity.png",
+        "f57048e646adf744f5f7ed4e9797d119ed3b35ef32b7b0afead19bbac8d00a87",
+        [
+          64,
+          64
+        ],
+        "S3/attack/F01.png",
+        "0ca258e429c24eea7b38f81b5a5caf68f4a90f0cb0b3a3f2574ac0515d6e49a5"
+      ],
+      "endArchive": null,
+      "seed": 2026115012,
+      "prompt": "Same exact creature. Draw existing wings backward into supplied poised key, coil tail and hold tension, no strike, no rolling or whole-image translation. Preserve both membrane attachments and eye. Native 64x64 canvas, original colors and facing, no new anatomy or particles, transparent background. Body only, no added objects or effects.",
+      "kind": "NEW_RAW_SLOT_CANDIDATE"
+    },
+    {
+      "key": "WIND_S1_RELEASE",
+      "scope": "wind_release",
+      "source": [
+        "FS_WIND_A3_COMPLETE_ASSET_PACK.zip",
+        "8cd97e046d3acaa21e29c25aefc06a906e0748d7be3b4725f881a9ce403bf26c",
+        "S1/attack/F01.png",
+        "5067c5c24641323bab3714a165ad96f98b3a326711e3b6dff4d536b9299c063b",
+        [
+          32,
+          32
+        ],
+        "S1/identity.png",
+        "345cab928834f7d3bdd26e7ca6560150ca64853a73640ebc534ef0cc918b2b7b"
+      ],
+      "endArchive": null,
+      "seed": 2026115013,
+      "prompt": "Same exact creature. From exact wing-ready pose execute one decisive broad power stroke, extend head slightly and settle back into exact original raised-wing posture. Preserve two intact articulated wing membranes, feet and tail, no extra limb. Native 32x32 canvas, original colors and facing, no new anatomy or particles, transparent background. Body only, no added objects or effects.",
+      "kind": "NEW_RAW_SLOT_CANDIDATE"
+    },
+    {
+      "key": "WIND_S2_RELEASE",
+      "scope": "wind_release",
+      "source": [
+        "FS_WIND_A3_COMPLETE_ASSET_PACK.zip",
+        "8cd97e046d3acaa21e29c25aefc06a906e0748d7be3b4725f881a9ce403bf26c",
+        "S2/attack/F01.png",
+        "71bcc5e7e6676a6a4db64827db82f92687f1a4c2895cf4cbcc0c7a3c3b576f07",
+        [
+          48,
+          48
+        ],
+        "S2/identity.png",
+        "5198adb72707e7a8dc6e35a18948566fa0b2d34a5aceb05f47afbb722229da3d"
+      ],
+      "endArchive": null,
+      "seed": 2026115014,
+      "prompt": "Same exact creature. From exact wing-ready pose execute one decisive broad power stroke, extend head slightly and settle back into exact original raised-wing posture. Preserve two intact articulated wing membranes, feet and tail, no extra limb. Native 48x48 canvas, original colors and facing, no new anatomy or particles, transparent background. Body only, no added objects or effects.",
+      "kind": "NEW_RAW_SLOT_CANDIDATE"
+    },
+    {
+      "key": "WIND_S3_RELEASE",
+      "scope": "wind_release",
+      "source": [
+        "FS_WIND_A3_COMPLETE_ASSET_PACK.zip",
+        "8cd97e046d3acaa21e29c25aefc06a906e0748d7be3b4725f881a9ce403bf26c",
+        "S3/attack/F01.png",
+        "0ca258e429c24eea7b38f81b5a5caf68f4a90f0cb0b3a3f2574ac0515d6e49a5",
+        [
+          64,
+          64
+        ],
+        "S3/identity.png",
+        "f57048e646adf744f5f7ed4e9797d119ed3b35ef32b7b0afead19bbac8d00a87"
+      ],
+      "endArchive": null,
+      "seed": 2026115015,
+      "prompt": "Same exact creature. From exact wing-ready pose execute one decisive broad power stroke, extend head slightly and settle back into exact original raised-wing posture. Preserve two intact articulated wing membranes, feet and tail, no extra limb. Native 64x64 canvas, original colors and facing, no new anatomy or particles, transparent background. Body only, no added objects or effects.",
+      "kind": "NEW_RAW_SLOT_CANDIDATE"
+    },
+    {
+      "key": "WATER_S2_KO",
+      "scope": "water_ko",
+      "source": [
+        "FS_WATER_W9_REVIEWED_ASSET_PACK.zip",
+        "2ef1046854133cb0a01986375f64b0592f7f67d0a91923a4fe1babc2dc6947ed",
+        "S2/identity.png",
+        "de59595a68e73b217cbbcd830e00a9cf9d9209deb61fc0c6f0154a8cb122d0f0",
+        [
+          64,
+          64
+        ],
+        "S2/terminal_candidate.png",
+        "c65844cd07e6ba3ab2cee16ebd7972e6b72a36df0b818da4f3963906f004844f"
+      ],
+      "endArchive": [
+        "FS_V49_WATER_KO_GUIDE_CANDIDATES.zip",
+        "21acaf4cb60b8c45c22a160289919cd879e707cf3338f8dc3606ff6287fcfc99"
+      ],
+      "seed": 2026115016,
+      "prompt": "Same exact creature. One terminal exhaustion collapse toward supplied grounded pose; all four legs buckle, body and neck lower, eyes close at the end; horns, fins, long tail remain intact. No rear up, roll, bounce or rise. End at rest. Candidate guide only. Native 64x64 canvas, original colors and facing, no new anatomy or particles, transparent background. Body only, no added objects or effects.",
+      "kind": "NEW_RAW_SLOT_CANDIDATE"
+    },
+    {
+      "key": "WATER_S3_KO",
+      "scope": "water_ko",
+      "source": [
+        "FS_WATER_W9_REVIEWED_ASSET_PACK.zip",
+        "2ef1046854133cb0a01986375f64b0592f7f67d0a91923a4fe1babc2dc6947ed",
+        "S3/identity.png",
+        "96b99a49bd8f27d727d7dcdc2c5651117b06338d24d822b6c64256f4d00e7760",
+        [
+          48,
+          48
+        ],
+        "S3/terminal_candidate.png",
+        "26b3244f8124b2015c5023c9e7842877d93bec7c99d6c5ada01ea025bc10e489"
+      ],
+      "endArchive": [
+        "FS_V49_WATER_KO_GUIDE_CANDIDATES.zip",
+        "21acaf4cb60b8c45c22a160289919cd879e707cf3338f8dc3606ff6287fcfc99"
+      ],
+      "seed": 2026115017,
+      "prompt": "Same exact creature. One terminal exhaustion collapse toward supplied grounded pose; all four legs buckle, body and neck lower, eyes close at the end; horns, fins, long tail remain intact. No rear up, roll, bounce or rise. End at rest. Candidate guide only. Native 48x48 canvas, original colors and facing, no new anatomy or particles, transparent background. Body only, no added objects or effects.",
+      "kind": "NEW_RAW_SLOT_CANDIDATE"
+    },
+    {
+      "key": "WATER_S2_CHARGE",
+      "scope": "water_repair",
+      "source": [
+        "FS_WATER_W9_REVIEWED_ASSET_PACK.zip",
+        "2ef1046854133cb0a01986375f64b0592f7f67d0a91923a4fe1babc2dc6947ed",
+        "S2/identity.png",
+        "de59595a68e73b217cbbcd830e00a9cf9d9209deb61fc0c6f0154a8cb122d0f0",
+        [
+          64,
+          64
+        ],
+        "ready_candidate.png",
+        "7261ca3a72a95f735cc55466329acf36edf2e9f390bb818a52923cae595a53b4"
+      ],
+      "endArchive": [
+        "FS_V49_WATER_S2_READY_KEY_FX_REPAIR.zip",
+        "213425d6455f615215d65a9dba0dd77b8a7ffb8506ffce4d038bd4f289893016"
+      ],
+      "seed": 2026115018,
+      "prompt": "Same exact creature. All four paws braced, slowly coil neck and compress body to exact cleaned loaded pose. Closed mouth, unchanged jaw and muzzle, no bright slash or cyan glow. Hold loaded posture. Native 64x64 canvas, original colors and facing, no new anatomy or particles, transparent background. Body only, no added objects or effects.",
+      "kind": "REPAIR_NOT_NEW_SLOT"
+    },
+    {
+      "key": "WATER_S2_RELEASE",
+      "scope": "water_repair",
+      "source": [
+        "FS_V49_WATER_S2_READY_KEY_FX_REPAIR.zip",
+        "213425d6455f615215d65a9dba0dd77b8a7ffb8506ffce4d038bd4f289893016",
+        "ready_candidate.png",
+        "7261ca3a72a95f735cc55466329acf36edf2e9f390bb818a52923cae595a53b4",
+        [
+          64,
+          64
+        ],
+        "S2/identity.png",
+        "de59595a68e73b217cbbcd830e00a9cf9d9209deb61fc0c6f0154a8cb122d0f0"
+      ],
+      "endArchive": [
+        "FS_WATER_W9_REVIEWED_ASSET_PACK.zip",
+        "2ef1046854133cb0a01986375f64b0592f7f67d0a91923a4fe1babc2dc6947ed"
+      ],
+      "seed": 2026115019,
+      "prompt": "Same exact creature. From exact cleaned loaded pose one muscular short neck extension with four paws braced, return to exact neutral. Closed mouth, keep muzzle outline, no bite, no white or cyan streaks. Native 64x64 canvas, original colors and facing, no new anatomy or particles, transparent background. Body only, no added objects or effects.",
+      "kind": "REPAIR_NOT_NEW_SLOT"
+    },
+    {
+      "key": "MOON_S1_CHARGE",
+      "scope": "moon_pair",
+      "source": [
+        "FS_TB_SHJ_V49_REPAIR_20261129_MOON_S1_ATTACK.zip",
+        "e243e597244322f32cd7a8ad5d5b77ba4a6f941633128bba188a42e6a7a57f54",
+        "source.png",
+        "91e33ac9c8f8d33b86faaf841a46add2777f7b20a1644f390ed328a58e3014a1",
+        [
+          32,
+          32
+        ],
+        "raw/F02.png",
+        "b8ed0249e9652db50b73a1a588ffce3f5fa09857010abf5b278569b7985b2a99"
+      ],
+      "endArchive": null,
+      "seed": 2026115020,
+      "prompt": "Same exact creature. Fox draws hind legs inward and lowers chest into exact pre-pounce crouch, eyes steady, ears and white tail tip stable, hold. No pounce yet. Native 32x32 canvas, original colors and facing, no new anatomy or particles, transparent background. Body only, no added objects or effects.",
+      "kind": "NEW_RAW_SLOT_CANDIDATE"
+    },
+    {
+      "key": "MOON_S1_RELEASE",
+      "scope": "moon_pair",
+      "source": [
+        "FS_TB_SHJ_V49_REPAIR_20261129_MOON_S1_ATTACK.zip",
+        "e243e597244322f32cd7a8ad5d5b77ba4a6f941633128bba188a42e6a7a57f54",
+        "raw/F02.png",
+        "b8ed0249e9652db50b73a1a588ffce3f5fa09857010abf5b278569b7985b2a99",
+        [
+          32,
+          32
+        ],
+        "source.png",
+        "91e33ac9c8f8d33b86faaf841a46add2777f7b20a1644f390ed328a58e3014a1"
+      ],
+      "endArchive": null,
+      "seed": 2026115021,
+      "prompt": "Same exact creature. From exact crouch extend forelegs in one controlled short pounce, plant four paws and return to neutral, preserve gold eyes and white muzzle/tail, no travel. Native 32x32 canvas, original colors and facing, no new anatomy or particles, transparent background. Body only, no added objects or effects.",
+      "kind": "NEW_RAW_SLOT_CANDIDATE"
+    }
+  ]
+}
