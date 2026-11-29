@@ -38,18 +38,18 @@
     "selectedIdentities": 16,
     "unassigned": 84,
     "plannedSlots": 1300,
-    "existingBaselineSlots": 173,
-    "missingBaselineSlots": 1127,
-    "missingWithinSelected": 35,
+    "existingBaselineSlots": 179,
+    "missingBaselineSlots": 1121,
+    "missingWithinSelected": 29,
     "fullMotionSetsVerified": 0,
     "alternativeAttackClips": 11,
-    "rawBaselineFrames": 1530,
+    "rawBaselineFrames": 1584,
     "alternateRawFrames": 126,
     "latestL8Holds": 3,
     "latestL8Keep": 5,
     "latestL8Review": 1,
     "derivedMotionSlots": 3,
-    "distinctProviderMotionSlots": 170,
+    "distinctProviderMotionSlots": 176,
     "alternateKOClips": 3,
     "latestL9ProviderFrames": 27,
     "latestL9DerivedPlaybackSlots": 26,
@@ -344,7 +344,7 @@
         "stun": "V43_REVIEW",
         "taunt": "V43_REVIEW",
         "charge": "V50_RAW_CANDIDATE_HOLD",
-        "release": "MISSING"
+        "release": "V50_RAW_CANDIDATE_HOLD"
       },
       "complete": false,
       "v41HurtArchive": "1xY7RBU6YxOP7vmmjZ8OIHwn0JPoL5i_e",
@@ -355,7 +355,8 @@
       "v43TauntArchive": "15FMJ1619S3gAjp_75Eb0vKZgVhpa9cif",
       "koCandidateArchive": "1Sshc0KyrAiCfIkRU7l5o-eEVkHVK8Cgr",
       "reviveCandidateStatus": "V48_DERIVED_REVERSE_UNCOUNTED_HOLD",
-      "reviveCandidateArchive": "1xkaWF3F6F5ddIXZDUmEHDesjgU8nW9L9"
+      "reviveCandidateArchive": "1xkaWF3F6F5ddIXZDUmEHDesjgU8nW9L9",
+      "motionCandidateArchive": "1c39cTOACwwBHhd1za4gOp5uqypfbTOSo"
     },
     {
       "slot": 11,
@@ -376,7 +377,7 @@
         "stun": "V43_KEEP_CANDIDATE",
         "taunt": "V43_KEEP_CANDIDATE",
         "charge": "V50_RAW_CANDIDATE_HOLD",
-        "release": "MISSING"
+        "release": "V50_RAW_CANDIDATE_HOLD"
       },
       "complete": false,
       "v41HurtArchive": "1xY7RBU6YxOP7vmmjZ8OIHwn0JPoL5i_e",
@@ -387,7 +388,8 @@
       "v43TauntArchive": "15FMJ1619S3gAjp_75Eb0vKZgVhpa9cif",
       "koCandidateArchive": "1Sshc0KyrAiCfIkRU7l5o-eEVkHVK8Cgr",
       "reviveCandidateStatus": "V48_DERIVED_REVERSE_UNCOUNTED_HOLD",
-      "reviveCandidateArchive": "17q5L1stT4tRaDGpdXcxz9eYsIP6u5YXS"
+      "reviveCandidateArchive": "17q5L1stT4tRaDGpdXcxz9eYsIP6u5YXS",
+      "motionCandidateArchive": "1c39cTOACwwBHhd1za4gOp5uqypfbTOSo"
     },
     {
       "slot": 12,
@@ -408,7 +410,7 @@
         "stun": "V43_KEEP_CANDIDATE",
         "taunt": "V43_KEEP_CANDIDATE",
         "charge": "V50_RAW_CANDIDATE_HOLD",
-        "release": "MISSING"
+        "release": "V50_RAW_CANDIDATE_HOLD"
       },
       "complete": false,
       "v41HurtArchive": "1xY7RBU6YxOP7vmmjZ8OIHwn0JPoL5i_e",
@@ -419,7 +421,8 @@
       "v43TauntArchive": "15FMJ1619S3gAjp_75Eb0vKZgVhpa9cif",
       "koCandidateArchive": "1Sshc0KyrAiCfIkRU7l5o-eEVkHVK8Cgr",
       "reviveCandidateStatus": "V48_DERIVED_REVERSE_UNCOUNTED_HOLD",
-      "reviveCandidateArchive": "1MRGA4cY0G38GG6sYkMoQd3zBcdKup8wc"
+      "reviveCandidateArchive": "1MRGA4cY0G38GG6sYkMoQd3zBcdKup8wc",
+      "motionCandidateArchive": "1c39cTOACwwBHhd1za4gOp5uqypfbTOSo"
     },
     {
       "slot": 13,
@@ -439,7 +442,7 @@
         "skill": "V43_REVIEW",
         "stun": "V43_HOLD",
         "taunt": "V43_HOLD",
-        "charge": "MISSING",
+        "charge": "V50_RAW_CANDIDATE_HOLD",
         "release": "MISSING"
       },
       "complete": false,
@@ -468,7 +471,7 @@
         "skill": "V43_REVIEW",
         "stun": "V43_HOLD",
         "taunt": "V43_HOLD",
-        "charge": "MISSING",
+        "charge": "V50_RAW_CANDIDATE_HOLD",
         "release": "MISSING"
       },
       "complete": false,
@@ -498,7 +501,7 @@
         "skill": "V43_REVIEW",
         "stun": "V43_REVIEW",
         "taunt": "V43_HOLD",
-        "charge": "MISSING",
+        "charge": "V50_RAW_CANDIDATE_HOLD",
         "release": "MISSING"
       },
       "complete": false,
@@ -4420,11 +4423,11 @@
     }
   },
   "latestV50": {
-    "status": "TEN_PROVIDER_UNITS_COMPLETE_EARTH_RELEASE_SUBMITTED",
-    "newBaselineClips": 8,
-    "totalProviderUnits": 10,
-    "totalProviderFrames": 90,
-    "totalReportedGenerations": 10,
+    "status": "SIXTEEN_PROVIDER_UNITS_COMPLETE_WIND_RELEASE_SUBMITTED",
+    "newBaselineClips": 14,
+    "totalProviderUnits": 16,
+    "totalProviderFrames": 144,
+    "totalReportedGenerations": 16,
     "records": {
       "EARTH_S1_REVIVE": {
         "source_sha256": "19c05e37700c48267409ab550a2d73f2dd1da6d52aaa305a154f3b4588a49d8e",
@@ -4645,6 +4648,138 @@
         "archive": "16LIKc-PfAyI3k7VH6ib_8X2NW2cAL9ah",
         "issue": 612,
         "receipt": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/612#issuecomment-7248104412"
+      },
+      "EARTH_S1_RELEASE": {
+        "source_sha256": "53d0b8472232e402638b430bb4e40b2242d644407dee5cc0d7fcc878d288b777",
+        "motion": "RELEASE",
+        "endpoint_sha256": "cb36815bcf71b6a23887068844cab4762d025a9644ee0f4d95311cd6164939bc",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          32,
+          32
+        ],
+        "generations": 1,
+        "art": "V50_HOLD_INDEPENDENT_VISUAL_PENDING",
+        "seed": 2026115007,
+        "prompt_sha256": "32aa09a7a63f1446dbb57fb027f33712f8e86efc9373cab768435754d1d8af4b",
+        "job_id": "08ef090f-783d-4b38-8312-1bbb32647de3",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "4759428791fa0fb49e1c3e41a411adfa48e49d96531eced3fc79d1f0ebe2982a",
+        "bytes": 16257,
+        "archive": "1Dz7bMhiPQO1_mSUOK4jISolPmAeSRl5b",
+        "issue": 613,
+        "receipt": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/613#issuecomment-7248131221"
+      },
+      "EARTH_S2_RELEASE": {
+        "source_sha256": "9347c5efe4a655ae391d4738d6fc31e063e31ad9db3a88b8d4c4f1c751ed9a11",
+        "motion": "RELEASE",
+        "endpoint_sha256": "20940b5ead18c7eafd937b9bc6c0b6a1e0b6331b5b6a8a74fdecbd43e5573254",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          48,
+          48
+        ],
+        "generations": 1,
+        "art": "V50_HOLD_INDEPENDENT_VISUAL_PENDING",
+        "seed": 2026115008,
+        "prompt_sha256": "88b9b767f6cda6a8cc662f49a9a55b7adb54f779e49c1adb058777b95fee7365",
+        "job_id": "58ca1962-e0fa-4b11-9dc0-4dca0b873f6c",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "e78b0836e7138da9535bcd7385a0e069cbdae065f9167bc3f2d9f81b90c3dcf5",
+        "bytes": 29287,
+        "archive": "1cK-0XnjfvjuGnZYQ-UrnaTStP5DOgYV7",
+        "issue": 613,
+        "receipt": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/613#issuecomment-7248131221"
+      },
+      "EARTH_S3_RELEASE": {
+        "source_sha256": "103328260a2b1e257e1e83ab1d77ac747d8903332d5b70969e926471bcd556b3",
+        "motion": "RELEASE",
+        "endpoint_sha256": "179b895046ab8b9ec4706df8ad4470375d5e2fc39968329d80e48bde77134754",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          64,
+          64
+        ],
+        "generations": 1,
+        "art": "V50_HOLD_INDEPENDENT_VISUAL_PENDING",
+        "seed": 2026115009,
+        "prompt_sha256": "10257e520ef983a921faeb4acabe5e593e28ca53bb46ccb7b6700f5fcd528b28",
+        "job_id": "2381704c-d195-476b-90e7-8b6a709a91b5",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "c28184e889831f92b9e632b9e8e59fd662694d7a5621f0d268c2169d3f5c77b9",
+        "bytes": 45055,
+        "archive": "1YVXOT9Y7uuMiXYlSgvEq5euQE26SeYow",
+        "issue": 613,
+        "receipt": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/613#issuecomment-7248131221"
+      },
+      "WIND_S1_CHARGE": {
+        "source_sha256": "345cab928834f7d3bdd26e7ca6560150ca64853a73640ebc534ef0cc918b2b7b",
+        "motion": "CHARGE",
+        "endpoint_sha256": "5067c5c24641323bab3714a165ad96f98b3a326711e3b6dff4d536b9299c063b",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          32,
+          32
+        ],
+        "generations": 1,
+        "art": "V50_HOLD_INDEPENDENT_VISUAL_PENDING",
+        "seed": 2026115010,
+        "prompt_sha256": "c87ab4d959c52ae9aa87796933f470ab06688efedea299705623bc66e3766e2a",
+        "job_id": "cbf415cb-9a9b-4bfc-8e11-de1c4d60db94",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "236b31985b406d1536eb9247bef0f0b95cce9a1807b0b63a1b7593b654844243",
+        "bytes": 14405,
+        "archive": "1PeLe2GntBGKOYHwAjJxvvzRKOe6HPHkF",
+        "issue": 614,
+        "receipt": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/614#issuecomment-7248162007"
+      },
+      "WIND_S2_CHARGE": {
+        "source_sha256": "5198adb72707e7a8dc6e35a18948566fa0b2d34a5aceb05f47afbb722229da3d",
+        "motion": "CHARGE",
+        "endpoint_sha256": "71bcc5e7e6676a6a4db64827db82f92687f1a4c2895cf4cbcc0c7a3c3b576f07",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          48,
+          48
+        ],
+        "generations": 1,
+        "art": "V50_HOLD_INDEPENDENT_VISUAL_PENDING",
+        "seed": 2026115011,
+        "prompt_sha256": "5d7fecc003ce1a0c2eeb2b91b454fd61b782797207550eed5973eb0542b3b91c",
+        "job_id": "c9d26a4b-1612-4495-9334-41cecf937862",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "203494a7e674fddca4a40bfc2c029635fa24bc9c72e612c7e9d328bf50e44245",
+        "bytes": 21065,
+        "archive": "1n8R3vyMIban2riwhLyK-mY68zTz1dya_",
+        "issue": 614,
+        "receipt": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/614#issuecomment-7248162007"
+      },
+      "WIND_S3_CHARGE": {
+        "source_sha256": "f57048e646adf744f5f7ed4e9797d119ed3b35ef32b7b0afead19bbac8d00a87",
+        "motion": "CHARGE",
+        "endpoint_sha256": "0ca258e429c24eea7b38f81b5a5caf68f4a90f0cb0b3a3f2574ac0515d6e49a5",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          64,
+          64
+        ],
+        "generations": 1,
+        "art": "V50_HOLD_INDEPENDENT_VISUAL_PENDING",
+        "seed": 2026115012,
+        "prompt_sha256": "5619294142281ba56159f5942d7345ac7c682d15112a00adab603b9846858e57",
+        "job_id": "0c8fc898-d938-4048-a267-58d30c46f44d",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "eadc4523488a4b777087ef33213bc6bd4d7e79d04ac44d481012c4cdad959651",
+        "bytes": 40718,
+        "archive": "1mT1a7DLTVKaqn89P6uTon4wzEBv7bAyw",
+        "issue": 614,
+        "receipt": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/614#issuecomment-7248162007"
       }
     },
     "ownerApprovedNew": 0,
@@ -4656,12 +4791,12 @@
       609,
       610,
       611,
-      612
+      612,
+      613,
+      614
     ],
-    "pendingIssue": 613,
+    "pendingIssue": 615,
     "remainingScopes": [
-      "wind_charge",
-      "wind_release",
       "moon_pair"
     ],
     "earthReviveSeams": [
@@ -4720,6 +4855,35 @@
     "waterRepairWarnings": [
       "CHARGE no visible previous white slash, no detached pixels or edge; RELEASE green bubble F01-05 despite clean key, raw REJECT, derived mask candidate HOLD",
       "Water KO S3 posture may appear crouch rather than actual incapacitation"
+    ],
+    "earthPack": {
+      "id": "1c39cTOACwwBHhd1za4gOp5uqypfbTOSo",
+      "sha256": "7d479a273de2130cbe107e02158aee939841ad6300e160f0012772d28f368854",
+      "bytes": 608884
+    },
+    "earthChargeReleaseSeams": [
+      {
+        "stage": 1,
+        "join": 0.014084507,
+        "return": 0.0281690141
+      },
+      {
+        "stage": 2,
+        "join": 0.0106635071,
+        "return": 0.0223266745
+      },
+      {
+        "stage": 3,
+        "join": 0.038694075,
+        "return": 0.0175544794
+      }
+    ],
+    "earthWarnings": [
+      "81 frames binary alpha single component no edge contact. S2 RELEASE F04/05 eye brightens, user-specific eye gate HOLD. S3 revive-to-neutral 9.44% mismatch."
+    ],
+    "windChargeWarnings": [
+      "S1 and S2 one detached pixel in some frames including source F00: inherited issue, do not automatically remove wing pixels",
+      "S3 charge terminal mismatch 11.15%; wing/semantic HOLD"
     ]
   }
 }
