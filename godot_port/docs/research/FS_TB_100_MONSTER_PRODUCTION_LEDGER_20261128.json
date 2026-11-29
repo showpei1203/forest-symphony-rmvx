@@ -38,18 +38,18 @@
     "selectedIdentities": 16,
     "unassigned": 84,
     "plannedSlots": 1300,
-    "existingBaselineSlots": 165,
-    "missingBaselineSlots": 1135,
-    "missingWithinSelected": 43,
+    "existingBaselineSlots": 168,
+    "missingBaselineSlots": 1132,
+    "missingWithinSelected": 40,
     "fullMotionSetsVerified": 0,
     "alternativeAttackClips": 11,
-    "rawBaselineFrames": 1458,
+    "rawBaselineFrames": 1485,
     "alternateRawFrames": 126,
     "latestL8Holds": 3,
     "latestL8Keep": 5,
     "latestL8Review": 1,
     "derivedMotionSlots": 3,
-    "distinctProviderMotionSlots": 162,
+    "distinctProviderMotionSlots": 165,
     "alternateKOClips": 3,
     "latestL9ProviderFrames": 27,
     "latestL9DerivedPlaybackSlots": 26,
@@ -336,7 +336,7 @@
         "attack": "C3_OR_C4_KEEP_CANDIDATE",
         "hurt": "V41_REVIEW_WEAK_RECOIL",
         "ko": "V48_RAW_CANDIDATE_HOLD",
-        "revive": "MISSING",
+        "revive": "V50_RAW_CANDIDATE_HOLD",
         "guard": "V41_KEEP_CANDIDATE",
         "skill": "V43_KEEP_CANDIDATE",
         "stun": "V43_REVIEW",
@@ -352,7 +352,8 @@
       "v43StunArchive": "1IK3kd3jnRCztb9nn8KZq_seNw187ELnP",
       "v43TauntArchive": "15FMJ1619S3gAjp_75Eb0vKZgVhpa9cif",
       "koCandidateArchive": "1Sshc0KyrAiCfIkRU7l5o-eEVkHVK8Cgr",
-      "reviveCandidateStatus": "V48_DERIVED_REVERSE_UNCOUNTED_HOLD"
+      "reviveCandidateStatus": "V48_DERIVED_REVERSE_UNCOUNTED_HOLD",
+      "reviveCandidateArchive": "1xkaWF3F6F5ddIXZDUmEHDesjgU8nW9L9"
     },
     {
       "slot": 11,
@@ -367,7 +368,7 @@
         "attack": "C3_OR_C4_KEEP_CANDIDATE",
         "hurt": "V41_KEEP_CANDIDATE",
         "ko": "V48_RAW_CANDIDATE_HOLD",
-        "revive": "MISSING",
+        "revive": "V50_RAW_CANDIDATE_HOLD",
         "guard": "V41_REVIEW_WEAK_GUARD",
         "skill": "V43_KEEP_CANDIDATE",
         "stun": "V43_KEEP_CANDIDATE",
@@ -383,7 +384,8 @@
       "v43StunArchive": "1IK3kd3jnRCztb9nn8KZq_seNw187ELnP",
       "v43TauntArchive": "15FMJ1619S3gAjp_75Eb0vKZgVhpa9cif",
       "koCandidateArchive": "1Sshc0KyrAiCfIkRU7l5o-eEVkHVK8Cgr",
-      "reviveCandidateStatus": "V48_DERIVED_REVERSE_UNCOUNTED_HOLD"
+      "reviveCandidateStatus": "V48_DERIVED_REVERSE_UNCOUNTED_HOLD",
+      "reviveCandidateArchive": "17q5L1stT4tRaDGpdXcxz9eYsIP6u5YXS"
     },
     {
       "slot": 12,
@@ -398,7 +400,7 @@
         "attack": "C4_SAFE_SELECTION_REVIEW",
         "hurt": "V41_KEEP_CANDIDATE",
         "ko": "V48_RAW_CANDIDATE_HOLD",
-        "revive": "MISSING",
+        "revive": "V50_RAW_CANDIDATE_HOLD",
         "guard": "V41_REVIEW_WEAK_GUARD",
         "skill": "V43_KEEP_CANDIDATE",
         "stun": "V43_KEEP_CANDIDATE",
@@ -414,7 +416,8 @@
       "v43StunArchive": "1IK3kd3jnRCztb9nn8KZq_seNw187ELnP",
       "v43TauntArchive": "15FMJ1619S3gAjp_75Eb0vKZgVhpa9cif",
       "koCandidateArchive": "1Sshc0KyrAiCfIkRU7l5o-eEVkHVK8Cgr",
-      "reviveCandidateStatus": "V48_DERIVED_REVERSE_UNCOUNTED_HOLD"
+      "reviveCandidateStatus": "V48_DERIVED_REVERSE_UNCOUNTED_HOLD",
+      "reviveCandidateArchive": "1MRGA4cY0G38GG6sYkMoQd3zBcdKup8wc"
     },
     {
       "slot": 13,
@@ -3765,7 +3768,7 @@
     }
   },
   "latestV49": {
-    "status": "21_PROVIDER_UNITS_COMPLETE_ART_HOLD_CHARGE_BOT_COMPLETE_SCHEMA_INCOMPLETE_MOON_REVIEW_SUBMITTED",
+    "status": "21_PROVIDER_UNITS_COMPLETE_BOT_REPLIES_RECOVERED_SCHEMA_INCOMPLETE_ART_HOLD",
     "totalProviderUnits": 21,
     "totalProviderFrames": 189,
     "totalReportedGenerations": 21,
@@ -4333,7 +4336,7 @@
       "RUN bound too subtle, WALK F01/02 facial drift, GUARD head turns away; independent semantic review pending"
     ],
     "pendingProviderJobs": 0,
-    "pendingBotIssue": 603,
+    "pendingBotIssue": null,
     "chargeReview": {
       "issue": 601,
       "receipt": {
@@ -4384,6 +4387,144 @@
       "guideRowsManualOnly": 3,
       "primaryOverride": "WATER_S3_RELEASE edge F03/F04 HOLD",
       "autoPromotion": false
+    },
+    "moonReview": {
+      "issue": 604,
+      "originalIssue": 603,
+      "url": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/604#issuecomment-7247949695",
+      "receipt": {
+        "credentialExport": false,
+        "observed": "MOON_S1_ATTACK|KEEP|Decisive lunging pounce attack F02-F05 with open biting jaws; 4 legs grounded on landing; zero added FX.\nMOON_S1_GUARD|KEEP|Drops into low protective crouch F02-F05 with pinned ears and braced forelegs; gold eye alert; no FX.\nMOON_S1_HURT|KEEP|Pronounced impact recoil F01-F04 with front paws lifting off ground and head snapping back; zero FX.\nMOON_S1_IDLE|KEEP|Stationary 4-legged stance with subtle chest breathing and tail sway; white markings intact; no FX.\nMOON_S1_RUN|KEEP|Dynamic bounding gallop with clear 4-paw airborne suspension F03; visibly distinct from grounded walk.\nMOON_S1_SKILL|KEEP|Celestial howling ritual F03-F05 with head tilted skyward and open jaws; 4 paws planted; zero added FX.\nMOON_S1_STUN|KEEP|Dazed drunken balance wobble on spot F02-F06 with drooping ears and rolling head; no translation or FX.\nMOON_S1_TAUNT|KEEP|Expressive play-bow into aggressive bark challenge F01-F05 with high tail; distinct from idle; no FX.\nMOON_S1_WALK|KEEP|Grounded 4-beat walking trot with alternating paw contact; smooth level spine; distinct from run bound.\nWATER_S2_TAUNT|KEEP|Cleaned ready key F02 removes all 7 white slash pixels; snout outline and head anatomy fully preserved.",
+        "messageBound": true,
+        "jobState": "completed",
+        "model": "gemini-3.8-flash",
+        "reviewMode": "GET_ONLY_EXISTING_MESSAGE",
+        "oracleMatched": false,
+        "providerUsage": "UNKNOWN",
+        "since": 1795909933813,
+        "dispatch": false,
+        "status": "EXISTING_REPLY_REVIEW_HOLD",
+        "messageId": "172a0e6d-7d44-467b-a5ea-1329334c7b58",
+        "instance": "antigravity"
+      },
+      "validMoonRows": 9,
+      "keep": 9,
+      "cleanKeyManualOnly": true,
+      "status": "COMPLETED_SCHEMA_INCOMPLETE_NO_REPLAY",
+      "primaryConflicts": [
+        "RUN still too subtle, WALK F01/02 face drift, GUARD turns head; BOT claims no FX and strong gait but not release",
+        "Clean key mislabeled WATER_S2_TAUNT instead of CLEAN_KEY"
+      ]
     }
+  },
+  "latestV50": {
+    "status": "EARTH_REVIVE_COMPLETE_WATER_KO_SUBMITTED",
+    "newBaselineClips": 3,
+    "totalProviderUnits": 3,
+    "totalProviderFrames": 27,
+    "totalReportedGenerations": 3,
+    "records": {
+      "EARTH_S1_REVIVE": {
+        "source_sha256": "19c05e37700c48267409ab550a2d73f2dd1da6d52aaa305a154f3b4588a49d8e",
+        "motion": "REVIVE",
+        "endpoint_sha256": "cb36815bcf71b6a23887068844cab4762d025a9644ee0f4d95311cd6164939bc",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          32,
+          32
+        ],
+        "generations": 1,
+        "art": "V50_HOLD_INDEPENDENT_VISUAL_PENDING",
+        "seed": 2026115001,
+        "prompt_sha256": "f6301deee12d6e92a591f3cd3baaf33a59120150a838893777c08ae1b73d38f3",
+        "job_id": "0bea5370-8edb-4ac0-ad27-dd1a196ecd0c",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "3c46d5ab90baa68f0894e199981a260341600f86690c1cc9acf518a054167da5",
+        "bytes": 15564,
+        "archive": "1xkaWF3F6F5ddIXZDUmEHDesjgU8nW9L9",
+        "issue": 609,
+        "receipt": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/609#issuecomment-7248029419"
+      },
+      "EARTH_S2_REVIVE": {
+        "source_sha256": "262d1aa773f572c334f45017b3177e3bb2f95b2e02414d52176a99bc02527abe",
+        "motion": "REVIVE",
+        "endpoint_sha256": "20940b5ead18c7eafd937b9bc6c0b6a1e0b6331b5b6a8a74fdecbd43e5573254",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          48,
+          48
+        ],
+        "generations": 1,
+        "art": "V50_HOLD_INDEPENDENT_VISUAL_PENDING",
+        "seed": 2026115002,
+        "prompt_sha256": "bd55872fffa8194960b5e7dbc7335c8b8f59bb49b7e7c6ac94af018472005e09",
+        "job_id": "b63c9252-2cff-4af7-a9e1-b60caf54ce3a",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "5190625703b0c7e7469516dfd979432dba76dad639097ca682d2620e589bfd1e",
+        "bytes": 29193,
+        "archive": "17q5L1stT4tRaDGpdXcxz9eYsIP6u5YXS",
+        "issue": 609,
+        "receipt": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/609#issuecomment-7248029419"
+      },
+      "EARTH_S3_REVIVE": {
+        "source_sha256": "31aceefeb7dde220475799b492c3257119b60cc681db05fde33d1650a2e8dc7c",
+        "motion": "REVIVE",
+        "endpoint_sha256": "179b895046ab8b9ec4706df8ad4470375d5e2fc39968329d80e48bde77134754",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          64,
+          64
+        ],
+        "generations": 1,
+        "art": "V50_HOLD_INDEPENDENT_VISUAL_PENDING",
+        "seed": 2026115003,
+        "prompt_sha256": "0976d3c1429195c6e828341f80551ef3adea335b639b76c13171d84551219465",
+        "job_id": "eab2355a-2505-4c55-8141-013135731564",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "9eea2a0694b404f43c655bd1f95df3e82eb1e40ed86858211905129f9cf0daff",
+        "bytes": 44231,
+        "archive": "1MRGA4cY0G38GG6sYkMoQd3zBcdKup8wc",
+        "issue": 609,
+        "receipt": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/609#issuecomment-7248029419"
+      }
+    },
+    "ownerApprovedNew": 0,
+    "preflight": 606,
+    "negative": 608,
+    "noReplayIssues": [
+      603,
+      604,
+      609
+    ],
+    "pendingIssue": 610,
+    "remainingScopes": [
+      "earth_charge",
+      "earth_release",
+      "wind_charge",
+      "wind_release",
+      "water_repair",
+      "moon_pair"
+    ],
+    "earthReviveSeams": [
+      {
+        "stage": 1,
+        "join": 0,
+        "return": 0.0117370892
+      },
+      {
+        "stage": 2,
+        "join": 0,
+        "return": 0.0340375587
+      },
+      {
+        "stage": 3,
+        "join": 0,
+        "return": 0.0944309927
+      }
+    ],
+    "qa": "Source/endpoint SHA, exact response images, original ZIP CRC, binary alpha, no detached components or edge contact on 27 actual raw frames. Art HOLD."
   }
 }
