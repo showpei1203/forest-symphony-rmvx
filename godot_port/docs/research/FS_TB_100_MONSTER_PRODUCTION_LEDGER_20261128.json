@@ -62,7 +62,7 @@
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
     "throughput": "Preserve 30–36 real-animation round target; parallel planning and batch reviewer packets, max 3 per bounded provider wave. Raw coverage, candidate and owner approval are distinct. Do not batch-repeat broken source identities; repair only affected candidates, no unattended paid dispatch.",
-    "next": "V54: preserve 3 anchored static raw candidates ART HOLD, do not replay #649. #650 exact BOT review recovered; S2 WALK/RUN reject, SKILL hold, primary stricter holds retained. #651 four power specs preflight PASS, #653 negative test pending; require denial before paid dispatch. KO sidefall guides HOLD. Selected baseline 185 separate from provisional 18.",
+    "next": "V54 FINAL: 22 APE provisional clips, 11/13 per S1/S2; KO/REVIVE pending; actual 0-pixel power join, weak strike HOLD. #650 recovered V53 review, S2 gait REJECT and SKILL HOLD. Four gait and two KO guides HOLD. New static morphology overconstrained HOLD. No replay #649/#654/#658; keep baseline 185 and provisional 22 separate.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
     "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types."
   },
@@ -5380,10 +5380,10 @@
     "godot": "NOT_RUN"
   },
   "latestV54": {
-    "status": "THREE_ANCHORED_STATIC_ACTUAL_BOT_READBACK_COMPLETE_POWER_PREFLIGHT",
+    "status": "THREE_STATIC_FOUR_POWER_ACTUAL_AND_INDEPENDENT_V53_RECOVERED_ART_HOLD",
     "actualStatic": 3,
-    "reportedGenerations": 3,
-    "newProviderMotionUnits": 0,
+    "reportedGenerations": 7,
+    "newProviderMotionUnits": 4,
     "newBaselineSlots": 0,
     "selectedFormsAdded": 0,
     "bot": {
@@ -5428,10 +5428,71 @@
     "power": {
       "preflight": 651,
       "negative": 653,
-      "status": "PREFLIGHT_PASS_NEGATIVE_PENDING_NOT_SUBMITTED",
-      "count": 4
+      "chargeIssue": 654,
+      "exactReleasePreflight": 656,
+      "exactReleaseNegative": 657,
+      "releaseIssue": 658,
+      "status": "4_PROVIDER_CLIPS_VERIFIED_ART_HOLD",
+      "pending": 0,
+      "pack": {
+        "id": "19VNX61I_mCg_BqBD91gJR00i6cFoPIRn",
+        "bytes": 250691,
+        "sha256": "186405f9ae5c5117a75a39b6dbb2884ffe9594133f219fd765dc280e947e251b"
+      },
+      "joins": {
+        "S1": [
+          0,
+          438
+        ],
+        "S2": [
+          0,
+          951
+        ]
+      },
+      "returns": {
+        "S1": [
+          24,
+          487
+        ],
+        "S2": [
+          88,
+          977
+        ]
+      },
+      "freshBot": "NOT_RUN"
     },
     "godot": "NOT_RUN",
-    "hostSkillInstall": "NOT_RUN"
+    "hostSkillInstall": "NOT_RUN",
+    "rawFrames": 36,
+    "provisionalApe": {
+      "totalActual": 22,
+      "forms": [
+        {
+          "id": "S1",
+          "actual": 11,
+          "missing": [
+            "ko",
+            "revive"
+          ],
+          "art": "HOLD"
+        },
+        {
+          "id": "S2",
+          "actual": 11,
+          "missing": [
+            "ko",
+            "revive"
+          ],
+          "art": "HOLD"
+        }
+      ]
+    },
+    "gaitGuides": {
+      "id": "1zArVRxRgtnt3DguBPgBpORVvhGmoF6Jn",
+      "bytes": 25306,
+      "sha256": "0a8715486ca7fdf3ebcd598b85be70a576db3dc2ca70bb5dbfe0dba3465fd9c8",
+      "count": 4,
+      "art": "HOLD"
+    }
   }
 }
