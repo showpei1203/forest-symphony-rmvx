@@ -62,7 +62,7 @@
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
     "throughput": "Owner 2026-11-29: target 60–72 real provider animation units per round; at least half allocated to new species; existing max 3 per bounded provider wave, no unattended paid dispatch, no blind retry. Planned, raw, alternate and ART approved counts separate.",
-    "next": "Remaining selected missing 18: WIND six terminal actions, FIRE twelve behind face gate; change WIND guide method after two local articulation attempts, parallel original new identity production. Existing owner-approved sources frozen; no repeat completed KO/REVIVE.",
+    "next": "18 raw-missing selected slots plus S3 rejected pair: different WIND grounded key method, FIRE face gate; S3 must truly ground and close eye before new qualified KO/REVIVE candidate. Parallel new identities; consumed jobs never replayed.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
     "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types."
   },
@@ -224,8 +224,8 @@
         "run": "V45_HOLD_INDEPENDENT_VISUAL_PENDING",
         "attack": "C4_SAFE_SELECTION_REVIEW",
         "hurt": "V4_REVIEW_RECOIL_READABILITY",
-        "ko": "V50_RAW_CANDIDATE_HOLD",
-        "revive": "V60_RAW_CANDIDATE_HOLD",
+        "ko": "V60_BOT_SEMANTIC_REJECT_HISTORICAL_RAW_RETAINED",
+        "revive": "V60_BOT_SEMANTIC_REJECT_RAW_RETAINED",
         "guard": "V4_KEEP_CANDIDATE",
         "skill": "V45_HOLD_INDEPENDENT_VISUAL_PENDING",
         "stun": "V46_HOLD_INDEPENDENT_VISUAL_PENDING",
@@ -5931,8 +5931,49 @@
     "review": {
       "issue": 691,
       "negative": 690,
-      "status": "REQUEST_CREATED_RECEIPT_NOT_YET_AVAILABLE",
-      "independentComplete": false
+      "status": "ACTUAL_INDEPENDENT_RECEIPT_COMPLETE_ART_HOLD",
+      "receipt": {
+        "createHttp": 201,
+        "providerUsage": "UNKNOWN",
+        "since": 1795944417204,
+        "status": "TERMINAL_VISUAL_RECEIPT_PASS",
+        "model": "gemini-3.8-flash",
+        "credentialExport": false,
+        "dispatch": true,
+        "review": "MOON_S1_KO|KEEP|Collapses smoothly into grounded flat prone pose; eyes closed in F06-F08; matches TARGET.\nMOON_S1_REVIVE|KEEP|Rises from flat KO pose; eyes open at F02; smooth upward transition to exact neutral TARGET.\nWATER_S1_KO|KEEP|Smooth bipedal collapse to flat prone pose; eye closed by F07-F08; stable horns match TARGET.\nWATER_S1_REVIVE|KEEP|Rises cleanly from grounded KO; eye opens at F02; steady leg extension to exact neutral TARGET.\nWATER_S3_KO|REJECT|Eye stays open with yellow pupil in F06-F08 and TARGET; floats down with no true collapse.\nWATER_S3_REVIVE|REJECT|Starts airborne instead of grounded KO pose; aerial swim cycle with no ground rise.\nWIND_S1|HOLD|Best: FOLD B. Wings fold cleanly; correct by grounding feet, welding wing root, and deleting detached pixels.\nWIND_S2|HOLD|Best: FOLD B. Wings fold along body; correct by planting claws on ground, resting tail, cleaning stray pixels.\nWIND_S3|HOLD|Best: FOLD B. Clean wing fold; correct by grounding claws and tail to baseline, and cleaning wing edge pixels.",
+        "instance": "antigravity",
+        "noOtherAssignments": true,
+        "sendId": "pcbridge-fs-v60-terminal-review-20261129-v1",
+        "emptyThread": true,
+        "elapsedSeconds": 139,
+        "threadId": "ab400eb7-7dca-4dae-a23a-460d75bdb3d1",
+        "oracleMatched": true,
+        "messageId": "7b55bd20-5ba9-470c-8284-42d48114614a",
+        "attachments": [
+          {
+            "uploadHttp": 201,
+            "name": "MOTIONS.png",
+            "bytes": 67802,
+            "sha": "70ab19dcaf376509c484dc00bb4718fe051545805791011d854d7f4522d425ec"
+          },
+          {
+            "uploadHttp": 201,
+            "name": "WIND.png",
+            "bytes": 27132,
+            "sha": "db5087e6467191de7781a6a87728a278382b2a61ce8f8274e1ae562fd0d5d01c"
+          }
+        ],
+        "rootCompleted": true,
+        "messageBound": true,
+        "jobState": "completed",
+        "http": 202
+      },
+      "keep": 4,
+      "reject": 2,
+      "hold": 3,
+      "source": "CONTACT_SHEETS_ONLY",
+      "ownerArt": "NOT_APPROVED",
+      "independentComplete": true
     },
     "koPreflight": 685,
     "koNegative": 684,
@@ -5942,12 +5983,12 @@
       686,
       689
     ],
-    "primary": "All 5 new animations have meaningful fall or rise, ART HOLD pending independent and owner approval; Moon return 12.1% needs correction, Water return 5.8% and 4.7%.",
+    "primary": "Four new KEEP candidates per BOT; Moon return still 12.13% HOLD. WATER S3 old KO/new REVIVE semantic REJECT per independent review; raw source and counts retained. Wind A/B HOLD; C/D not independently reviewed.",
     "rawIntegrity": "45/45 source provider PNG byte equality, unique per clip, binary alpha, single connected, edge clear, exact visible F00 for all. Three exact KO F08 -> REVIVE F00 joins 0px; S3 KO historical reference not new.",
     "godot": "NOT_RUN_PER_OWNER",
     "hostSkillInstall": "NOT_RUN",
     "noReplay": true,
-    "next": "Remaining selected missing 18: WIND six terminal actions, FIRE twelve behind face gate; change WIND guide method after two local articulation attempts, parallel original new identity production. Existing owner-approved sources frozen; no repeat completed KO/REVIVE.",
+    "next": "18 raw-missing selected slots plus S3 rejected pair: different WIND grounded key method, FIRE face gate; S3 must truly ground and close eye before new qualified KO/REVIVE candidate. Parallel new identities; consumed jobs never replayed.",
     "rawCompleteSelectedForms": 10
   }
 }
