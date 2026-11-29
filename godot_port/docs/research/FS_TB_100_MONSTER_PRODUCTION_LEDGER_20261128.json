@@ -61,8 +61,8 @@
   },
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
-    "throughput": "Preserve 30–36 real-animation round target; parallel planning and batch reviewer packets, max 3 per bounded provider wave. Raw coverage, candidate and owner approval are distinct. Do not batch-repeat broken source identities; repair only affected candidates, no unattended paid dispatch.",
-    "next": "V55 final: #669 completed independent receipt, seven KEEP candidates, S1 WALK eye F05 HOLD; primary RUN disconnected fragment and S2 revive return HOLD retained. No replay #668/669. Complete gait via qualified different method and morphology guide, keep baseline 185 separate from 26 provisional.",
+    "throughput": "Owner 2026-11-29: target 60–72 real provider animation units per round; at least half allocated to new species; existing max 3 per bounded provider wave, no unattended paid dispatch, no blind retry. Planned, raw, alternate and ART approved counts separate.",
+    "next": "V56 new species priority: conditional 72-slot queue (48 new forms, 23 missing, 1 existing repair); six original guides FUZHU/LINGYU are ART HOLD; obtain approved provider identity and scope before animating. Existing #668 unknown charge no replay.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
     "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types."
   },
@@ -5614,6 +5614,30 @@
       "message": "b8472238-731f-4893-83cf-89af1b3e40eb",
       "missed": "S2_RUN_F05_8_DISCONNECTED_PIXELS"
     },
+    "godot": "NOT_RUN",
+    "hostSkillInstall": "NOT_RUN"
+  },
+  "latestV56": {
+    "status": "OFFLINE_GUIDES_AND_QUEUE_ONLY",
+    "newGuideForms": 6,
+    "guideFamilies": [
+      "FUZHU",
+      "LINGYU"
+    ],
+    "guideArt": "HOLD",
+    "roundTarget": [
+      60,
+      72
+    ],
+    "planned": 72,
+    "newSpeciesPlanned": 48,
+    "missingPlanned": 23,
+    "repairPlanned": 1,
+    "newProviderJobs": 0,
+    "newBaselineSlots": 0,
+    "privateGuideBlob": "fabce8e4607f3d47479970fbe228e31e2e98cdc2",
+    "queueBlob": "e1a87ce69f183c9919dea743d87ac955e4b94796",
+    "bot": "NOT_RUN",
     "godot": "NOT_RUN",
     "hostSkillInstall": "NOT_RUN"
   }
