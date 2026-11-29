@@ -1,0 +1,118 @@
+{
+  "id": "inn_next_ground_v1",
+  "canvas": [
+    1536,
+    1024
+  ],
+  "pilot_only": true,
+  "reference_style": "PENDING",
+  "conditioning_evidence": null,
+  "ground_sha256": null,
+  "ground_reviews": {},
+  "pair_reviews": {},
+  "rejected_sha256": [
+    "30df9b3ca6da0830143a21b26e01b90b4ae402fd5e9ba1ed360fb8425cd7ddfa",
+    "5af7a3cfce25d567f8ec502bd98d06e101e37dcbc2654f33dbe467d53abd8afe",
+    "6cb489aebe4553a0d8d5a1fe28601f045c7e0013d9d1d75f0b36785439df2d55",
+    "6ed450e2cf5d3b198c1cdd3e0352323400ee9ae78521508f765cc109cdafb0d8",
+    "915846b26ba3f46f20746cff7f029cdeb7296011c708a9748d12e968f5b1394f",
+    "95a45f620d26fe074678970c8c159e4c71382cf0566ad3768194ee37518ddb28",
+    "d5f186f2d18d13eca2575567e9e34fb28d8bbb4e3a57fd86d0918edcb6a9b5b8",
+    "d9c61d37d5bef6cb06eb0150d709fd35071d16c74d72ef8d364827319e881568",
+    "fb4f16c8c0340a403afb50d99c40e30bce0a5cdbfa9846992437aba838e95634"
+  ],
+  "regions": {
+    "south_left": {
+      "xyxy": [
+        80,
+        920,
+        600,
+        1000
+      ],
+      "min": 0.95
+    },
+    "south_right": {
+      "xyxy": [
+        900,
+        920,
+        1450,
+        1000
+      ],
+      "min": 0.95
+    },
+    "door_core": {
+      "xyxy": [
+        680,
+        940,
+        800,
+        1024
+      ],
+      "max": 0
+    },
+    "central_corridor": {
+      "xyxy": [
+        690,
+        350,
+        840,
+        880
+      ],
+      "max": 0.01
+    },
+    "hearth_beyond_pad": {
+      "xyxy": [
+        1160,
+        320,
+        1460,
+        345
+      ],
+      "max": 0.01
+    }
+  },
+  "design": {
+    "room_footprint": [
+      32,
+      16,
+      1504,
+      1008
+    ],
+    "exterior": "flat dark non-walkable margin, no raised structures",
+    "reception_reserved": [
+      104,
+      100,
+      500,
+      356
+    ],
+    "no_rug_under_fixed_reception": [
+      74,
+      97,
+      367,
+      215
+    ],
+    "hearth_pad_target": [
+      1200,
+      155,
+      1472,
+      300
+    ],
+    "stone_exclusion_bookshelf": [
+      1020,
+      175,
+      1100,
+      280
+    ],
+    "central_rug": [
+      420,
+      350,
+      1058,
+      668
+    ],
+    "door_opening": [
+      665,
+      935,
+      811,
+      1024
+    ],
+    "floor_semantics": "only flat terrain, no wall posts or furniture",
+    "review": "check actual pixels and material boundaries manually; keep old D53 and D55 immutable. New Ground requires dual review before new whole PAR. Regions must be revalidated if layout changes."
+  }
+}
