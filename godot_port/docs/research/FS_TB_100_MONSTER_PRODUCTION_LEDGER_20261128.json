@@ -62,7 +62,7 @@
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
     "throughput": "Owner 2026-11-29: target 60–72 real provider animation units per round; at least half allocated to new species; existing max 3 per bounded provider wave, no unattended paid dispatch, no blind retry. Planned, raw, alternate and ART approved counts separate.",
-    "next": "V57: prior 72-item queue retained; 12 native WALK/RUN studies and two local APE repairs are separate ART HOLD studies, 0 actual provider units. Keep 60–72 real-animation goal; qualify bounded new provider scope and identities before submitting, prioritize new species and missing KO/REVIVE; no #668 replay.",
+    "next": "V58 genuine six static candidates, both consumed scopes no replay. Preserve 60–72 actual motions/round, 72 conditional queue blocked on accepted identity; source conditioning strength300 retained profile, evaluate true SE/eyes before motion, await exact postreview #681 (read only). Existing missing KO/REVIVE lane. No promotion to baseline.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
     "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types."
   },
@@ -5679,5 +5679,72 @@
     "godot": "NOT_RUN",
     "hostSkillInstall": "NOT_RUN",
     "notes": "Studies are source-pinned nearest-neighbor deformation guides, not provider outputs; static guide identity not accepted. Original provider bytes retained. Run hand bridge is an anatomical hypothesis, still half cycle; eye candidate not art approved. All studies 144/144 binary alpha, one component, edge-clear, source-palette subset. No paid replay."
+  },
+  "latestV58": {
+    "status": "SIX_ACTUAL_PROVIDER_STATIC_CANDIDATES_ART_HOLD",
+    "actualStatic": 6,
+    "reportedGenerations": 6,
+    "newProviderMotionJobs": 0,
+    "newBaselineSlots": 0,
+    "newSelectedIdentities": 0,
+    "technicalPass": 6,
+    "roundTarget": [
+      60,
+      72
+    ],
+    "growth": {
+      "FUZHU": [
+        24,
+        43,
+        57
+      ],
+      "LINGYU": [
+        26,
+        42,
+        57
+      ]
+    },
+    "maskIoU": {
+      "FUZHU": [
+        0.865,
+        0.952,
+        0.956
+      ],
+      "LINGYU": [
+        0.933,
+        0.983,
+        0.978
+      ]
+    },
+    "nativePreflight": 671,
+    "negative": 672,
+    "independentSpec": 676,
+    "guideVisual": {
+      "issue": 674,
+      "status": "AMBIGUOUS_NO_REPLAY",
+      "dispatch": false
+    },
+    "postVisual": {
+      "issue": 681,
+      "status": "ISSUED_RECEIPT_PENDING"
+    },
+    "providerIssues": [
+      678,
+      679
+    ],
+    "pack": {
+      "id": "1V4Xpptu98xOsmTc6nGzp80Qg2ANebmZl",
+      "bytes": 34807,
+      "sha256": "cae9a1209e3bedd8785baed134cfce437bb18d2b94d76e3526bbeca78ca5d5f7"
+    },
+    "qa": {
+      "id": "1bPaBQxzYAIbuXdEU03T_1I978Jj3kR4J",
+      "bytes": 5052,
+      "sha256": "d9cae2ab3d2eaf5868b47fc2dcb54253d984e4bcd7a8365c46c1f50069873db4",
+      "historicalPositives": 9,
+      "negativeCases": 7
+    },
+    "godot": "NOT_RUN",
+    "hostSkillInstall": "NOT_RUN"
   }
 }
