@@ -62,7 +62,7 @@
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
     "throughput": "Owner 2026-11-29: target 60–72 real provider animation units per round; at least half allocated to new species; existing max 3 per bounded provider wave, no unattended paid dispatch, no blind retry. Planned, raw, alternate and ART approved counts separate.",
-    "next": "V56 new species priority: conditional 72-slot queue (48 new forms, 23 missing, 1 existing repair); six original guides FUZHU/LINGYU are ART HOLD; obtain approved provider identity and scope before animating. Existing #668 unknown charge no replay.",
+    "next": "V57: prior 72-item queue retained; 12 native WALK/RUN studies and two local APE repairs are separate ART HOLD studies, 0 actual provider units. Keep 60–72 real-animation goal; qualify bounded new provider scope and identities before submitting, prioritize new species and missing KO/REVIVE; no #668 replay.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
     "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types."
   },
@@ -5639,6 +5639,45 @@
     "queueBlob": "e1a87ce69f183c9919dea743d87ac955e4b94796",
     "bot": "NOT_RUN",
     "godot": "NOT_RUN",
-    "hostSkillInstall": "NOT_RUN"
+    "hostSkillInstall": "NOT_RUN",
+    "drivePack": {
+      "id": "1oC55f3-uQI54gCBYGeSETJ-z4e4v2BTx",
+      "sha256": "f05dfa434f7debb8ec56c109d949727b7c59bec226306c2ab5ca440bc6690595",
+      "bytes": 21336
+    }
+  },
+  "latestV57": {
+    "status": "OFFLINE_NATIVE_MOTION_STUDIES_AND_LOCAL_REPAIRS_ART_HOLD",
+    "newMotionStudies": 12,
+    "newMotionStudyFrames": 144,
+    "uniquePerClipSum": 142,
+    "repairAlternatives": 2,
+    "repairFrames": 18,
+    "changedPixels": {
+      "APE_S1_WALK_F05": 5,
+      "APE_S2_RUN_F05": 1
+    },
+    "newProviderJobs": 0,
+    "newBaselineSlots": 0,
+    "newSelectedIdentities": 0,
+    "privatePack": {
+      "id": "1qB3EPfSW8LsH2ZVLd06JH3wxfsSH4url",
+      "sha256": "0a71fad52c30e706fbeb11bf36c96b0f8e0346112ac852317312baf609f98bf1",
+      "bytes": 742301,
+      "entries": 199
+    },
+    "v56GuidePack": {
+      "id": "1oC55f3-uQI54gCBYGeSETJ-z4e4v2BTx",
+      "sha256": "f05dfa434f7debb8ec56c109d949727b7c59bec226306c2ab5ca440bc6690595",
+      "bytes": 21336
+    },
+    "roundTarget": [
+      60,
+      72
+    ],
+    "independentBOT": "NOT_RUN",
+    "godot": "NOT_RUN",
+    "hostSkillInstall": "NOT_RUN",
+    "notes": "Studies are source-pinned nearest-neighbor deformation guides, not provider outputs; static guide identity not accepted. Original provider bytes retained. Run hand bridge is an anatomical hypothesis, still half cycle; eye candidate not art approved. All studies 144/144 binary alpha, one component, edge-clear, source-palette subset. No paid replay."
   }
 }
