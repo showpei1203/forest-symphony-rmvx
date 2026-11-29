@@ -62,7 +62,7 @@
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
     "throughput": "Owner 2026-11-29: target 60–72 real provider animation units per round; at least half allocated to new species; existing max 3 per bounded provider wave, no unattended paid dispatch, no blind retry. Planned, raw, alternate and ART approved counts separate.",
-    "next": "Different source-pose route for wind (pose-conditioned PixelLab or explicit grounded endpoint), text-only/stronger perspective control for fish and deer; confirm #695 actual runner outcome before any recovery, no blind replay. Serialize dispatches on single-concurrency Runner. Prioritize actual motion production, no promotion.",
+    "next": "Generate more meaningful new-family action candidates from V58 BOT KEEP sources; address antler continuity and fish motion distinction; no replay of #699/#700; continue alternative grounded KO method for WIND and WATER S3. #695 remains unknown, no replay.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
     "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types."
   },
@@ -6123,5 +6123,192 @@
     "godot": "NOT_RUN_PER_OWNER",
     "hostSkillInstall": "NOT_RUN",
     "next": "Different source-pose route for wind (pose-conditioned PixelLab or explicit grounded endpoint), text-only/stronger perspective control for fish and deer; confirm #695 actual runner outcome before any recovery, no blind replay. Serialize dispatches on single-concurrency Runner. Prioritize actual motion production, no promotion."
+  },
+  "latestV62": {
+    "status": "V62_SIX_REAL_NEW_IDENTITY_TRIAL_MOTIONS_ART_HOLD",
+    "actualProviderJobs": 6,
+    "actualRawFrames": 54,
+    "reportedGenerations": 6,
+    "newBaselineSlots": 0,
+    "newSelectedIdentities": 0,
+    "provisionalIdentities": 2,
+    "records": {
+      "FUZHU_S1_IDLE": {
+        "source_sha256": "7053119c115bd407e652ab4e987cc507a17b0711209ae6a6de9c4b9b2ddd8412",
+        "motion": "IDLE",
+        "endpoint_sha256": "7053119c115bd407e652ab4e987cc507a17b0711209ae6a6de9c4b9b2ddd8412",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          32,
+          32
+        ],
+        "generations": 1,
+        "art": "V62_PROVISIONAL_IDENTITY_AND_MOTION_ART_HOLD",
+        "seed": 2026116201,
+        "prompt_sha256": "880e34a0d7cb972886cd9ed95cac0abc7390ba70197d957de43696e4fd95b367",
+        "job_id": "89a31911-1e65-4d3a-95d1-b88fd9f4bc81",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "bceba643751e54fd02abb4fffb4d9d5974a7eb03406a8a1a69f10b2bb854700c",
+        "bytes": 12287,
+        "issue": 699,
+        "archive": "1J742f7FvZc4Q-4Qoh1GpkYe-2bWsuJ7-"
+      },
+      "FUZHU_S1_WALK": {
+        "source_sha256": "7053119c115bd407e652ab4e987cc507a17b0711209ae6a6de9c4b9b2ddd8412",
+        "motion": "WALK",
+        "endpoint_sha256": "7053119c115bd407e652ab4e987cc507a17b0711209ae6a6de9c4b9b2ddd8412",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          32,
+          32
+        ],
+        "generations": 1,
+        "art": "V62_PROVISIONAL_IDENTITY_AND_MOTION_ART_HOLD",
+        "seed": 2026116202,
+        "prompt_sha256": "95a8190059a1914bf4c90aae2cb624e9dd28ca2371e17f4e024647138e5f9fe5",
+        "job_id": "eba84dc8-78d0-482d-a71e-948fa6de0230",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "ea0078dce56f49344b5f8f782ea6e681799957827c0f51a58026ff708c15a00c",
+        "bytes": 12910,
+        "issue": 699,
+        "archive": "15yUlT-zEqoV_234rZUpGdZVgYV5vF9mn"
+      },
+      "FUZHU_S1_ATTACK": {
+        "source_sha256": "7053119c115bd407e652ab4e987cc507a17b0711209ae6a6de9c4b9b2ddd8412",
+        "motion": "ATTACK",
+        "endpoint_sha256": "7053119c115bd407e652ab4e987cc507a17b0711209ae6a6de9c4b9b2ddd8412",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          32,
+          32
+        ],
+        "generations": 1,
+        "art": "V62_PROVISIONAL_IDENTITY_AND_MOTION_ART_HOLD",
+        "seed": 2026116203,
+        "prompt_sha256": "cdea9d6886284533b110985cbebad0976ecb99650df707469a316da0ff21055e",
+        "job_id": "32f4d1d1-5179-46f6-a703-bc6635687319",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "8eae58fd7cccf5c5bdd821778f5cfb65ab9f97eaa1412404ee3dc5496808938f",
+        "bytes": 12893,
+        "issue": 699,
+        "archive": "1QkS9sX0iPAjvHDwzDjgtNS2EcjKNW2_M"
+      },
+      "LINGYU_S1_IDLE": {
+        "source_sha256": "96512aa2dceebae1499e787712eef4c137a6743ef8cc3ee2642a15163f84db39",
+        "motion": "IDLE",
+        "endpoint_sha256": "96512aa2dceebae1499e787712eef4c137a6743ef8cc3ee2642a15163f84db39",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          32,
+          32
+        ],
+        "generations": 1,
+        "art": "V62_PROVISIONAL_IDENTITY_AND_MOTION_ART_HOLD",
+        "seed": 2026116204,
+        "prompt_sha256": "cb9bdb6a0bb69bbb03c9adee68e1796162a2061755010470a742e95aefe22099",
+        "job_id": "77eabc75-74ec-4833-9585-f0f5fd54035e",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "46955f511798a531b459257959fc0b7c68e1ff0f884a60c44abbdaf1ab152b5c",
+        "bytes": 11891,
+        "issue": 700,
+        "archive": "1hZTUjk5DMDN0E952cLCpWuexxJm5OLHm"
+      },
+      "LINGYU_S1_WALK": {
+        "source_sha256": "96512aa2dceebae1499e787712eef4c137a6743ef8cc3ee2642a15163f84db39",
+        "motion": "WALK",
+        "endpoint_sha256": "96512aa2dceebae1499e787712eef4c137a6743ef8cc3ee2642a15163f84db39",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          32,
+          32
+        ],
+        "generations": 1,
+        "art": "V62_PROVISIONAL_IDENTITY_AND_MOTION_ART_HOLD",
+        "seed": 2026116205,
+        "prompt_sha256": "f7328593277707b400f6e579c1b7d1f1ce76a198e53cd9d073b076a4e2e2df18",
+        "job_id": "321ca8d1-3be0-4b32-9cd7-d9ad5d473fe8",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "0b98c5984c332e816d2df4151eb7cccad5cfc9cea836974fabee3a50a10a9d58",
+        "bytes": 11974,
+        "issue": 700,
+        "archive": "1RJosc4-PEuVfKcXDHnYYhmlh3YtezYPV"
+      },
+      "LINGYU_S1_ATTACK": {
+        "source_sha256": "96512aa2dceebae1499e787712eef4c137a6743ef8cc3ee2642a15163f84db39",
+        "motion": "ATTACK",
+        "endpoint_sha256": "96512aa2dceebae1499e787712eef4c137a6743ef8cc3ee2642a15163f84db39",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          32,
+          32
+        ],
+        "generations": 1,
+        "art": "V62_PROVISIONAL_IDENTITY_AND_MOTION_ART_HOLD",
+        "seed": 2026116206,
+        "prompt_sha256": "2c741cbc89fc89f627932aa08e43f068ea3a1f552e7862aa4b15f1c03a878505",
+        "job_id": "39b27abf-08a2-41c9-988e-bbaaf8c8d7a9",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "73491b4f500a4257f612bca7dcc0238b29549c85f677148556dc44afdb43e0c8",
+        "bytes": 11857,
+        "issue": 700,
+        "archive": "1WyPJ7pl3Uc7E0hVseKfjbSkfatEgfE-O"
+      }
+    },
+    "pack": {
+      "id": "15UiT5Ml5IPgdo5nXaasH-aO9dL3dbdFk",
+      "sha256": "2ae88a857c221857ad61c618070b47066e28f8ac3d1139bdc2e70d70fe785fd6",
+      "bytes": 163400,
+      "entries": 16
+    },
+    "sourceArchive": "1V4Xpptu98xOsmTc6nGzp80Qg2ANebmZl",
+    "sourcePreflight": 698,
+    "negative": 697,
+    "technical": {
+      "rawByteMatch": 54,
+      "alphaBinary": 54,
+      "edgeClear": 54,
+      "singleComponent": 51,
+      "disconnected": [
+        [
+          "FUZHU_S1_IDLE",
+          1
+        ],
+        [
+          "FUZHU_S1_WALK",
+          1
+        ],
+        [
+          "FUZHU_S1_WALK",
+          5
+        ]
+      ],
+      "visibleF00Deltas": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "visibleF08Deltas": [
+        1,
+        2,
+        0,
+        3,
+        7,
+        8
+      ]
+    },
+    "primaryReview": "FUZHU ATTACK readable lowered-head thrust; IDLE/WALK antler flicker and 3 disconnected frames. LINGYU tail movement visible, WALK/IDLE similar, ATTACK open-mouth/eye drift; all remain provisional. Do not claim visual approval.",
+    "independentReview": "NOT_RUN_FOR_V62",
+    "godot": "NOT_RUN_PER_OWNER",
+    "hostSkillInstall": "NOT_RUN",
+    "next": "Generate more meaningful new-family action candidates from V58 BOT KEEP sources; address antler continuity and fish motion distinction; no replay of #699/#700; continue alternative grounded KO method for WIND and WATER S3. #695 remains unknown, no replay."
   }
 }
