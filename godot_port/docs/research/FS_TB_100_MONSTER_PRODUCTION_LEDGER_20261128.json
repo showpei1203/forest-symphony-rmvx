@@ -62,7 +62,7 @@
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
     "throughput": "Preserve 30–36 real-animation round target; parallel planning and batch reviewer packets, max 3 per bounded provider wave. Raw coverage, candidate and owner approval are distinct. Do not batch-repeat broken source identities; repair only affected candidates, no unattended paid dispatch.",
-    "next": "V53: exact GET-only recovery #646; 3 anchored static source preflight #647 PASS but no paid dispatch; negative guard before new exact batch. Complete provisional APE S1/S2 missing 8 actions after identity/endpoint checks; no replay #640–645. WIND terminal guides HOLD. Keep selected baseline 185 separate from 18 provisional actual clips.",
+    "next": "V54: preserve 3 anchored static raw candidates ART HOLD, do not replay #649. #650 exact BOT review recovered; S2 WALK/RUN reject, SKILL hold, primary stricter holds retained. #651 four power specs preflight PASS, #653 negative test pending; require denial before paid dispatch. KO sidefall guides HOLD. Selected baseline 185 separate from provisional 18.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
     "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types."
   },
@@ -5352,10 +5352,11 @@
     },
     "bot": {
       "issue": 646,
-      "status": "RUNNING_READ_SAME_JOB_NO_REPLAY",
+      "status": "EXACT_EXISTING_REVIEW_RECOVERED",
       "thread": "52ba1add-b7ef-4e95-8be2-d0704fc88a96",
       "message": "f0a187b1-802a-4951-bcc1-848f7ae4b297",
-      "since": 1795929323053
+      "since": 1795929323053,
+      "readbackIssue": 650
     },
     "anchoredStatic": {
       "issue": 647,
@@ -5377,5 +5378,60 @@
       "sha256": "2132981b8432659e134627b19d3b9f0a98b7cde02dcaf19c1d4333c05993a64f"
     },
     "godot": "NOT_RUN"
+  },
+  "latestV54": {
+    "status": "THREE_ANCHORED_STATIC_ACTUAL_BOT_READBACK_COMPLETE_POWER_PREFLIGHT",
+    "actualStatic": 3,
+    "reportedGenerations": 3,
+    "newProviderMotionUnits": 0,
+    "newBaselineSlots": 0,
+    "selectedFormsAdded": 0,
+    "bot": {
+      "issue": 650,
+      "sourceIssue": 646,
+      "model": "antigravity/gemini-3.8-flash",
+      "keep": 15,
+      "reject": 2,
+      "hold": 1,
+      "rejected": [
+        "APE_S2_WALK",
+        "APE_S2_RUN"
+      ],
+      "held": [
+        "APE_S2_SKILL"
+      ],
+      "dispatch": false,
+      "rootCompleted": true,
+      "messageBound": true,
+      "oracleMatched": true,
+      "usage": "UNKNOWN"
+    },
+    "static": {
+      "issue": 649,
+      "preflight": 647,
+      "negative": 648,
+      "pack": {
+        "id": "1EidDe1m1dJFDRv2V7SnJvkTmp4EoP29z",
+        "bytes": 38189,
+        "sha256": "62a8754301e0b69ad89caa8bd6a109ecf2e67641cbaa2b85824bff5734280485"
+      },
+      "art": "HOLD",
+      "noReplay": true
+    },
+    "koGuides": {
+      "id": "1L2GdhOeghBbrzx8EEf7tXlXG6Fz1p64L",
+      "bytes": 22396,
+      "sha256": "d2a937e9084f17cd715279203c57d1d1b3e1f1454755d72767ec1f61a93de875",
+      "count": 2,
+      "art": "HOLD"
+    },
+    "power": {
+      "preflight": 651,
+      "negative": 653,
+      "status": "PREFLIGHT_PASS_NEGATIVE_PENDING_NOT_SUBMITTED",
+      "count": 4
+    },
+    "godot": "NOT_RUN",
+    "hostSkillInstall": "NOT_RUN"
   }
 }
