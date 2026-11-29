@@ -4427,7 +4427,7 @@
     }
   },
   "latestV50": {
-    "status": "ALL_21_PROVIDER_UNITS_COMPLETE_INDEPENDENT_VISUAL_PENDING",
+    "status": "21_PROVIDER_UNITS_COMPLETE_EARTH_WATER_BOT_COMPLETE_ART_HOLD",
     "newBaselineClips": 19,
     "totalProviderUnits": 21,
     "totalProviderFrames": 189,
@@ -4909,7 +4909,8 @@
       613,
       614,
       615,
-      616
+      616,
+      618
     ],
     "pendingIssue": null,
     "remainingScopes": [],
@@ -5000,7 +5001,7 @@
       "S3 charge terminal mismatch 11.15%; wing/semantic HOLD"
     ],
     "pendingProviderJobs": 0,
-    "pendingBotIssue": 618,
+    "pendingBotIssue": null,
     "windPack": {
       "id": "1uaqVBW3L3SjTGgfaZ9gzcrki_RMMRi3J",
       "sha256": "ae17bb070728917552241d3f597d23571c13c584bde07c3b2f2ffb72af6ef7c8",
@@ -5039,6 +5040,61 @@
     "moonWarnings": [
       "Both motions source F00 exact, no detached or edge; CHARGE crouch and RELEASE small pounce motion still subtle; face consistency pending. 11/13 raw slots."
     ],
-    "structure": "189 original frames, binary alpha, no edge contact; all 21 F00 exact requested source; all response payload frames exact verified. Visual and playback pending."
+    "structure": "189 original frames, binary alpha, no edge contact; all 21 F00 exact requested source; all response payload frames exact verified. Visual and playback pending.",
+    "review": {
+      "issue": 618,
+      "url": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/618#issuecomment-7248238838",
+      "receipt": {
+        "uploadHttp": 201,
+        "http": 202,
+        "phase": "SEND",
+        "rootCompleted": true,
+        "sendId": "pcbridge-fs-v50-earth-water-review-20261129-v1",
+        "elapsedSeconds": 78,
+        "credentialExport": false,
+        "observed": "EARTH_S1_CHARGE|KEEP|Head retracts into shell rim F01-F04; rigid carapace does not deform; zero added FX.\nEARTH_S1_RELEASE|KEEP|Decisive forward head snap F02-F05 with clean return to neutral stance; no FX.\nEARTH_S1_REVIVE|KEEP|Uncollapses smoothly from flat ground F01-F03 onto 4 legs; eye opens cleanly.\nEARTH_S2_CHARGE|KEEP|Head draws back into shell aperture F01-F04; legs brace, rigid shell; no FX.\nEARTH_S2_RELEASE|KEEP|Forward beak thrust strike F02-F05, recovering cleanly to standing F07-F08; no FX.\nEARTH_S2_REVIVE|KEEP|Pushes up from flat plastron F01-F04 onto 4 pillar legs; eye opens without pop.\nEARTH_S3_CHARGE|KEEP|Heavy head cranes into shell rim F01-F05; rock scutes stay rigid; zero FX.\nEARTH_S3_RELEASE|KEEP|Powerful forward jaw snap F02-F05 and clean recovery to standing; scutes rigid.\nEARTH_S3_REVIVE|KEEP|Heaves up from flat ground collapse F01-F05 to 4-leg stance; eye opens cleanly.\nWATER_S2_CHARGE|KEEP|Coils body low F02-F05; white muzzle blob removed; 4 paws firmly grounded; no FX.\nWATER_S2_KO|KEEP|Collapses flat to floor F02-F05; paws sprawl limp; eye fully shut in F07-F08.\nWATER_S2_RELEASE|REJECT|Violates no-FX rule: F01-F05 bakes bright mint green bubble loops and particle spray.\nWATER_S3_KO|KEEP|Complete grounded serpentine collapse F02-F06; belly/limbs flat; eye closed F07-F08.\nWATER_S2_MASK|KEEP|Bottom row cleanly erases mint bubble loops F01-F05; muzzle outline fully intact.",
+        "messageBound": true,
+        "nodeCount": 1,
+        "attachments": [
+          {
+            "name": "EARTH.png",
+            "bytes": 82714,
+            "sha": "9bfdced770568890f5e5c0de1ab4c90a25da203f72c00519799b76243a95b55b"
+          },
+          {
+            "name": "WATER.png",
+            "bytes": 40880,
+            "sha": "1961df564674101e1542de9fbe11498a6f6e583a4866e0786111f3e0d55d1cab"
+          },
+          {
+            "name": "WATER_MASK.png",
+            "bytes": 17814,
+            "sha": "32d9406f37212343224db4eac1f1e1b2f0b16238fcf7b929ed5c6090b52d63fa"
+          }
+        ],
+        "jobState": "completed",
+        "model": "gemini-3.8-flash",
+        "threadId": "98a382c6-cd24-466e-b236-e9c7fcda3058",
+        "reviewMode": "EXACT_PINNED_CONTACT_SHEETS_NOT_VIDEO",
+        "oracleMatched": true,
+        "providerUsage": "UNKNOWN",
+        "since": 1795912555286,
+        "dispatch": true,
+        "uploadCount": 3,
+        "status": "VISUAL_REVIEW_RECEIPT_SCHEMA_PASS",
+        "noOtherAssignments": true,
+        "messageId": "fa38d71e-596d-4bfa-b571-cd1c2e0982b9",
+        "instance": "antigravity"
+      },
+      "keeps": 13,
+      "rejects": 1,
+      "art": "HOLD",
+      "conflicts": [
+        "Earth S2 RELEASE eye brightness F04/F05 missed by BOT",
+        "Earth S3 revive return 9.44% not exact",
+        "Water S3 KO may resemble crouch; no playback certification"
+      ],
+      "scope": "13 actual clips plus one mask candidate; Wind/Moon new pair independent review NOT_RUN"
+    }
   }
 }
