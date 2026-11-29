@@ -5726,7 +5726,12 @@
     },
     "postVisual": {
       "issue": 681,
-      "status": "ISSUED_RECEIPT_PENDING"
+      "getOnlyIssue": 682,
+      "status": "ACTUAL_DISPATCH_RUNNING_NO_REPLAY",
+      "dispatch": true,
+      "attachmentSha": "0404da29c00d442eb9285f3778b8e7734c614b43edd56eb9c03b726f8f98fcdd",
+      "messageBound": true,
+      "rootCompleted": false
     },
     "providerIssues": [
       678,
