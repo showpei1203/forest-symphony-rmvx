@@ -62,7 +62,7 @@
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
     "throughput": "Owner 2026-11-29: target 60–72 real provider animation units per round; at least half allocated to new species; existing max 3 per bounded provider wave, no unattended paid dispatch, no blind retry. Planned, raw, alternate and ART approved counts separate.",
-    "next": "Confirm actual frozen visual reference pack and independent review; new genuine qualified provider stills must pass ten-axis cross-family style gate before motion. V67 rejected guides prohibited. Continue missing terminal actions only for qualified identities.",
+    "next": "Separate genuine morphology reference from style; no same-reference replay. Qualified old missing slots when available.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
     "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types.",
     "eyeArtGate": "godot_port/docs/production/FS_TB_EYE_ART_GATE_20261129.md",
@@ -6900,5 +6900,19 @@
     "baselineSlots": 190,
     "provisionalTrialMotions": 19,
     "ownerApprovedComplete": 0
+  },
+  "latestV69": {
+    "status": "ART_NG_BOTH_NO_REPLAY",
+    "actualProviderStills": 2,
+    "reportedSubscriptionGenerations": 2,
+    "actualProviderMotions": 0,
+    "independentReferenceKeep": 5,
+    "ownerRejectedNegativesHeld": 6,
+    "independentA": "REJECT",
+    "independentB": "NOT_RUN_PRIMARY_REJECT",
+    "baselineSlots": 190,
+    "provisionalTrialMotions": 19,
+    "ownerApprovedComplete": 0,
+    "next": "Separate genuine morphology reference from style; no same-reference replay. Qualified old missing slots when available."
   }
 }
