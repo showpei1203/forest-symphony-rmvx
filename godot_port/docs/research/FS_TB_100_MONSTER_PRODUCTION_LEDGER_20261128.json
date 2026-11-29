@@ -62,9 +62,10 @@
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
     "throughput": "Owner 2026-11-29: target 60–72 real provider animation units per round; at least half allocated to new species; existing max 3 per bounded provider wave, no unattended paid dispatch, no blind retry. Planned, raw, alternate and ART approved counts separate.",
-    "next": "Generate more meaningful new-family action candidates from V58 BOT KEEP sources; address antler continuity and fish motion distinction; no replay of #699/#700; continue alternative grounded KO method for WIND and WATER S3. #695 remains unknown, no replay.",
+    "next": "Eye hard gate before further motion expansion; independently review six exact eye candidates; repair eye continuity on actual frames without touching raw, develop eye-locked generation; no replay consumed V62/V63, increase parallel productive lanes.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
-    "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types."
+    "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types.",
+    "eyeArtGate": "godot_port/docs/production/FS_TB_EYE_ART_GATE_20261129.md"
   },
   "rows": [
     {
@@ -6310,5 +6311,385 @@
     "godot": "NOT_RUN_PER_OWNER",
     "hostSkillInstall": "NOT_RUN",
     "next": "Generate more meaningful new-family action candidates from V58 BOT KEEP sources; address antler continuity and fish motion distinction; no replay of #699/#700; continue alternative grounded KO method for WIND and WATER S3. #695 remains unknown, no replay."
+  },
+  "latestV63": {
+    "status": "V63_EYE_HARD_GATE_11_REAL_MOTIONS_ALL_ART_NG_6_EYE_REPAIR_CANDIDATES",
+    "actualProviderJobs": 11,
+    "actualRawFrames": 99,
+    "reportedGenerations": 11,
+    "technicalPassFrames": 99,
+    "identifiedEyeNGFrames": 57,
+    "artNGMotions": 11,
+    "ownerApproved": 0,
+    "records": {
+      "FUZHU_S1_RUN": {
+        "source_sha256": "7053119c115bd407e652ab4e987cc507a17b0711209ae6a6de9c4b9b2ddd8412",
+        "motion": "RUN",
+        "endpoint_sha256": "7053119c115bd407e652ab4e987cc507a17b0711209ae6a6de9c4b9b2ddd8412",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          32,
+          32
+        ],
+        "generations": 1,
+        "art": "ART_NG",
+        "seed": 2026116301,
+        "prompt_sha256": "8c7d496978f3fa330c97e4a6a5c60f68bc10ed881c9b2e28880658c23864168c",
+        "job_id": "fd13e5da-2ee1-4075-905a-77007a32f8ad",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "e14851d6630e001dabbaf59af581388249fe98ed7e81b8554917e79fb9c39de8",
+        "bytes": 13089,
+        "issue": 703,
+        "archive": "1aD187-QYKKERgaa_Ol668zeuXMyY2dCH",
+        "eye": "EYE_NG",
+        "ngFrames": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "reason": "Bare dot, insufficient eye detail; F06 stretch"
+      },
+      "FUZHU_S1_HURT": {
+        "source_sha256": "7053119c115bd407e652ab4e987cc507a17b0711209ae6a6de9c4b9b2ddd8412",
+        "motion": "HURT",
+        "endpoint_sha256": "7053119c115bd407e652ab4e987cc507a17b0711209ae6a6de9c4b9b2ddd8412",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          32,
+          32
+        ],
+        "generations": 1,
+        "art": "ART_NG",
+        "seed": 2026116302,
+        "prompt_sha256": "885d5cc409c8309edf92deaa2f5d408b8514ebb6cd5dc3e3f2f4153371cce7b9",
+        "job_id": "e951474b-ac21-48d7-9fe9-cee902ba0458",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "dad51bf9fb3db6773c93ccf3ba0406fa6412e1fbaa579188d10573c459548740",
+        "bytes": 12926,
+        "issue": 703,
+        "archive": "1qx_yXXr5a5m-NiLqRtq978m_GNRa_F5y",
+        "eye": "EYE_NG",
+        "ngFrames": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "reason": "Bare dot insufficient eye cluster; antler deformation"
+      },
+      "FUZHU_S1_GUARD": {
+        "source_sha256": "7053119c115bd407e652ab4e987cc507a17b0711209ae6a6de9c4b9b2ddd8412",
+        "motion": "GUARD",
+        "endpoint_sha256": "7053119c115bd407e652ab4e987cc507a17b0711209ae6a6de9c4b9b2ddd8412",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          32,
+          32
+        ],
+        "generations": 1,
+        "art": "ART_NG",
+        "seed": 2026116303,
+        "prompt_sha256": "6529b859c9b35f75049759901d941c8e54ca2840b6d187ef723639cb7064a84a",
+        "job_id": "5b3973b0-3ef0-490b-bb7e-f4a91b01879f",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "651bd5a79ce5906cc80392cee5db3dba7a6dd4453bbe60c7c735f2a3c4239067",
+        "bytes": 12724,
+        "issue": 703,
+        "archive": "1iqB-KpJ2LOhh9ZrUDH8c6CIX8Fo7lpab",
+        "eye": "EYE_NG",
+        "ngFrames": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "reason": "Bare dot; shape drifts F01/F02/F06"
+      },
+      "LINGYU_S1_RUN": {
+        "source_sha256": "96512aa2dceebae1499e787712eef4c137a6743ef8cc3ee2642a15163f84db39",
+        "motion": "RUN",
+        "endpoint_sha256": "96512aa2dceebae1499e787712eef4c137a6743ef8cc3ee2642a15163f84db39",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          32,
+          32
+        ],
+        "generations": 1,
+        "art": "ART_NG",
+        "seed": 2026116309,
+        "prompt_sha256": "18ba474b60231e2617b9a0ab9ba5e0870a2248b7c199c3b5e21a739f19ee3d5f",
+        "job_id": "25cc19a2-6167-493e-b578-486c9406990d",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "a8404a6b41070148856a0a2c09d8db629e9181045499d3090fbcbe8bb5b5c6ff",
+        "bytes": 12284,
+        "issue": 704,
+        "archive": "12MJgzHJn7L6gyJFNMAVw9Jk1diWG-Ju6",
+        "eye": "EYE_NG",
+        "ngFrames": [
+          2,
+          6
+        ],
+        "reason": "Vertical eye deformation"
+      },
+      "LINGYU_S1_HURT": {
+        "source_sha256": "96512aa2dceebae1499e787712eef4c137a6743ef8cc3ee2642a15163f84db39",
+        "motion": "HURT",
+        "endpoint_sha256": "96512aa2dceebae1499e787712eef4c137a6743ef8cc3ee2642a15163f84db39",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          32,
+          32
+        ],
+        "generations": 1,
+        "art": "ART_NG",
+        "seed": 2026116310,
+        "prompt_sha256": "6e7680bd7fee1637fd473258fdb1bb1ebb059db50d9c77643843f6bacb8c24f5",
+        "job_id": "a6426d73-834c-45d3-9f5c-69b90452b011",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "c1ff7c8981685f5e836ff44ffb23be1a4888a3801eb3e718152e5fef2a6c3be8",
+        "bytes": 11430,
+        "issue": 704,
+        "archive": "1wGfo9EocZmoxGUlJtvTO2jGcW-BEIxO4",
+        "eye": "EYE_NG",
+        "ngFrames": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "reason": "Indistinct line, closed eyelid detail insufficient"
+      },
+      "LINGYU_S1_GUARD": {
+        "source_sha256": "96512aa2dceebae1499e787712eef4c137a6743ef8cc3ee2642a15163f84db39",
+        "motion": "GUARD",
+        "endpoint_sha256": "96512aa2dceebae1499e787712eef4c137a6743ef8cc3ee2642a15163f84db39",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          32,
+          32
+        ],
+        "generations": 1,
+        "art": "ART_NG",
+        "seed": 2026116311,
+        "prompt_sha256": "67d7924e2fa40434a5a5656d62c8f3b771dc36970c089d5a27c16adb8f9bdef9",
+        "job_id": "ffb22b88-3e9e-4de5-b2ae-99519846374f",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "f9318d823c8ef4ab24b489de2d65063ceedc54332af7c1d5fbd81bf171ed8a53",
+        "bytes": 11974,
+        "issue": 704,
+        "archive": "1WwLFLX2-qrZPU29nYXUHQCoKdn2HqPWN",
+        "eye": "EYE_NG",
+        "ngFrames": [
+          2,
+          4,
+          5
+        ],
+        "reason": "Eye cluster collapses or fragments"
+      },
+      "LINGYU_S1_SKILL": {
+        "source_sha256": "96512aa2dceebae1499e787712eef4c137a6743ef8cc3ee2642a15163f84db39",
+        "motion": "SKILL",
+        "endpoint_sha256": "96512aa2dceebae1499e787712eef4c137a6743ef8cc3ee2642a15163f84db39",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          32,
+          32
+        ],
+        "generations": 1,
+        "art": "ART_NG",
+        "seed": 2026116312,
+        "prompt_sha256": "76460ed29b3900910f4e89be53883a831315b4fcff20fa416ae8b838f4053872",
+        "job_id": "377dd033-e406-4a83-b26c-6f54d6830fc2",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "ff72bf1d2454ba43851c8677c31772c4cc72ef3328a8d9e4da1fc54bfa258a71",
+        "bytes": 11938,
+        "issue": 705,
+        "archive": "1FtxRJv4JDk50y5s40hB5z2cTORvAlw76",
+        "eye": "EYE_NG",
+        "ngFrames": [
+          4
+        ],
+        "reason": "Pupil lost into yellow bar"
+      },
+      "LINGYU_S1_STUN": {
+        "source_sha256": "96512aa2dceebae1499e787712eef4c137a6743ef8cc3ee2642a15163f84db39",
+        "motion": "STUN",
+        "endpoint_sha256": "96512aa2dceebae1499e787712eef4c137a6743ef8cc3ee2642a15163f84db39",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          32,
+          32
+        ],
+        "generations": 1,
+        "art": "ART_NG",
+        "seed": 2026116313,
+        "prompt_sha256": "305d4d1f295027f3d8744de7a46dceeba0e939adf660a9e89b805608bf083df4",
+        "job_id": "090477ae-29b2-48ae-a5c2-a62046be24ec",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "08cc6d0a45700fcf745a5fe873bba2b39b74f8fcdb113dba728377acd76febbf",
+        "bytes": 12114,
+        "issue": 705,
+        "archive": "1vZYJD6HHyV68OIEWktoGBgtFrjZxFza4",
+        "eye": "EYE_NG",
+        "ngFrames": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "reason": "Eye shape and blocks split"
+      },
+      "LINGYU_S1_TAUNT": {
+        "source_sha256": "96512aa2dceebae1499e787712eef4c137a6743ef8cc3ee2642a15163f84db39",
+        "motion": "TAUNT",
+        "endpoint_sha256": "96512aa2dceebae1499e787712eef4c137a6743ef8cc3ee2642a15163f84db39",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          32,
+          32
+        ],
+        "generations": 1,
+        "art": "ART_NG",
+        "seed": 2026116314,
+        "prompt_sha256": "a9619f09265757e478ea0b48f2cee3353fc389b041357cbccdb21ceca0bbea4b",
+        "job_id": "9fa4e953-c95c-4882-a190-6f04ea655dcc",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "d0ca0168a148ee01c205753d5a415d4a58eff21e05e90cf32cc7605face6329d",
+        "bytes": 11883,
+        "issue": 705,
+        "archive": "1uHMnNtjzNc9ECwxz6bRbCDqnyTK3KpiX",
+        "eye": "EYE_NG",
+        "ngFrames": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "reason": "Yellow slit without stable pupil"
+      },
+      "LINGYU_S1_CHARGE": {
+        "source_sha256": "96512aa2dceebae1499e787712eef4c137a6743ef8cc3ee2642a15163f84db39",
+        "motion": "CHARGE",
+        "endpoint_sha256": "96512aa2dceebae1499e787712eef4c137a6743ef8cc3ee2642a15163f84db39",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          32,
+          32
+        ],
+        "generations": 1,
+        "art": "ART_NG",
+        "seed": 2026116315,
+        "prompt_sha256": "876f8a1c1ee176dfd50d9d68123b1d7af1b021a03e5d8f108e0a61995c01b21c",
+        "job_id": "8fd4c9cc-e819-4d0d-9099-8e2db415a6d6",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "126b867adf5145f669bcccef061979dad625a8859ffe2903659ba73107120f0f",
+        "bytes": 11468,
+        "issue": 706,
+        "archive": "17DrAtlK7vlx82LKYadmDs97AObA3Cdsi",
+        "eye": "EYE_NG",
+        "ngFrames": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "reason": "Eye collapses to indistinct dash"
+      },
+      "LINGYU_S1_RELEASE": {
+        "source_sha256": "96512aa2dceebae1499e787712eef4c137a6743ef8cc3ee2642a15163f84db39",
+        "motion": "RELEASE",
+        "endpoint_sha256": "96512aa2dceebae1499e787712eef4c137a6743ef8cc3ee2642a15163f84db39",
+        "provider_frames": 9,
+        "unique_pngs": 9,
+        "size": [
+          32,
+          32
+        ],
+        "generations": 1,
+        "art": "ART_NG",
+        "seed": 2026116316,
+        "prompt_sha256": "14ab890e53232977aa03a0506b6be091c31db40daa7844951aa4d29f3db8b184",
+        "job_id": "a23aa671-3832-4b7c-a0e1-87abd757435a",
+        "status": "PROVIDER_FRAMES_SAVED",
+        "zip_sha256": "8bf6420bc1cfc1987b3e58ca89c17d668b0b1071153fe7c1440821f49201e0b2",
+        "bytes": 12026,
+        "issue": 706,
+        "archive": "18WoN_6o6_pT2VSs1ck5RXYcWOj5uvlPM",
+        "eye": "EYE_NG",
+        "ngFrames": [
+          2,
+          3
+        ],
+        "reason": "Pupil disappears into yellow bar"
+      }
+    },
+    "pack": {
+      "id": "1wn8EB6TCyjyvWJKhknz5iqgc4mwmFeB5",
+      "sha256": "cab816b42fca1d50e5a34761c3301fc206044f2a044bc08befc66a1f975f8680",
+      "bytes": 395206,
+      "entries": 27
+    },
+    "eye": {
+      "id": "1hDmIkFaJ6yMtvsegYkxBjm8aP3B9oecQ",
+      "sha256": "f1231828ecfa4d4a6c45c3ba593bcbb1afeefe3aaa63fe96f6d5de49d54dde68",
+      "bytes": 42297,
+      "entries": 15,
+      "changedRGB": {
+        "FUZHU_S1": 8,
+        "FUZHU_S2": 13,
+        "FUZHU_S3": 23,
+        "WIND_S1": 4,
+        "WIND_S2": 9,
+        "WIND_S3": 15
+      }
+    },
+    "identityAuditRows": 15,
+    "rule": "godot_port/docs/production/FS_TB_EYE_ART_GATE_20261129.md",
+    "deferred": [
+      "FUZHU_S1_SKILL",
+      "FUZHU_S1_STUN",
+      "FUZHU_S1_TAUNT",
+      "FUZHU_S1_CHARGE",
+      "FUZHU_S1_RELEASE"
+    ],
+    "deferredReason": "Owner eye gate: original FUZHU S1 bare dark dot insufficient detail; defer five until source repair accepted",
+    "independentReview": "NOT_RUN",
+    "godot": "NOT_RUN_PER_OWNER",
+    "skillSourceUpdated": true,
+    "skillHostInstall": "NOT_RUN",
+    "newBaselineSlots": 0,
+    "next": "Eye hard gate before further motion expansion; independently review six exact eye candidates; repair eye continuity on actual frames without touching raw, develop eye-locked generation; no replay consumed V62/V63, increase parallel productive lanes."
   }
 }
