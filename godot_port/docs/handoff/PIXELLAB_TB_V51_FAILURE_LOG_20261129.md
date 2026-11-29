@@ -1,0 +1,6 @@
+# V5.1 offline checkpoint failure log — 2026-11-29
+- All original V49/V50 paid scopes consumed, receipts re-read, no replay; 42 distinct jobs and 378 provider PNG exact. Seven outer archive SHA/CRC and inner SHA/CRC verified. Two V49 Water S3 RELEASE frames touch edge (F03/F04); do not approve structurally.
+- #604 existing reply only, 9 Moon KEEP but label mismatch and oracle false. Actual Moon V49 face drift in WALK/GUARD, RUN motion insufficient, V50 charge/release similar; no new BOT review.
+- EARTH S2 RELEASE eye highlight expanded white F04/05/06; six exact source-colored pixel replacements, same alpha and pose, only three edited frames, unedited PNG bytes unchanged. Candidate not the prior RUN repair. SHA/CRC verified private Drive delivery with no sharing change. See current Handoff for both evidence links.
+- EARTH S3 REVIVE return mismatch and WATER S3 KO collapse ambiguous, no blind revive from rejected terminal. Wind S1 weak release, S3 join/return HOLD. FIRE face and Earth RUN still pending. 
+- New producer scope for V51 not present in reviewed dispatcher, no new provider submissions, no automatic spend. 36-slot conditional plan, no new selected identities. Independent new visual review, Godot, host skill install NOT_RUN. No complete owner-approved 13-action form. No billing verification.
