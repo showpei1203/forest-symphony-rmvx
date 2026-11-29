@@ -1,3 +1,9 @@
+## 2026-11-29 | Owner eye-proportion refinement (after V65)
+- Q-style eyes must remain moderate and species-appropriate; S1 can be more rounded/expressive, S2 intermediate, S3 mature and proportionate with reduced juvenile chibi impression where appropriate. PMD evolutionary families remain the style reference. No fixed universal ratio, no mandatory tiny or angry adult eyes; preserve readability and stage identity.
+- Active eye ART gate and canonical fs-monster-evolution Skill source updated and exact readback verified. Re-review provisional forms at native size side by side before motion expansion. Hold prior oversized or forced-open-eye prompts for revision. This is a design rule update only; no new generation, image editing, independent art review, host install, Godot or approval. V65 counts and receipts unchanged.
+
+---
+
 ## V65 | 2026-11-29 | expression-aware repair and provider recovery
 - Five existing-motion derivative candidates, 45 candidate frames, 13 manually targeted frames, 59 changed RGB pixels versus original, exact original alpha/scale and source archives preserved. Prior V64 independent review applied only to V64; V65 new independent review NOT_RUN. Remaining expression transition/anatomy defects ART_HOLD.
 - Official read-only provider balance/MCP recovered; existing unsubmitted bounded FUZHU_B produced two actual animations (CHARGE, RELEASE), 18 exact raw PNGs, two reported subscription generations; neither promoted. Raw source/CRC, byte identity, binary alpha, native size, connectivity and edges verified. Visual eye-detail drift during charge/release remains ART_HOLD. No blind replay. Remaining six V64 trials held for fresh suitable prompts and scope; one old prompt prohibits squint, conflicting with current expression direction.
