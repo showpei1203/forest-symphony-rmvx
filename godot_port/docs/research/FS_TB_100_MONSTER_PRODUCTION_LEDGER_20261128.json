@@ -62,7 +62,7 @@
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
     "throughput": "Owner 2026-11-29: target 60–72 real provider animation units per round; at least half allocated to new species; existing max 3 per bounded provider wave, no unattended paid dispatch, no blind retry. Planned, raw, alternate and ART approved counts separate.",
-    "next": "Eye hard gate before further motion expansion; independently review six exact eye candidates; repair eye continuity on actual frames without touching raw, develop eye-locked generation; no replay consumed V62/V63, increase parallel productive lanes.",
+    "next": "Use Q-eye design, not square oversized universal stamp. Independently review actual repaired frames and static sources, preserve expression and eye position, fix remaining anatomy. Resume PixelLab only after healthy read-only balance; no blind replay, eight scoped candidates remain not generated. Increase production across diverse readable-eye identities.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
     "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types.",
     "eyeArtGate": "godot_port/docs/production/FS_TB_EYE_ART_GATE_20261129.md"
@@ -6691,5 +6691,139 @@
     "skillHostInstall": "NOT_RUN",
     "newBaselineSlots": 0,
     "next": "Eye hard gate before further motion expansion; independently review six exact eye candidates; repair eye continuity on actual frames without touching raw, develop eye-locked generation; no replay consumed V62/V63, increase parallel productive lanes."
+  },
+  "latestV64": {
+    "status": "V64_PMD_Q_EYE_7_STATIC_17_MOTION_REPAIRS_ART_HOLD_PROVIDER_BALANCE_503",
+    "ownerDirection": "PMD-inspired chibi eyes, readable detail; increase actual production and parallel primary repair",
+    "reference": {
+      "id": "1p1itnEuUnbZkqe6pRy012tZk8GIR-Avh",
+      "sha256": "d9d8d4fb292e0122d02acdba497ead947217fb4ec19be117bee1b1bfad32c004",
+      "actualOriginalSpritesReviewed": 3,
+      "copyPixels": false
+    },
+    "packs": [
+      {
+        "name": "V64 initial master",
+        "id": "1eOmW3ktvQ0pDESUnXwJXu_r5UzBgRAaR",
+        "bytes": 1714,
+        "sha256": "a592a8c9a98d7e044fbfc8f05199ca7a946d7f3c02b81947dbaf153e95994756",
+        "entries": 3
+      },
+      {
+        "name": "V64 initial eye lock",
+        "id": "10w6f3-b2TKT0VxlaYMQiLjuO-AxIVrxC",
+        "bytes": 558838,
+        "sha256": "394b57e12d082aec21f769c1ffd767d6cf81b5a3fdf0d882c5547ebfbbc644db",
+        "entries": 192
+      },
+      {
+        "name": "V64 Q static",
+        "id": "1-exYsSJ3qtAr6bFZArBB_z8pdFnYHBL4",
+        "bytes": 46635,
+        "sha256": "e39847077aa3911ed212d0a0f8f156b85b2e00689fe9855e14afd9a33136ac33",
+        "entries": 17
+      },
+      {
+        "name": "V64 Q motion",
+        "id": "1XK7ZmHjkKU8IEDmR4veWTwwNwjIPuT0v",
+        "bytes": 554442,
+        "sha256": "852d9555dd8f1fce25d2b0d2db07d31e544d30da17373aa7359e4f3269033a78",
+        "entries": 191
+      },
+      {
+        "name": "V64 Q expression",
+        "id": "1QgkXditcyTnLdf-bFpcJIbdkx8pFsxms",
+        "bytes": 37664,
+        "sha256": "1bf28968583b1cc589b22662b83a95f582a8e58198a8eb8f512afb1052b45088",
+        "entries": 12
+      }
+    ],
+    "initial": {
+      "oneMaster": 1,
+      "derivedClips": 17,
+      "derivedFrames": 153,
+      "changedRGB": 917,
+      "supersededStyle": true
+    },
+    "q": {
+      "staticCandidates": 7,
+      "staticChangedRGB": 147,
+      "staticAlphaUnchanged": true,
+      "motionCandidates": 17,
+      "derivedFrames": 153,
+      "motionChangedRGB": 2569,
+      "tracked": 153,
+      "alphaUnchanged": true,
+      "expressionVariants": 8,
+      "expressionChangedRGB": 88
+    },
+    "actualNewProviderJobs": 0,
+    "actualNewRawFrames": 0,
+    "newBaselineSlots": 0,
+    "provider": {
+      "negative": 707,
+      "preflight": 708,
+      "attempt": 709,
+      "status": "HOLD_NO_REPLAY_HTTP_503",
+      "sourcePreflightPassed": true,
+      "topLevelBalanceGetFailed": true,
+      "noReservationOnInspectedDrivePage": true,
+      "actualPostCount": 0,
+      "plannedTrialSlots": 8,
+      "unsubmittedOtherWaves": 5,
+      "producer": "67cb6971cb027843e895af572e63b3753bccf54b",
+      "wrapper": "cc7a21e8a35dd28ad7329e4419acffb3e21680ac"
+    },
+    "bot": {
+      "createHttp": 201,
+      "providerUsage": "UNKNOWN",
+      "since": 1795949426616,
+      "status": "Q_EYE_VISUAL_RECEIPT_PASS",
+      "model": "gemini-3.8-flash",
+      "credentialExport": false,
+      "dispatch": true,
+      "review": "FUZHU_S1|KEEP|PMD dark contour, crisp top-left highlight, dark pupil, warm iris; cleanly placed in SE 3/4 face\nFUZHU_S2|KEEP|Readable dark border, 2x2 specular highlight, amber iris; correct facial position relative to antlers\nFUZHU_S3|KEEP|Fixes washed-out missing eye; distinct dark contour, bright highlight, warm iris restore facial clarity\nWIND_S1|KEEP|Adds bright top-left specular pixel, black pupil, vivid orange iris; high contrast against dark scales\nWIND_S2|KEEP|Crisp dark contour, clear highlight, vibrant orange iris; sharp eye readability on dark wyvern head\nWIND_S3|KEEP|Sharp orange iris with white specular highlight and dark contour; resolves faint slit on dragon head\nLINGYU_S1|KEEP|Cute PMD eye with clear highlight, dark pupil, amber iris; replaces flat staring eye on round fish body\nFUZHU_MOTIONS|REJECT|HURT F03-F04 ghost eye below raw slit; GUARD F02 and IDLE F03 open eye overwrites closed blink/brace slits\nLINGYU_MOTIONS|REJECT|HURT F02-F04 and STUN F02-F07 overwrite closed/wincing slits with static open Q-eye, losing hit/stun expressions",
+      "instance": "antigravity",
+      "noOtherAssignments": true,
+      "sendId": "pcbridge-fs-v64-q-eye-review-20261129-v1",
+      "emptyThread": true,
+      "elapsedSeconds": 87,
+      "threadId": "969cc983-b56d-4268-9319-bc205d1870d9",
+      "oracleMatched": true,
+      "messageId": "366e5cfa-69c0-4e1e-8a92-23d342387381",
+      "attachments": [
+        {
+          "uploadHttp": 201,
+          "name": "STATIC.png",
+          "bytes": 30448,
+          "sha": "4d42fbe596c7d36f4c75a5abae73acbf8e02259e0f1946b919575c662e9bf2f3"
+        },
+        {
+          "uploadHttp": 201,
+          "name": "FUZHU.png",
+          "bytes": 44106,
+          "sha": "71a9ae6038b66d522e04f59dac11ca6e9db6fe998cc63d30195d9bce07511b25"
+        },
+        {
+          "uploadHttp": 201,
+          "name": "LINGYU.png",
+          "bytes": 74507,
+          "sha": "b894826bb91677845d3630e50623987ed983d1f6ad811a47f2e5ab316916beb5"
+        }
+      ],
+      "rootCompleted": true,
+      "messageBound": true,
+      "jobState": "completed",
+      "http": 202,
+      "issue": 712,
+      "negative": 710,
+      "parseFailedBeforeDispatch": 711,
+      "correctedWrapper": "37edd29e7509fe5688c7ba7f52973a9f9d494631"
+    },
+    "ownerApproved": 0,
+    "skillSourceUpdated": true,
+    "skillHostInstall": "NOT_RUN",
+    "godot": "NOT_RUN_PER_OWNER",
+    "next": "Use Q-eye design, not square oversized universal stamp. Independently review actual repaired frames and static sources, preserve expression and eye position, fix remaining anatomy. Resume PixelLab only after healthy read-only balance; no blind replay, eight scoped candidates remain not generated. Increase production across diverse readable-eye identities."
   }
 }
