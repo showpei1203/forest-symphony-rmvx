@@ -62,7 +62,7 @@
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
     "throughput": "Owner 2026-11-29: target 60–72 real provider animation units per round; at least half allocated to new species; existing max 3 per bounded provider wave, no unattended paid dispatch, no blind retry. Planned, raw, alternate and ART approved counts separate.",
-    "next": "Separate genuine morphology reference from style; no same-reference replay. Qualified old missing slots when available.",
+    "next": "Recover existing #736; fresh qualified source/terminal motion paths, no replay.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
     "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types.",
     "eyeArtGate": "godot_port/docs/production/FS_TB_EYE_ART_GATE_20261129.md",
@@ -6914,5 +6914,19 @@
     "provisionalTrialMotions": 19,
     "ownerApprovedComplete": 0,
     "next": "Separate genuine morphology reference from style; no same-reference replay. Qualified old missing slots when available."
+  },
+  "latestV70": {
+    "status": "LEOPARD_NATIVE_PROVIDER_ART_HOLD",
+    "actualProviderStills": 1,
+    "failedProviderPosts": 1,
+    "reportedSubscriptionGenerations": 1,
+    "failedCharge": "UNKNOWN",
+    "actualProviderMotions": 0,
+    "baselineSlots": 190,
+    "provisionalTrialMotions": 19,
+    "ownerApprovedComplete": 0,
+    "guideReview": "TWO_KEEP_GUIDE_ONLY",
+    "postreview": "ISSUE_SUBMITTED_RECEIPT_PENDING",
+    "next": "Recover existing #736; fresh qualified source/terminal motion paths, no replay."
   }
 }
