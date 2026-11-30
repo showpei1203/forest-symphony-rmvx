@@ -7982,7 +7982,7 @@
     "wrapperCommit": "67c22ee55f21f15931d9ab106507c79547653cee",
     "workflowCommit": "4c1876788634868d0b4dde100b95bf083bbe187a",
     "dedicatedPreflightIssue": 862,
-    "paidRunEnabled": false,
+    "paidRunEnabled": true,
     "actualProviderStills": 0,
     "actualProviderMotions": 0,
     "reportedGenerations": 0,
@@ -7997,6 +7997,235 @@
     },
     "liveRouteCandidateBlob": "dd327936641ab3288cfdfe8586a1dbf852a2591c",
     "routeReviewIssue": 866,
-    "routeReview": "PENDING"
+    "routeReview": "PASS",
+    "routeReadIssue": 873
+  },
+  "latestV92": {
+    "status": "WAVE_A_AUTONOMOUS_COMPLETE_WAVE_B_PREFLIGHT_PASS_REVIEW_PENDING",
+    "reviewIssue": 873,
+    "firstWaveIssue": 875,
+    "actualProviderStills": 8,
+    "actualProviderMotions": 0,
+    "reportedGenerations": 8,
+    "newBaselineSlots": 0,
+    "balance": 2522.6,
+    "cap": 24,
+    "firstWaveReceipt": {
+      "status": "BATCH_REPORT",
+      "reason": "COMPLETE",
+      "saved": 8,
+      "newPosts": 8,
+      "totalGenerations": 8,
+      "remainingExpected": 2522.6,
+      "art": "HOLD",
+      "results": [
+        {
+          "id": "JADE_BISON_LEGEND_R1",
+          "original": "JADE_BISON_LEGEND",
+          "sourceSHA256": "dbfccc56b6090abaa7cae3f989e289a5687afd4cc8908e016d8f196eb91e79be",
+          "payloadSHA256": "c7c814e221408f2641c79c190c0bcad9df61cff32502e9f6b4f2e0a878303681",
+          "rawSHA256": "660e1d578d97bd2c4b4a7ae8a5c98d21fbc4edb066e4bcda9412342d2836c483",
+          "pngSHA256": "ca8487f668542269a966714ea2e3d079eba1f859bc1149bc521ca27c1ef64e76",
+          "generations": 1,
+          "technical": {
+            "binary_alpha": true,
+            "edge_clear": true,
+            "opaque_pixels": 8516
+          },
+          "art": "HOLD",
+          "archiveSHA256": "38ed6f5c6f0690fbf2023794f42d619752efa211f76dcf55d11c196ce05397a0"
+        },
+        {
+          "id": "MOONSTONE_IBIS_LEGEND_R1",
+          "original": "MOONSTONE_IBIS_LEGEND",
+          "sourceSHA256": "d95c0912106fc9a1c1b7185297e7e7144075d1a66a97eb5e81e8cb8d8747a875",
+          "payloadSHA256": "886fac8c21fec0387013ba7584993834ecbef43be153bbb4464312918fbd9867",
+          "rawSHA256": "2c8b22032515af2de41aae0ab63c0f6bdae84f9dc08269b615939320f9ce1526",
+          "pngSHA256": "88492a7fab1af33ecfe29ef085171b23c8e2087b32d2c9cc8903f02e260af182",
+          "generations": 1,
+          "technical": {
+            "binary_alpha": true,
+            "edge_clear": true,
+            "opaque_pixels": 1125
+          },
+          "art": "HOLD",
+          "archiveSHA256": "22c814e3534513bc16c27ad5ac7b94954d93705902a37b53166474c9865a8842"
+        },
+        {
+          "id": "SANDGLASS_TORTOISE_LEGEND_R1",
+          "original": "SANDGLASS_TORTOISE_LEGEND",
+          "sourceSHA256": "b003a6c7a8119bc106601e60080d9d5465ab62e9df249e739ef213af1cc5c16b",
+          "payloadSHA256": "cd0a3ac3e35e9d54c4cc19ed3bf37e0f50eb47f78146460e41aeb456a1815e4f",
+          "rawSHA256": "05464751b7963e1a28ff64d315eed995b33ae2d66d281b634ff1d2ffae9f3716",
+          "pngSHA256": "018bd64fde89de41781953044da03440ea2d25dbbdeda511320a9bbf3d2f5ed3",
+          "generations": 1,
+          "technical": {
+            "binary_alpha": true,
+            "edge_clear": true,
+            "opaque_pixels": 7027
+          },
+          "art": "HOLD",
+          "archiveSHA256": "0c5ceee589f7105748d6e64caf8957c24ad842601bc2bd719cd0764d3c1bc7c1"
+        },
+        {
+          "id": "OBSIDIAN_ORCA_LEGEND_R1",
+          "original": "OBSIDIAN_ORCA_LEGEND",
+          "sourceSHA256": "22484b069ee829465db9c38b49eb0380754eab8b639f9962930f538ad039bb44",
+          "payloadSHA256": "c53030d7f66f013ac0ba8eecb958de32e40fdb2755cd16e20a6fea7520580901",
+          "rawSHA256": "4f95d9037ebed22d6a80e1316be1702f1b1f9572c15fdc55a17d1a1ec4d81cca",
+          "pngSHA256": "4b1af04556bf6986e002cb878d8035f0f7c9126240faf2d1f0aed15cb003c20c",
+          "generations": 1,
+          "technical": {
+            "binary_alpha": true,
+            "edge_clear": true,
+            "opaque_pixels": 3940
+          },
+          "art": "HOLD",
+          "archiveSHA256": "38b6e21509b00b930c971c81be5685a3b7537f89aa459290d99fb6c75143ee79"
+        },
+        {
+          "id": "EMBER_SILK_MOTH_LEGEND_R1",
+          "original": "EMBER_SILK_MOTH_LEGEND",
+          "sourceSHA256": "35fe38e183e9841ea7cbad2abf18ff93413edd32aa516f8c8b439c548dbcaa80",
+          "payloadSHA256": "1eeeb528a9a7db20ee01e0d762487de8a80f6a81394c1cc46f40056df5cf07f9",
+          "rawSHA256": "ce74227aa27e6d99dd659290e7c2cde88f0da0b3921179d4fb72e6f2fc4d3503",
+          "pngSHA256": "983217cdea4e1d358aec2b3aefb6aa5d0328e1c0f0a7d4a45684a63d908a5d1e",
+          "generations": 1,
+          "technical": {
+            "binary_alpha": true,
+            "edge_clear": true,
+            "opaque_pixels": 2447
+          },
+          "art": "HOLD",
+          "archiveSHA256": "9a2f7692b52cb2acc2bcc78517057476211de6811158b33de505fae1b4ac39de"
+        },
+        {
+          "id": "TUNDRA_MUSKOX_ELITE_R1",
+          "original": "TUNDRA_MUSKOX_ELITE",
+          "sourceSHA256": "b9add245ff8ea8241f60177d970790112d7e8376162f4a92859cf6996c241f94",
+          "payloadSHA256": "c22011cbb0e5748888263e86afa0a655be8e290945a7745521495ed4f4462a45",
+          "rawSHA256": "f71c35af16204e2cfc5976eb906886315f52a801e68d52299b1def585dadb6f5",
+          "pngSHA256": "abced492fb18c8a8be1ea43c84a81baf1688b046f26936d19d70fe13727a5138",
+          "generations": 1,
+          "technical": {
+            "binary_alpha": true,
+            "edge_clear": true,
+            "opaque_pixels": 1485
+          },
+          "art": "HOLD",
+          "archiveSHA256": "153fd05ea7ed6ea9b40332601fba7989cf14745c20d66edadb2238967be1c524"
+        },
+        {
+          "id": "VERMILION_SUN_HORSE_LEGEND_R1",
+          "original": "VERMILION_SUN_HORSE_LEGEND",
+          "sourceSHA256": "39941b85dc1f7b05b303f66231c15bc52ee1f70a0197cbafa030d93128d354fe",
+          "payloadSHA256": "25a979455f4fec7cc12c5dbcc6f6f67ddc158ce2cb44b8ee5c40effed4bad339",
+          "rawSHA256": "b623b3e6c126078ccbfd843c5d7757adeb29d8fad38f7ae2f08d33c637b2a213",
+          "pngSHA256": "05bb5c2fcb488d84629535eda0621ffe52256ef0e916f544c80e3ed01805d1a5",
+          "generations": 1,
+          "technical": {
+            "binary_alpha": true,
+            "edge_clear": true,
+            "opaque_pixels": 4875
+          },
+          "art": "HOLD",
+          "archiveSHA256": "2cf2a989b4f8d2faf98658657d14b6da5062fdd36d7d6c2432480e4262f3e717"
+        },
+        {
+          "id": "SAPPHIRE_HAMMERHEAD_LEGEND_R1",
+          "original": "SAPPHIRE_HAMMERHEAD_LEGEND",
+          "sourceSHA256": "4bf049e82045cf173c8ca1e8b92f9191b97f58d05f561d7c77e314bc04d3ba48",
+          "payloadSHA256": "c4980af41f3867f61366e0518a2a0ea02e0ca44f5bb8430fe00d34934104fbb2",
+          "rawSHA256": "80279841a0f84207eb6baa4880a45cd91c18261e0260c8b7fb37b0a72ca45b21",
+          "pngSHA256": "00f9b2f381dd416235854f963789290e6b5b11792ea7bfde8d9c76864826a406",
+          "generations": 1,
+          "technical": {
+            "binary_alpha": true,
+            "edge_clear": true,
+            "opaque_pixels": 2456
+          },
+          "art": "HOLD",
+          "archiveSHA256": "28531137881601542bf6e2124e0b37935992f0ea2a22ada5ba098d1b44bd2379"
+        }
+      ],
+      "bundleSHA256": "c63f853908aaeae15c8aa8281bdb239e49eb3923b4eaecf23bdba15e244c5442",
+      "bundleBytes": 67797
+    },
+    "privateDriveFolder": "1C5fURVyEaYglMVSk4DUU9Z1CS0L_mz_j",
+    "bundleDriveId": "1ZNLrLoW9WkWo8UI1_IQGX8zqiE4mB9OB",
+    "independentCloudQA": "PASS exact raw SHA CRC alpha and edge 8/8",
+    "primaryArt": {
+      "status": "ALL_HOLD_NO_APPROVAL",
+      "ng": 6,
+      "hold": 2,
+      "rows": [
+        {
+          "id": "JADE_BISON_LEGEND_R1",
+          "verdict": "NG",
+          "reason": "Head lower-left, SW; extra box not visible in new candidate, eye clearer. Direction still fails.",
+          "pngSHA256": "ca8487f668542269a966714ea2e3d079eba1f859bc1149bc521ca27c1ef64e76"
+        },
+        {
+          "id": "MOONSTONE_IBIS_LEGEND_R1",
+          "verdict": "HOLD",
+          "reason": "Right-facing profile and small occupied area; legs thin, lacks mature mineral/detail character; SE three-quarter not established.",
+          "pngSHA256": "88492a7fab1af33ecfe29ef085171b23c8e2087b32d2c9cc8903f02e260af182"
+        },
+        {
+          "id": "SANDGLASS_TORTOISE_LEGEND_R1",
+          "verdict": "NG",
+          "reason": "Lower-right head and visible eye improved, but gray baked ground shadow under body; integrated hourglass not evident.",
+          "pngSHA256": "018bd64fde89de41781953044da03440ea2d25dbbdeda511320a9bbf3d2f5ed3"
+        },
+        {
+          "id": "OBSIDIAN_ORCA_LEGEND_R1",
+          "verdict": "NG",
+          "reason": "Actual eye not distinguishable from dark body; white patch only, flat silhouette, insufficient sculptural detail.",
+          "pngSHA256": "4b1af04556bf6986e002cb878d8035f0f7c9126240faf2d1f0aed15cb003c20c"
+        },
+        {
+          "id": "EMBER_SILK_MOTH_LEGEND_R1",
+          "verdict": "NG",
+          "reason": "Head lower-left, wrong direction; actual head eye unclear; good wing material does not override face gate.",
+          "pngSHA256": "983217cdea4e1d358aec2b3aefb6aa5d0328e1c0f0a7d4a45684a63d908a5d1e"
+        },
+        {
+          "id": "TUNDRA_MUSKOX_ELITE_R1",
+          "verdict": "NG",
+          "reason": "Head lower-left, wrong direction; eye tiny and partly readable; coat changed toward purple, weak species identity.",
+          "pngSHA256": "abced492fb18c8a8be1ea43c84a81baf1688b046f26936d19d70fe13727a5138"
+        },
+        {
+          "id": "VERMILION_SUN_HORSE_LEGEND_R1",
+          "verdict": "HOLD",
+          "reason": "Four hooves readable now, but right-side profile and sparse shading fail to establish SE three-quarter divine style.",
+          "pngSHA256": "05bb5c2fcb488d84629535eda0621ffe52256ef0e916f544c80e3ed01805d1a5"
+        },
+        {
+          "id": "SAPPHIRE_HAMMERHEAD_LEGEND_R1",
+          "verdict": "NG",
+          "reason": "Long pointed rostrum still not hammerhead cephalofoil; head upper-right, wrong orientation. Do not animate.",
+          "pngSHA256": "00f9b2f381dd416235854f963789290e6b5b11792ea7bfde8d9c76864826a406"
+        }
+      ]
+    },
+    "independentArt": "NOT_RUN",
+    "waveB": {
+      "specManifestBlob": "e83362933ffe637357ddde4de04a3db4560c84c1",
+      "sourceBlob": "ff08812f39b2655b737e76f0067c620e60f34ccc",
+      "planned": 8,
+      "remainingCap": 16,
+      "preflightIssue": 879,
+      "preflight": "PASS",
+      "negativeIssue": 881,
+      "negative": "PASS_EXPECTED_REJECTION",
+      "reviewIssue": 882,
+      "review": "PENDING",
+      "actualProviderStills": 0,
+      "reportedGenerations": 0,
+      "liveRoute": "NOT_ENABLED"
+    },
+    "endurance": "NOT_RUN",
+    "art": "HOLD"
   }
 }
