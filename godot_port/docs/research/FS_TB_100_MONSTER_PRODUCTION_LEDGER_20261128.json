@@ -7963,7 +7963,7 @@
     "readbackIssue": 845
   },
   "latestV91": {
-    "status": "DEDICATED_PREFLIGHT_PENDING_LIVE_HOLD",
+    "status": "DEDICATED_PREFLIGHT_NEGATIVE_PASS_LIVE_HOLD",
     "independentV90SourceReview": {
       "issue": 854,
       "verdict": "PASS",
@@ -7988,6 +7988,15 @@
     "reportedGenerations": 0,
     "newBaselineSlots": 0,
     "art": "HOLD",
-    "endurance": "NOT_RUN"
+    "endurance": "NOT_RUN",
+    "dedicatedPreflight": "PASS",
+    "dedicatedNegative": {
+      "issue": 863,
+      "status": "PASS_EXPECTED_REJECTION",
+      "run": 46505060637
+    },
+    "liveRouteCandidateBlob": "dd327936641ab3288cfdfe8586a1dbf852a2591c",
+    "routeReviewIssue": 866,
+    "routeReview": "PENDING"
   }
 }
