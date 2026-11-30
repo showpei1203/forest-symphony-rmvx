@@ -62,7 +62,7 @@
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
     "throughput": "Owner 2026-11-29: target 60–72 real provider animation units per round; at least half allocated to new species; existing max 3 per bounded provider wave, no unattended paid dispatch, no blind retry. Planned, raw, alternate and ART approved counts separate.",
-    "next": "V79 four actual revised Wood motions raw verified, V80 twelve actual distinct rare/legendary 64/96/128 stills raw verified, all candidate ART HOLD. V81 3 exact 64px candidate eight-direction trials #767 PASS #768 pending, correction not motion. Today balance 569.6 last verified. No new USD or replay.",
+    "next": "V79 4 revised Wood motions 36 exact raw frames; V80 12 new distinct rare/legendary stills; V81 3 eight-direction jobs 24 static views; all HOLD, 0 new accepted slots. Prefer exact rotation correction where direction is wrong; do not treat views as species or animations. Latest 566.6 existing subscription, total today 75 reported generations; no replay or USD.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
     "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types.",
     "eyeArtGate": "godot_port/docs/production/FS_TB_EYE_ART_GATE_20261129.md",
@@ -7138,13 +7138,31 @@
     "art": "HOLD"
   },
   "latestV81": {
-    "status": "ROTATION_BATCH_SUBMITTED_RECEIPT_PENDING",
+    "status": "THREE_REAL_ROTATION_JOBS_24_VIEWS_RAW_VERIFIED_ART_HOLD",
     "preflightIssue": 767,
     "submitIssue": 768,
     "plannedRotationJobs": 3,
     "plannedViews": 24,
-    "actualProviderRotationJobs": 0,
-    "actualProviderViews": 0,
-    "actualProviderMotions": 0
+    "actualProviderRotationJobs": 3,
+    "actualProviderViews": 24,
+    "actualProviderMotions": 0,
+    "reportedGenerations": 3,
+    "balance": 566.6,
+    "nativeSize": 64,
+    "archiveIds": [
+      "1rx74juldNb-EPI08dxAnSHMEuHwcH0a4",
+      "1OrJ6LYvFPwp0eeqYJdKo32w2qEe93zWr",
+      "1EYEJUCEwIPwx599x8RNllN4q0g4FEfbh"
+    ],
+    "archiveSHA256": [
+      "bb06b26398e6e0cd7524c6bebce219507059e5bde576aaf0614eec900fccc026",
+      "134ccdfcb4d8ee5ca66eaba16854566a45270610a9050f8e5d60e663ba929009",
+      "286a339b992cc0e102feb98e9c9901446b4de85c4cd011daf02ea1ab984de351"
+    ],
+    "rawDriveExact": 24,
+    "binaryAlpha": 24,
+    "edgeClear": 24,
+    "art": "HOLD_DIRECTION_AND_IDENTITY_REVIEW",
+    "candidateDirection": "F02 each right-facing; ram strongest three-quarter, heron/seahorse still side-biased; direction indices not universal"
   }
 }
