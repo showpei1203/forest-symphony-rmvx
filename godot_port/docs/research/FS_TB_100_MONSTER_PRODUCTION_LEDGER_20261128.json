@@ -7658,6 +7658,80 @@
       "provider_posts": 0,
       "art": "NOT_REVIEWED",
       "scope": "Drive mount exact raw read-only; no independent cloud connector download"
+    },
+    "independentArtSecond": {
+      "issue": 828,
+      "sourceIssue": 801,
+      "model": "gemini-3.8-flash",
+      "status": "EXACT_EXISTING_REVIEW_RECOVERED",
+      "contactSHA256": "454d096dabbcf5e55d673891ad7d0c8208491da152182f68c5fc4f1fc73439d2",
+      "keep": 9,
+      "hold": 2,
+      "reject": 1,
+      "rows": [
+        {
+          "id": "FROST_LYNX_ELITE",
+          "verdict": "KEEP",
+          "reason": "SE 3/4 stance, readable blue eye, sharp ear tufts, clean ice fur clusters, no shadow."
+        },
+        {
+          "id": "SUNKEN_NAUTILUS_ELITE",
+          "verdict": "KEEP",
+          "reason": "Coherent 3/4 spiral shell, visible aperture eye, crisp ribbed ridges, grounded tentacles."
+        },
+        {
+          "id": "BASALT_HYENA_ELITE",
+          "verdict": "KEEP",
+          "reason": "SE 3/4 sloping posture, readable glowing eye, sharp basalt plates and embers, no shadow."
+        },
+        {
+          "id": "IVORY_FLYING_FOX_ELITE",
+          "verdict": "KEEP",
+          "reason": "SE 3/4 aerial glide, readable dark eyes with specular, ivory ruff, clean wings, no FX."
+        },
+        {
+          "id": "RUBY_LOBSTER_ELITE",
+          "verdict": "KEEP",
+          "reason": "SE 3/4 crustacean, readable eye stalks, defined claws and walking legs, rich ruby shell."
+        },
+        {
+          "id": "TUNDRA_MUSKOX_ELITE",
+          "verdict": "HOLD",
+          "reason": "Eye/pupil unreadable in dark facial mass; horn boss lacks contrast, muddy muzzle."
+        },
+        {
+          "id": "VERMILION_SUN_HORSE_LEGEND",
+          "verdict": "HOLD",
+          "reason": "Missing far hind limb (only 3 legs visible); unstable tripod gait, needs fourth limb."
+        },
+        {
+          "id": "SAPPHIRE_HAMMERHEAD_LEGEND",
+          "verdict": "REJECT",
+          "reason": "Lacks hammerhead cephalofoil; generic pointed dolphin/shark snout fails species design."
+        },
+        {
+          "id": "BAMBOO_SAGE_PANDA_LEGEND",
+          "verdict": "KEEP",
+          "reason": "SE 3/4 bear stance, readable eye within patch, lush bamboo canopy clusters, no shadow."
+        },
+        {
+          "id": "CITRINE_GRIFFIN_LEGEND",
+          "verdict": "KEEP",
+          "reason": "Regal SE 3/4 griffin, readable raptor eye, defined talons and wings, crisp contours."
+        },
+        {
+          "id": "TIDAL_SAWFISH_LEGEND",
+          "verdict": "KEEP",
+          "reason": "Dynamic SE 3/4 sawfish, toothed rostrum, readable eye, clean aquatic contours, no FX."
+        },
+        {
+          "id": "NIGHT_BLOOM_ORCHID_BEAST_LEGEND",
+          "verdict": "KEEP",
+          "reason": "SE 3/4 drake stance, readable eye under brow, defined 4 limbs, blooming orchid crest."
+        }
+      ],
+      "ownerArt": "HOLD",
+      "primaryArt": "NOT_RUN"
     }
   },
   "latestV85": {
@@ -7798,5 +7872,28 @@
     "secondReviewIssue": 801,
     "secondReviewStatus": "SUBMITTED_RECEIPT_PENDING",
     "actualProviderPosts": 0
+  },
+  "latestV88": {
+    "status": "HOURLY_AUTOMATION_PILOT_FAIL_MANUAL_EXACT_REVIEW_RECOVERED",
+    "automation": {
+      "scheduledFor": "2026-11-30T20:37:00+08:00",
+      "started": "2026-11-30T20:38:03+08:00",
+      "completed": "2026-11-30T20:38:32+08:00",
+      "recordedStatus": "completed",
+      "engineeringVerdict": "FAIL",
+      "enabled": false,
+      "reportedNewAssets": 0,
+      "reportedNewMotions": 0,
+      "rootCause": "Scheduled invocation did not retrieve current project files or dispatch actual engineering; exact connector failure cause not established."
+    },
+    "reviewIssue": 828,
+    "combinedTriage": {
+      "keep": 16,
+      "hold": 6,
+      "reject": 2
+    },
+    "newProviderPosts": 0,
+    "ownerArt": "HOLD",
+    "longWorker": "NOT_DEPLOYED"
   }
 }
