@@ -7782,7 +7782,7 @@
     }
   },
   "latestV87": {
-    "status": "V85_RAW_QA_PASS_V84_BOT_TRIAGE_RECOVERED_CONTROLLER_NATIVE_SELFTEST_SUBMITTED",
+    "status": "V85_QA_PASS_V84_TRIAGE_COMPLETE_CONTROLLER_NATIVE_SYNTHETIC_PASS",
     "newProviderMotions": 0,
     "newProviderStills": 0,
     "reportedGenerations": 0,
@@ -7790,6 +7790,13 @@
     "controllerCommit": "936beb95cc169ee30cc3316f3fd1923228065386",
     "selftestIssue": 799,
     "controllerLiveAdapter": "NOT_DEPLOYED",
-    "scope": "No paid worker deployment; existing two hourly automations unchanged"
+    "scope": "No paid worker deployment; existing two hourly automations unchanged",
+    "selftestChecks": 24,
+    "syntheticJobs": 72,
+    "simulatedSeconds": 5400,
+    "negativeIssue": 800,
+    "secondReviewIssue": 801,
+    "secondReviewStatus": "SUBMITTED_RECEIPT_PENDING",
+    "actualProviderPosts": 0
   }
 }
