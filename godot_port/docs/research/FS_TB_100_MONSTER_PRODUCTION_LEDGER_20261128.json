@@ -7567,9 +7567,78 @@
     ],
     "rawDriveExact": "NOT_RUN",
     "independentArt": {
-      "issue": 787,
-      "status": "LOCAL_PAIRING_NETWORK_UNAVAILABLE_NO_CONFIRMED_DISPATCH",
-      "scope": "First 12 V84 native PNGs only; no verdict, no replay"
+      "issue": 796,
+      "sourceIssue": 790,
+      "model": "gemini-3.8-flash",
+      "status": "EXACT_EXISTING_REVIEW_RECOVERED_TRIAGE_ONLY",
+      "contactSHA256": "90926975831a0c0dab803b397cd4d35189e7d3f76c2c86b14711c1adde1ca5bf",
+      "keep": 7,
+      "hold": 4,
+      "reject": 1,
+      "rows": [
+        {
+          "id": "VERDIGRIS_ARMADILLO_ELITE",
+          "verdict": "KEEP",
+          "reason": "SE 3/4 quadruped, readable eye and snout, clean banded plates and lighting, no shadow."
+        },
+        {
+          "id": "GLASSWING_BAT_ELITE",
+          "verdict": "KEEP",
+          "reason": "SE 3/4 aerial pose, readable pupil and ears, crisp wing ribbing and dark contour, no FX."
+        },
+        {
+          "id": "PEARL_SNAIL_ELITE",
+          "verdict": "KEEP",
+          "reason": "SE 3/4 mollusk crawl, readable eye stalks, iridescent spiral shell volume, clean contour."
+        },
+        {
+          "id": "CORAL_HERMIT_ELITE",
+          "verdict": "KEEP",
+          "reason": "SE 3/4 crustacean stance, distinct eye stalks, ribbed coral shell volume, clean limbs."
+        },
+        {
+          "id": "MOSS_PANGOLIN_ELITE",
+          "verdict": "KEEP",
+          "reason": "SE 3/4 stance, visible dark eye and snout, distinct green dorsal scales, solid limbs."
+        },
+        {
+          "id": "AMETHYST_SCORPION_ELITE",
+          "verdict": "KEEP",
+          "reason": "SE 3/4 arachnid stance, crisp amethyst claws and stinger, but head lacks pupil contrast."
+        },
+        {
+          "id": "CLOUD_ALBATROSS_LEGEND",
+          "verdict": "KEEP",
+          "reason": "SE 3/4 seabird, hooked beak and readable pupil; coiled cloud tail reads slightly heavy."
+        },
+        {
+          "id": "JADE_BISON_LEGEND",
+          "verdict": "REJECT",
+          "reason": "Faces SW instead of SE; floating AI watermark artifact box near hind hoof."
+        },
+        {
+          "id": "MOONSTONE_IBIS_LEGEND",
+          "verdict": "HOLD",
+          "reason": "Faces SW instead of SE; graceful neck, ruffled plumage and eye need SE re-render."
+        },
+        {
+          "id": "SANDGLASS_TORTOISE_LEGEND",
+          "verdict": "HOLD",
+          "reason": "Faces SW instead of SE; solid dome shell volume and visible eye, needs SE realignment."
+        },
+        {
+          "id": "OBSIDIAN_ORCA_LEGEND",
+          "verdict": "HOLD",
+          "reason": "Faces SW instead of SE; white eye patch lacks pupil definition, needs SE reorientation."
+        },
+        {
+          "id": "EMBER_SILK_MOTH_LEGEND",
+          "verdict": "HOLD",
+          "reason": "Faces SW instead of SE; intricate silk wings and visible eyes, needs SE turnaround."
+        }
+      ],
+      "ownerArt": "HOLD",
+      "primaryArt": "NOT_RUN"
     },
     "newBaselineSlots": 0,
     "nativeQA": {
@@ -7701,6 +7770,26 @@
     "rawDriveExact": "NOT_RUN",
     "newBaselineSlots": 0,
     "negative": "PASS_EXPECTED_REJECTION",
-    "independentArt": "NOT_RUN"
+    "independentArt": "NOT_RUN",
+    "nativeQA": {
+      "issue": 795,
+      "rawFramesExact": 54,
+      "binaryAlpha": 54,
+      "edgeClear": 54,
+      "sourceF00VisibleExact": 6,
+      "archiveCRC": "PASS",
+      "scope": "Drive mount read-only; independent connector download not verified"
+    }
+  },
+  "latestV87": {
+    "status": "V85_RAW_QA_PASS_V84_BOT_TRIAGE_RECOVERED_CONTROLLER_NATIVE_SELFTEST_SUBMITTED",
+    "newProviderMotions": 0,
+    "newProviderStills": 0,
+    "reportedGenerations": 0,
+    "baselineUnchanged": true,
+    "controllerCommit": "936beb95cc169ee30cc3316f3fd1923228065386",
+    "selftestIssue": 799,
+    "controllerLiveAdapter": "NOT_DEPLOYED",
+    "scope": "No paid worker deployment; existing two hourly automations unchanged"
   }
 }
