@@ -62,7 +62,7 @@
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
     "throughput": "Owner 2026-11-29: target 60–72 real provider animation units per round; at least half allocated to new species; existing max 3 per bounded provider wave, no unattended paid dispatch, no blind retry. Planned, raw, alternate and ART approved counts separate.",
-    "next": "Recover existing #736; fresh qualified source/terminal motion paths, no replay.",
+    "next": "V74 #747 completed 6 actual Raptor candidates and independent Drive raw PNG SHA/CRC PASS. #748 Fire wave submitted; do not replay or expand held sprites. Focus next on genuinely distinct stage morphology and source-approved motion production, not repeated near-identical variations. 2026-11-30 only: all remaining subscription allocation Monster Sprite, no extra USD.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
     "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types.",
     "eyeArtGate": "godot_port/docs/production/FS_TB_EYE_ART_GATE_20261129.md",
@@ -6928,5 +6928,41 @@
     "guideReview": "TWO_KEEP_GUIDE_ONLY",
     "postreview": "ISSUE_SUBMITTED_RECEIPT_PENDING",
     "next": "Recover existing #736; fresh qualified source/terminal motion paths, no replay."
+  },
+  "latestV72": {
+    "providerStills": 3,
+    "reportedGenerations": 3,
+    "actualProviderMotions": 0,
+    "art": "HOLD",
+    "issue": 741,
+    "rawDriveExact": 3
+  },
+  "latestV73": {
+    "providerStills": 6,
+    "reportedGenerations": 6,
+    "actualProviderMotions": 0,
+    "art": "HOLD_EVOLUTION_ANATOMY",
+    "issues": [
+      744,
+      745
+    ],
+    "rawDriveExact": 6,
+    "balance": 632.6
+  },
+  "latestV74": {
+    "providerStills": 6,
+    "actualProviderMotions": 0,
+    "reportedGenerations": 6,
+    "art": "HOLD_STYLE_REVIEW",
+    "preflightIssue": 746,
+    "raptorIssue": 747,
+    "fireIssue": 748,
+    "fire": "SUBMITTED_RECEIPT_PENDING",
+    "raptorArchive": "1lePc5PuAt27NbaRDxy3MHxF5mbLAnn55",
+    "raptorArchiveSha": "3da9d51ef1faa53148c669f260f090058149d4ed1f8694bf5c4b876a8467ab61",
+    "balance": 626.6,
+    "baselineSlots": 190,
+    "provisionalTrialMotions": 19,
+    "ownerApprovedComplete": 0
   }
 }
