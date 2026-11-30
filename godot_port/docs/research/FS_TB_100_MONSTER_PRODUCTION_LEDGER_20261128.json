@@ -7271,7 +7271,15 @@
     ],
     "rawDriveExact": "NOT_RUN",
     "independentArt": "NOT_RUN",
-    "newBaselineSlots": 0
+    "newBaselineSlots": 0,
+    "nativeQA": {
+      "issue": 786,
+      "rawFramesExact": 54,
+      "binaryAlpha": 54,
+      "edgeClear": 54,
+      "sourceF00VisibleExact": 6,
+      "archiveCRC": "PASS"
+    }
   },
   "latestV84": {
     "status": "TWENTY_FOUR_REAL_NATIVE_STILLS_ART_HOLD",
@@ -7558,11 +7566,29 @@
       }
     ],
     "rawDriveExact": "NOT_RUN",
-    "independentArt": "STAGED_NOT_RUN",
+    "independentArt": {
+      "issue": 787,
+      "status": "DISPATCHED_RECEIPT_PENDING",
+      "scope": "First 12 V84 exact native PNGs only; candidate triage, not owner art approval"
+    },
     "newBaselineSlots": 0,
     "nativeQA": {
       "issue": 786,
-      "status": "SUBMITTED"
+      "status": "BATCH_REPORT",
+      "archives": 10,
+      "stills": 24,
+      "stillBinaryAlpha": 24,
+      "stillEdgeClear": 24,
+      "motionClips": 6,
+      "motionFrames": 54,
+      "motionBinaryAlpha": 54,
+      "motionEdgeClear": 54,
+      "sourceF00VisibleExact": 6,
+      "stillHolds": [],
+      "motionHolds": [],
+      "provider_posts": 0,
+      "art": "NOT_REVIEWED",
+      "scope": "Drive mount exact raw read-only; no independent cloud connector download"
     }
   },
   "latestV85": {
