@@ -8440,5 +8440,176 @@
       "hold": 4,
       "approved": 0
     }
+  },
+  "latestV95": {
+    "schema": 1,
+    "date": "2026-12-01",
+    "status": "INDEPENDENT_VISUAL_TRIAGE_COMPLETE",
+    "sourceTriageBlob": "a7c713f249b2c68c88791c8e79482d3d95034b29",
+    "review": {
+      "issue": 894,
+      "readIssue": 898,
+      "model": "gemini-3.8-flash",
+      "messageId": "ef39e95e-63bb-4de8-b1b8-693ab87d054e",
+      "sheetSHA256": "509a336e80a7e8d8757d68526a60e5271a9d2facb0bc2deee349a0d5964c82ae",
+      "source": "exact original PNGs with WOOD reference, native and 2x",
+      "rootCompleted": true,
+      "sourceReceipt": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/898#issuecomment-7292793009",
+      "independentConnectorSheetReadback": "NOT_FOUND_BY_NAME",
+      "keep": 7,
+      "reject": 5,
+      "ownerArt": "HOLD"
+    },
+    "decisions": [
+      {
+        "id": "VERDIGRIS_ARMADILLO_ELITE",
+        "sourceSha256": "f5a233c5a9774c80fa3988578c8767e276286aca61ad2d000a3e1353c89ba6be",
+        "nativeSize": 64,
+        "independent": {
+          "verdict": "KEEP",
+          "reason": "SE 3/4 quadruped, readable eye, clean segmented plates, mature style, no baked shadow."
+        },
+        "route": "PRIMARY_NATIVE_REFERENCE_AND_OWNER_GATE",
+        "art": "HOLD"
+      },
+      {
+        "id": "PEARL_SNAIL_ELITE",
+        "sourceSha256": "d5697e13be4fd7a1e0cb3c6f659d9006d983a2228582bc81290a37112780ec1d",
+        "nativeSize": 64,
+        "independent": {
+          "verdict": "REJECT",
+          "reason": "Side profile facing East, not SE; cheek dot is marking not pupil, no fix by rotation."
+        },
+        "route": "EYE_AND_CAMERA_REPAIR",
+        "art": "HOLD"
+      },
+      {
+        "id": "CORAL_HERMIT_ELITE",
+        "sourceSha256": "198b7b947e39ea91df8f3f8f8f11e15fd1b1bee7d8413eba2d453df7e0169cc9",
+        "nativeSize": 64,
+        "independent": {
+          "verdict": "REJECT",
+          "reason": "Faces South/front view, not SE 3/4; readable pupils, but cannot fix by rotation."
+        },
+        "route": "CAMERA_REDESIGN_REVIEW",
+        "art": "HOLD"
+      },
+      {
+        "id": "CLOUD_ALBATROSS_LEGEND",
+        "sourceSha256": "a99273d78be62f651516797d1877323e0b1e99a928382c1bfa5aa465e4cc16fe",
+        "nativeSize": 96,
+        "independent": {
+          "verdict": "KEEP",
+          "reason": "SE 3/4 posture, hooked beak pointing SE, readable eye, clean wings, no baked shadow."
+        },
+        "route": "PRIMARY_NATIVE_REFERENCE_AND_OWNER_GATE",
+        "art": "HOLD"
+      },
+      {
+        "id": "FROST_LYNX_ELITE",
+        "sourceSha256": "6ab0ff9300b569e11af6cdd49b422b78bfd0082e67acbee7e43f852d0862e856",
+        "nativeSize": 64,
+        "independent": {
+          "verdict": "REJECT",
+          "reason": "Faces SW instead of SE; direction-only fault, distinct blue pupil, good for rotation."
+        },
+        "route": "DIRECTION_ONLY_ROTATION",
+        "art": "HOLD"
+      },
+      {
+        "id": "SUNKEN_NAUTILUS_ELITE",
+        "sourceSha256": "d75b26b659410a15218c4fc7f34d290d2347572b2ec6adbbe33e161eefccd10b",
+        "nativeSize": 64,
+        "independent": {
+          "verdict": "REJECT",
+          "reason": "Faces SW/down with tentacles down-left; lacks actual pupil, cannot fix by rotation."
+        },
+        "route": "EYE_AND_CAMERA_REPAIR",
+        "art": "HOLD"
+      },
+      {
+        "id": "BASALT_HYENA_ELITE",
+        "sourceSha256": "eb3528f80677d461a8e3fdd8af52fc7fda3d7d58ed57e167e317898da8757e6a",
+        "nativeSize": 64,
+        "independent": {
+          "verdict": "REJECT",
+          "reason": "Faces SW instead of SE; eye lacks pupil vs markings, otherwise good for rotation."
+        },
+        "route": "EYE_FIRST_THEN_DIRECTION",
+        "art": "HOLD"
+      },
+      {
+        "id": "IVORY_FLYING_FOX_ELITE",
+        "sourceSha256": "025facfab8e6b9a26c63de76910ca42cd49400168d8419f62a174f96e1a6b744",
+        "nativeSize": 64,
+        "independent": {
+          "verdict": "KEEP",
+          "reason": "SE 3/4 chimera pose, readable eyes and snout, clean bat wings, no baked shadow."
+        },
+        "route": "PRIMARY_NATIVE_REFERENCE_AND_OWNER_GATE",
+        "art": "HOLD"
+      },
+      {
+        "id": "RUBY_LOBSTER_ELITE",
+        "sourceSha256": "a62cb68e05595effc1c83e55dfc511896363884699430becbd13a97f215c67ff",
+        "nativeSize": 64,
+        "independent": {
+          "verdict": "KEEP",
+          "reason": "SE 3/4 crustacean stance, head/claws point SE, visible eye stalks, no baked shadow."
+        },
+        "route": "RECONCILE_PRIMARY_DIRECTION_DISAGREEMENT_NO_ROTATION",
+        "art": "HOLD"
+      },
+      {
+        "id": "CITRINE_GRIFFIN_LEGEND",
+        "sourceSha256": "f82e3b6ea1ceed54cd1a57ab04a20d8a36f40f82fe2f9eac080d2f367c7572b4",
+        "nativeSize": 128,
+        "independent": {
+          "verdict": "KEEP",
+          "reason": "SE 3/4 griffin posture, sharp eagle eye, powerful wings, mature anatomy, no shadow."
+        },
+        "route": "PRIMARY_NATIVE_REFERENCE_AND_OWNER_GATE",
+        "art": "HOLD"
+      },
+      {
+        "id": "TIDAL_SAWFISH_LEGEND",
+        "sourceSha256": "df09a30c68a625306ba09e466ba741827fdd4dacc66932a15cddc8fe8a4d6840",
+        "nativeSize": 128,
+        "independent": {
+          "verdict": "KEEP",
+          "reason": "SE 3/4 leaping arc, readable eye, distinct toothed rostrum, clean fins, no shadow."
+        },
+        "route": "PRIMARY_NATIVE_REFERENCE_AND_OWNER_GATE",
+        "art": "HOLD"
+      },
+      {
+        "id": "NIGHT_BLOOM_ORCHID_BEAST_LEGEND",
+        "sourceSha256": "83db570e720f41788b73dd2df4f3c4fd8a5e2b991688c21ee736809e44b48527",
+        "nativeSize": 96,
+        "independent": {
+          "verdict": "KEEP",
+          "reason": "SE 3/4 quadruped, sharp pupil, cohesive orchid flower crest, clean contours, no shadow."
+        },
+        "route": "PRIMARY_NATIVE_REFERENCE_AND_OWNER_GATE",
+        "art": "HOLD"
+      }
+    ],
+    "rotation": {
+      "priorThreeSourceCandidate": "WITHDRAWN_NOT_RUN",
+      "newSource": "FROST_LYNX_ELITE",
+      "maxPosts": 1,
+      "maxSubscriptionGenerations": 3,
+      "priorBalance": 2514.6,
+      "floor": 2511.6,
+      "sourceBlob": "c5dac18302c49587ac4ac57938d5d051c9673e4a",
+      "preflightIssue": 901,
+      "preflight": "PASS",
+      "negativeIssue": 903,
+      "negative": "PENDING",
+      "review": "NOT_RUN",
+      "liveRoute": "NOT_ENABLED",
+      "newProviderViews": 0
+    },
+    "notes": "Prior primary derivative sheet screening remains separate from independent original native review. Seven KEEP not approval; no motion promotion. Avoid rotating a source whose pupil is ambiguous; resolve lobster disagreement before spending."
   }
 }
