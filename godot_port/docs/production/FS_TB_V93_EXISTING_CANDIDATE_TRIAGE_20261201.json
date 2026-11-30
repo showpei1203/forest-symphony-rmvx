@@ -1,0 +1,484 @@
+{
+  "schema": 1,
+  "date": "2026-12-01",
+  "status": "PRIMARY_DERIVATIVE_SHEET_SCREENING_ONLY",
+  "sourceLedgerBlob": "a24db52b4f847639c8a27b608e87effacc86549b",
+  "reviewPacket": {
+    "driveId": "13Q5HeWuvEreUn9WPyAbRmC_BH1KhrzCW",
+    "sha256": "50bd56f315c988378d5a38cdee77e28250825b0a6b0e9dce4ad15ed3a7b27232",
+    "verifiedOuterCRC": true,
+    "verifiedStaticPacketCRC": 4,
+    "visualMedium": "existing enlarged derivative sheets, not new raw source approval"
+  },
+  "referencePack": {
+    "driveId": "1BNjx1e_X0T2bqnfFDJEnzDbsw4lygh38",
+    "sha256": "bc8cab6d4d87b08c6df66322739804aa3d41ca0541c8b5121ca23d3236f7ba3c"
+  },
+  "rows": [
+    {
+      "id": "VERDIGRIS_ARMADILLO_ELITE",
+      "nativeSize": 64,
+      "sourceSha256": "f5a233c5a9774c80fa3988578c8767e276286aca61ad2d000a3e1353c89ba6be",
+      "archive": {
+        "name": "FS_TB_V84_20261130_wave_a_RESULTS.zip",
+        "sha256": "654fe90597e641e44499c5bc5af10e9bcb803b5e123e079192f5e8c90d0933c5",
+        "bytes": 36376
+      },
+      "priorIndependentTriage": {
+        "id": "VERDIGRIS_ARMADILLO_ELITE",
+        "verdict": "KEEP",
+        "reason": "SE 3/4 quadruped, readable eye and snout, clean banded plates and lighting, no shadow."
+      },
+      "route": "REVIEW_FIRST",
+      "primaryScreenReason": "Readable plates and head to right; check exact SE and 4px margin (prior bbox x=3).",
+      "art": "HOLD",
+      "dispatch": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "GLASSWING_BAT_ELITE",
+      "nativeSize": 64,
+      "sourceSha256": "a1b46fa42f2b764a8b3176b6162bb4be418a5241c935f065777b3c2504761490",
+      "archive": {
+        "name": "FS_TB_V84_20261130_wave_a_RESULTS.zip",
+        "sha256": "654fe90597e641e44499c5bc5af10e9bcb803b5e123e079192f5e8c90d0933c5",
+        "bytes": 36376
+      },
+      "priorIndependentTriage": {
+        "id": "GLASSWING_BAT_ELITE",
+        "verdict": "KEEP",
+        "reason": "SE 3/4 aerial pose, readable pupil and ears, crisp wing ribbing and dark contour, no FX."
+      },
+      "route": "DIRECTION_EYE_REVIEW",
+      "primaryScreenReason": "Head appears left/front; independently verify 3/4 and eye before any rotation.",
+      "art": "HOLD",
+      "dispatch": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "PEARL_SNAIL_ELITE",
+      "nativeSize": 64,
+      "sourceSha256": "d5697e13be4fd7a1e0cb3c6f659d9006d983a2228582bc81290a37112780ec1d",
+      "archive": {
+        "name": "FS_TB_V84_20261130_wave_a_RESULTS.zip",
+        "sha256": "654fe90597e641e44499c5bc5af10e9bcb803b5e123e079192f5e8c90d0933c5",
+        "bytes": 36376
+      },
+      "priorIndependentTriage": {
+        "id": "PEARL_SNAIL_ELITE",
+        "verdict": "KEEP",
+        "reason": "SE 3/4 mollusk crawl, readable eye stalks, iridescent spiral shell volume, clean contour."
+      },
+      "route": "REVIEW_FIRST",
+      "primaryScreenReason": "Readable stalks and shell, right profile; check intended camera, mouth and grounding.",
+      "art": "HOLD",
+      "dispatch": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CORAL_HERMIT_ELITE",
+      "nativeSize": 64,
+      "sourceSha256": "198b7b947e39ea91df8f3f8f8f11e15fd1b1bee7d8413eba2d453df7e0169cc9",
+      "archive": {
+        "name": "FS_TB_V84_20261130_wave_a_RESULTS.zip",
+        "sha256": "654fe90597e641e44499c5bc5af10e9bcb803b5e123e079192f5e8c90d0933c5",
+        "bytes": 36376
+      },
+      "priorIndependentTriage": {
+        "id": "CORAL_HERMIT_ELITE",
+        "verdict": "KEEP",
+        "reason": "SE 3/4 crustacean stance, distinct eye stalks, ribbed coral shell volume, clean limbs."
+      },
+      "route": "REVIEW_FIRST",
+      "primaryScreenReason": "Readable paired eyes and limbs, frontal-biased; inspect camera and reference at native scale.",
+      "art": "HOLD",
+      "dispatch": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "MOSS_PANGOLIN_ELITE",
+      "nativeSize": 64,
+      "sourceSha256": "bd2ba16508fd21e6407bba198220cef0782b88a699ccbc582f89374e315c58da",
+      "archive": {
+        "name": "FS_TB_V84_20261130_wave_a_RESULTS.zip",
+        "sha256": "654fe90597e641e44499c5bc5af10e9bcb803b5e123e079192f5e8c90d0933c5",
+        "bytes": 36376
+      },
+      "priorIndependentTriage": {
+        "id": "MOSS_PANGOLIN_ELITE",
+        "verdict": "KEEP",
+        "reason": "SE 3/4 stance, visible dark eye and snout, distinct green dorsal scales, solid limbs."
+      },
+      "route": "SHADOW_REPAIR",
+      "primaryScreenReason": "Gray baked shadow visible below body; no automatic removal or rotation until exact mask review.",
+      "art": "HOLD",
+      "dispatch": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "AMETHYST_SCORPION_ELITE",
+      "nativeSize": 64,
+      "sourceSha256": "e6c25138ef6acb5ee84a77c1e1b1460a9b6cafc8187dbf8740e6ea05734efd24",
+      "archive": {
+        "name": "FS_TB_V84_20261130_wave_a_RESULTS.zip",
+        "sha256": "654fe90597e641e44499c5bc5af10e9bcb803b5e123e079192f5e8c90d0933c5",
+        "bytes": 36376
+      },
+      "priorIndependentTriage": {
+        "id": "AMETHYST_SCORPION_ELITE",
+        "verdict": "KEEP",
+        "reason": "SE 3/4 arachnid stance, crisp amethyst claws and stinger, but head lacks pupil contrast."
+      },
+      "route": "EYE_DIRECTION_REPAIR",
+      "primaryScreenReason": "Head left-biased and eye unclear; retain claws and stinger, do not rotate ambiguous face.",
+      "art": "HOLD",
+      "dispatch": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CLOUD_ALBATROSS_LEGEND",
+      "nativeSize": 96,
+      "sourceSha256": "a99273d78be62f651516797d1877323e0b1e99a928382c1bfa5aa465e4cc16fe",
+      "archive": {
+        "name": "FS_TB_V84_20261130_wave_b_RESULTS.zip",
+        "sha256": "a11d37f89880cd2da309b7ec1772ba695184d7dcf3f7141de80be528718faf1b",
+        "bytes": 59849
+      },
+      "priorIndependentTriage": {
+        "id": "CLOUD_ALBATROSS_LEGEND",
+        "verdict": "KEEP",
+        "reason": "SE 3/4 seabird, hooked beak and readable pupil; coiled cloud tail reads slightly heavy."
+      },
+      "route": "REVIEW_FIRST",
+      "primaryScreenReason": "Beak toward right and eye legible; check near/far legs and elevated camera.",
+      "art": "HOLD",
+      "dispatch": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "JADE_BISON_LEGEND",
+      "nativeSize": 128,
+      "sourceSha256": "dbfccc56b6090abaa7cae3f989e289a5687afd4cc8908e016d8f196eb91e79be",
+      "archive": {
+        "name": "FS_TB_V84_20261130_wave_b_RESULTS.zip",
+        "sha256": "a11d37f89880cd2da309b7ec1772ba695184d7dcf3f7141de80be528718faf1b",
+        "bytes": 59849
+      },
+      "priorIndependentTriage": {
+        "id": "JADE_BISON_LEGEND",
+        "verdict": "REJECT",
+        "reason": "Faces SW instead of SE; floating AI watermark artifact box near hind hoof."
+      },
+      "route": "ARTIFACT_THEN_DIRECTION",
+      "primaryScreenReason": "Original design stronger than R1, detached box near hind foot; isolate artifact only as derivative then re-review; 128 rotation not qualified.",
+      "art": "HOLD",
+      "dispatch": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "MOONSTONE_IBIS_LEGEND",
+      "nativeSize": 96,
+      "sourceSha256": "d95c0912106fc9a1c1b7185297e7e7144075d1a66a97eb5e81e8cb8d8747a875",
+      "archive": {
+        "name": "FS_TB_V84_20261130_wave_b_RESULTS.zip",
+        "sha256": "a11d37f89880cd2da309b7ec1772ba695184d7dcf3f7141de80be528718faf1b",
+        "bytes": 59849
+      },
+      "priorIndependentTriage": {
+        "id": "MOONSTONE_IBIS_LEGEND",
+        "verdict": "HOLD",
+        "reason": "Faces SW instead of SE; graceful neck, ruffled plumage and eye need SE re-render."
+      },
+      "route": "DIRECTION_96_QUALIFICATION",
+      "primaryScreenReason": "Original plume and readable face retained; SW; qualify 96px route before paid rotation.",
+      "art": "HOLD",
+      "dispatch": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "SANDGLASS_TORTOISE_LEGEND",
+      "nativeSize": 128,
+      "sourceSha256": "b003a6c7a8119bc106601e60080d9d5465ab62e9df249e739ef213af1cc5c16b",
+      "archive": {
+        "name": "FS_TB_V84_20261130_wave_b_RESULTS.zip",
+        "sha256": "a11d37f89880cd2da309b7ec1772ba695184d7dcf3f7141de80be528718faf1b",
+        "bytes": 59849
+      },
+      "priorIndependentTriage": {
+        "id": "SANDGLASS_TORTOISE_LEGEND",
+        "verdict": "HOLD",
+        "reason": "Faces SW instead of SE; solid dome shell volume and visible eye, needs SE realignment."
+      },
+      "route": "DIRECTION_128_QUALIFICATION",
+      "primaryScreenReason": "Original detailed shell/eye, SW; qualify 128px rotation first, not R1 with shadow.",
+      "art": "HOLD",
+      "dispatch": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "OBSIDIAN_ORCA_LEGEND",
+      "nativeSize": 128,
+      "sourceSha256": "22484b069ee829465db9c38b49eb0380754eab8b639f9962930f538ad039bb44",
+      "archive": {
+        "name": "FS_TB_V84_20261130_wave_b_RESULTS.zip",
+        "sha256": "a11d37f89880cd2da309b7ec1772ba695184d7dcf3f7141de80be528718faf1b",
+        "bytes": 59849
+      },
+      "priorIndependentTriage": {
+        "id": "OBSIDIAN_ORCA_LEGEND",
+        "verdict": "HOLD",
+        "reason": "Faces SW instead of SE; white eye patch lacks pupil definition, needs SE reorientation."
+      },
+      "route": "EYE_THEN_DIRECTION",
+      "primaryScreenReason": "Original detailed silhouette, actual pupil uncertain; fix eye before qualifying 128px direction.",
+      "art": "HOLD",
+      "dispatch": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "EMBER_SILK_MOTH_LEGEND",
+      "nativeSize": 96,
+      "sourceSha256": "35fe38e183e9841ea7cbad2abf18ff93413edd32aa516f8c8b439c548dbcaa80",
+      "archive": {
+        "name": "FS_TB_V84_20261130_wave_b_RESULTS.zip",
+        "sha256": "a11d37f89880cd2da309b7ec1772ba695184d7dcf3f7141de80be528718faf1b",
+        "bytes": 59849
+      },
+      "priorIndependentTriage": {
+        "id": "EMBER_SILK_MOTH_LEGEND",
+        "verdict": "HOLD",
+        "reason": "Faces SW instead of SE; intricate silk wings and visible eyes, needs SE turnaround."
+      },
+      "route": "DIRECTION_96_QUALIFICATION",
+      "primaryScreenReason": "Original detailed wing material and eye; SW; qualify 96px route, inspect original face native first.",
+      "art": "HOLD",
+      "dispatch": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "FROST_LYNX_ELITE",
+      "nativeSize": 64,
+      "sourceSha256": "6ab0ff9300b569e11af6cdd49b422b78bfd0082e67acbee7e43f852d0862e856",
+      "archive": {
+        "name": "FS_TB_V84_20261130_wave_c_RESULTS.zip",
+        "sha256": "36b2fe81b5b264feafef88d8df3dbe1a9422c69bb8e803399ec0babf92d47d73",
+        "bytes": 31285
+      },
+      "priorIndependentTriage": {
+        "id": "FROST_LYNX_ELITE",
+        "verdict": "KEEP",
+        "reason": "SE 3/4 stance, readable blue eye, sharp ear tufts, clean ice fur clusters, no shadow."
+      },
+      "route": "ROTATION_64_CANDIDATE",
+      "primaryScreenReason": "Original left-facing quadruped; eye and body readable, verify source native before qualifying exact new rotation scope.",
+      "art": "HOLD",
+      "dispatch": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "SUNKEN_NAUTILUS_ELITE",
+      "nativeSize": 64,
+      "sourceSha256": "d75b26b659410a15218c4fc7f34d290d2347572b2ec6adbbe33e161eefccd10b",
+      "archive": {
+        "name": "FS_TB_V84_20261130_wave_c_RESULTS.zip",
+        "sha256": "36b2fe81b5b264feafef88d8df3dbe1a9422c69bb8e803399ec0babf92d47d73",
+        "bytes": 31285
+      },
+      "priorIndependentTriage": {
+        "id": "SUNKEN_NAUTILUS_ELITE",
+        "verdict": "KEEP",
+        "reason": "Coherent 3/4 spiral shell, visible aperture eye, crisp ribbed ridges, grounded tentacles."
+      },
+      "route": "REVIEW_FIRST",
+      "primaryScreenReason": "Strong shell ridges and coherent tentacles; confirm aperture eye and SE camera.",
+      "art": "HOLD",
+      "dispatch": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "BASALT_HYENA_ELITE",
+      "nativeSize": 64,
+      "sourceSha256": "eb3528f80677d461a8e3fdd8af52fc7fda3d7d58ed57e167e317898da8757e6a",
+      "archive": {
+        "name": "FS_TB_V84_20261130_wave_c_RESULTS.zip",
+        "sha256": "36b2fe81b5b264feafef88d8df3dbe1a9422c69bb8e803399ec0babf92d47d73",
+        "bytes": 31285
+      },
+      "priorIndependentTriage": {
+        "id": "BASALT_HYENA_ELITE",
+        "verdict": "KEEP",
+        "reason": "SE 3/4 sloping posture, readable glowing eye, sharp basalt plates and embers, no shadow."
+      },
+      "route": "ROTATION_64_CANDIDATE",
+      "primaryScreenReason": "Head left, readable eye and body; inspect ear/limb identity before exact rotation scope.",
+      "art": "HOLD",
+      "dispatch": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "IVORY_FLYING_FOX_ELITE",
+      "nativeSize": 64,
+      "sourceSha256": "025facfab8e6b9a26c63de76910ca42cd49400168d8419f62a174f96e1a6b744",
+      "archive": {
+        "name": "FS_TB_V84_20261130_wave_c_RESULTS.zip",
+        "sha256": "36b2fe81b5b264feafef88d8df3dbe1a9422c69bb8e803399ec0babf92d47d73",
+        "bytes": 31285
+      },
+      "priorIndependentTriage": {
+        "id": "IVORY_FLYING_FOX_ELITE",
+        "verdict": "KEEP",
+        "reason": "SE 3/4 aerial glide, readable dark eyes with specular, ivory ruff, clean wings, no FX."
+      },
+      "route": "REVIEW_FIRST",
+      "primaryScreenReason": "Head toward right, eye legible; confirm bat anatomy, camera and eye maturity.",
+      "art": "HOLD",
+      "dispatch": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "RUBY_LOBSTER_ELITE",
+      "nativeSize": 64,
+      "sourceSha256": "a62cb68e05595effc1c83e55dfc511896363884699430becbd13a97f215c67ff",
+      "archive": {
+        "name": "FS_TB_V84_20261130_wave_c_RESULTS.zip",
+        "sha256": "36b2fe81b5b264feafef88d8df3dbe1a9422c69bb8e803399ec0babf92d47d73",
+        "bytes": 31285
+      },
+      "priorIndependentTriage": {
+        "id": "RUBY_LOBSTER_ELITE",
+        "verdict": "KEEP",
+        "reason": "SE 3/4 crustacean, readable eye stalks, defined claws and walking legs, rich ruby shell."
+      },
+      "route": "ROTATION_64_CANDIDATE",
+      "primaryScreenReason": "Head and claws left; maintain claw and eye anatomy, inspect original before exact rotation scope.",
+      "art": "HOLD",
+      "dispatch": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "TUNDRA_MUSKOX_ELITE",
+      "nativeSize": 64,
+      "sourceSha256": "b9add245ff8ea8241f60177d970790112d7e8376162f4a92859cf6996c241f94",
+      "archive": {
+        "name": "FS_TB_V84_20261130_wave_c_RESULTS.zip",
+        "sha256": "36b2fe81b5b264feafef88d8df3dbe1a9422c69bb8e803399ec0babf92d47d73",
+        "bytes": 31285
+      },
+      "priorIndependentTriage": {
+        "id": "TUNDRA_MUSKOX_ELITE",
+        "verdict": "HOLD",
+        "reason": "Eye/pupil unreadable in dark facial mass; horn boss lacks contrast, muddy muzzle."
+      },
+      "route": "EYE_THEN_DIRECTION",
+      "primaryScreenReason": "Original dark face lacks readable pupil; neither old nor R1 ready for rotation.",
+      "art": "HOLD",
+      "dispatch": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "VERMILION_SUN_HORSE_LEGEND",
+      "nativeSize": 128,
+      "sourceSha256": "39941b85dc1f7b05b303f66231c15bc52ee1f70a0197cbafa030d93128d354fe",
+      "archive": {
+        "name": "FS_TB_V84_20261130_wave_d_RESULTS.zip",
+        "sha256": "995e5ca3e30a6a3cc18deb3703bd4d867cc2518ccdf7ed2f8e345814accf3ca6",
+        "bytes": 74340
+      },
+      "priorIndependentTriage": {
+        "id": "VERMILION_SUN_HORSE_LEGEND",
+        "verdict": "HOLD",
+        "reason": "Missing far hind limb (only 3 legs visible); unstable tripod gait, needs fourth limb."
+      },
+      "route": "ANATOMY_REPAIR",
+      "primaryScreenReason": "Original stronger design but fourth leg uncertain; R1 clearer legs loses style; no automatic adoption.",
+      "art": "HOLD",
+      "dispatch": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "SAPPHIRE_HAMMERHEAD_LEGEND",
+      "nativeSize": 128,
+      "sourceSha256": "4bf049e82045cf173c8ca1e8b92f9191b97f58d05f561d7c77e314bc04d3ba48",
+      "archive": {
+        "name": "FS_TB_V84_20261130_wave_d_RESULTS.zip",
+        "sha256": "995e5ca3e30a6a3cc18deb3703bd4d867cc2518ccdf7ed2f8e345814accf3ca6",
+        "bytes": 74340
+      },
+      "priorIndependentTriage": {
+        "id": "SAPPHIRE_HAMMERHEAD_LEGEND",
+        "verdict": "REJECT",
+        "reason": "Lacks hammerhead cephalofoil; generic pointed dolphin/shark snout fails species design."
+      },
+      "route": "MORPHOLOGY_REDESIGN",
+      "primaryScreenReason": "Both variants lack T-shaped head; reject conditioning on wrong geometry.",
+      "art": "HOLD",
+      "dispatch": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "BAMBOO_SAGE_PANDA_LEGEND",
+      "nativeSize": 96,
+      "sourceSha256": "778ba02867633fe68ec6287c32096837af7c37d0e41ea64df81aa5caee128fff",
+      "archive": {
+        "name": "FS_TB_V84_20261130_wave_d_RESULTS.zip",
+        "sha256": "995e5ca3e30a6a3cc18deb3703bd4d867cc2518ccdf7ed2f8e345814accf3ca6",
+        "bytes": 74340
+      },
+      "priorIndependentTriage": {
+        "id": "BAMBOO_SAGE_PANDA_LEGEND",
+        "verdict": "KEEP",
+        "reason": "SE 3/4 bear stance, readable eye within patch, lush bamboo canopy clusters, no shadow."
+      },
+      "route": "DIRECTION_96_QUALIFICATION",
+      "primaryScreenReason": "Face left, distinct panda morphology; qualify native size before exact rotation.",
+      "art": "HOLD",
+      "dispatch": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "CITRINE_GRIFFIN_LEGEND",
+      "nativeSize": 128,
+      "sourceSha256": "f82e3b6ea1ceed54cd1a57ab04a20d8a36f40f82fe2f9eac080d2f367c7572b4",
+      "archive": {
+        "name": "FS_TB_V84_20261130_wave_d_RESULTS.zip",
+        "sha256": "995e5ca3e30a6a3cc18deb3703bd4d867cc2518ccdf7ed2f8e345814accf3ca6",
+        "bytes": 74340
+      },
+      "priorIndependentTriage": {
+        "id": "CITRINE_GRIFFIN_LEGEND",
+        "verdict": "KEEP",
+        "reason": "Regal SE 3/4 griffin, readable raptor eye, defined talons and wings, crisp contours."
+      },
+      "route": "REVIEW_FIRST",
+      "primaryScreenReason": "Right-facing, readable raptor eye; check perspective and limbs in native original.",
+      "art": "HOLD",
+      "dispatch": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "TIDAL_SAWFISH_LEGEND",
+      "nativeSize": 128,
+      "sourceSha256": "df09a30c68a625306ba09e466ba741827fdd4dacc66932a15cddc8fe8a4d6840",
+      "archive": {
+        "name": "FS_TB_V84_20261130_wave_d_RESULTS.zip",
+        "sha256": "995e5ca3e30a6a3cc18deb3703bd4d867cc2518ccdf7ed2f8e345814accf3ca6",
+        "bytes": 74340
+      },
+      "priorIndependentTriage": {
+        "id": "TIDAL_SAWFISH_LEGEND",
+        "verdict": "KEEP",
+        "reason": "Dynamic SE 3/4 sawfish, toothed rostrum, readable eye, clean aquatic contours, no FX."
+      },
+      "route": "REVIEW_FIRST",
+      "primaryScreenReason": "Right-biased distinctive saw rostrum; check eye, camera and detached pixels.",
+      "art": "HOLD",
+      "dispatch": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "NIGHT_BLOOM_ORCHID_BEAST_LEGEND",
+      "nativeSize": 96,
+      "sourceSha256": "83db570e720f41788b73dd2df4f3c4fd8a5e2b991688c21ee736809e44b48527",
+      "archive": {
+        "name": "FS_TB_V84_20261130_wave_d_RESULTS.zip",
+        "sha256": "995e5ca3e30a6a3cc18deb3703bd4d867cc2518ccdf7ed2f8e345814accf3ca6",
+        "bytes": 74340
+      },
+      "priorIndependentTriage": {
+        "id": "NIGHT_BLOOM_ORCHID_BEAST_LEGEND",
+        "verdict": "KEEP",
+        "reason": "SE 3/4 drake stance, readable eye under brow, defined 4 limbs, blooming orchid crest."
+      },
+      "route": "REVIEW_FIRST",
+      "primaryScreenReason": "Readable right-facing head and orchid crest; check 3/4, four limbs and mature eye.",
+      "art": "HOLD",
+      "dispatch": "NOT_AUTHORIZED"
+    }
+  ],
+  "priorV92": {
+    "newStills": 16,
+    "approved": 0,
+    "hold": 16,
+    "balance": 2514.6,
+    "remainingPriorCap": 8,
+    "notes": "Do not replay consumed jobs. Fresh exact scope and qualified review needed; no paid dispatch in V93 screening."
+  },
+  "next": "Prioritize REVIEW_FIRST 9 then three 64px rotation candidates after exact native source inspection and applicable independent scope review. No 96/128 rotation capability inferred from 64px; no anatomy/eye fixes by rotation."
+}
