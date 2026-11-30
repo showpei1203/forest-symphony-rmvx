@@ -7559,19 +7559,23 @@
     ],
     "rawDriveExact": "NOT_RUN",
     "independentArt": "STAGED_NOT_RUN",
-    "newBaselineSlots": 0
+    "newBaselineSlots": 0,
+    "nativeQA": {
+      "issue": 786,
+      "status": "SUBMITTED"
+    }
   },
   "latestV85": {
-    "status": "THREE_ACTUAL_SKILL_CLIPS_STUN_WAVE_PENDING",
+    "status": "SIX_ACTUAL_SKILL_STUN_CLIPS_RUNNER_SAVED_ART_HOLD",
     "planned": 6,
-    "actualProviderMotions": 3,
+    "actualProviderMotions": 6,
     "producerCommit": "18fad28d8d9186387194dac2026550901da276c9",
     "art": "HOLD",
     "preflightIssue": 782,
     "negativeIssue": 783,
-    "rawFrames": 27,
-    "reportedGenerations": 3,
-    "balance": 2533.6,
+    "rawFrames": 54,
+    "reportedGenerations": 6,
+    "balance": 2530.6,
     "issues": [
       784,
       785
@@ -7621,9 +7625,56 @@
         "archiveSHA256": "df96b20f5ed152064099d9a6329e593bf7a7f362e214e66a5f902e3ddbc8c674",
         "archiveBytes": 23965,
         "art": "HOLD"
+      },
+      {
+        "id": "S1_STUN",
+        "issue": 785,
+        "frames": 9,
+        "unique": 9,
+        "size": [
+          32,
+          32
+        ],
+        "generations": 1,
+        "archiveName": "FS_TB_V82_WOOD_20261130_S1_STUN.zip",
+        "archiveSHA256": "74777fc2074620aaacdf880de6d607221499dc69d8691bf8d595e7c8a9404cbd",
+        "archiveBytes": 14882,
+        "art": "HOLD"
+      },
+      {
+        "id": "S2_STUN",
+        "issue": 785,
+        "frames": 9,
+        "unique": 9,
+        "size": [
+          48,
+          48
+        ],
+        "generations": 1,
+        "archiveName": "FS_TB_V82_WOOD_20261130_S2_STUN.zip",
+        "archiveSHA256": "539ce2cacc9065d3071a07ed81977851231987066e12b86efdb71ae5fa734652",
+        "archiveBytes": 28971,
+        "art": "HOLD"
+      },
+      {
+        "id": "S3_STUN",
+        "issue": 785,
+        "frames": 9,
+        "unique": 9,
+        "size": [
+          64,
+          64
+        ],
+        "generations": 1,
+        "archiveName": "FS_TB_V82_WOOD_20261130_S3_STUN.zip",
+        "archiveSHA256": "2c5371cc0542d6d652eedfe796d980618b3aefe7152d68d09fb45a65af1255a6",
+        "archiveBytes": 23066,
+        "art": "HOLD"
       }
     ],
     "rawDriveExact": "NOT_RUN",
-    "newBaselineSlots": 0
+    "newBaselineSlots": 0,
+    "negative": "PASS_EXPECTED_REJECTION",
+    "independentArt": "NOT_RUN"
   }
 }
