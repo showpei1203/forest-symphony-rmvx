@@ -8001,14 +8001,14 @@
     "routeReadIssue": 873
   },
   "latestV92": {
-    "status": "WAVE_A_COMPLETE_WAVE_B_LIVE_RUNNING",
+    "status": "BOTH_WAVES_16_REAL_STATIC_COMPLETE_CLOUD_PASS_ART_HOLD",
     "reviewIssue": 873,
     "firstWaveIssue": 875,
-    "actualProviderStills": 8,
+    "actualProviderStills": 16,
     "actualProviderMotions": 0,
-    "reportedGenerations": 8,
+    "reportedGenerations": 16,
     "newBaselineSlots": 0,
-    "balance": 2522.6,
+    "balance": 2514.6,
     "cap": 24,
     "firstWaveReceipt": {
       "status": "BATCH_REPORT",
@@ -8153,7 +8153,7 @@
     },
     "privateDriveFolder": "1C5fURVyEaYglMVSk4DUU9Z1CS0L_mz_j",
     "bundleDriveId": "1ZNLrLoW9WkWo8UI1_IQGX8zqiE4mB9OB",
-    "independentCloudQA": "PASS exact raw SHA CRC alpha and edge 8/8",
+    "independentCloudQA": "PASS 16/16 provider raw PNG SHA, CRC, binary alpha, edge clear",
     "primaryArt": {
       "status": "ALL_HOLD_NO_APPROVAL",
       "ng": 6,
@@ -8221,18 +8221,224 @@
       "negative": "PASS_EXPECTED_REJECTION",
       "reviewIssue": 884,
       "review": "PASS",
-      "actualProviderStills": 0,
-      "reportedGenerations": 0,
+      "actualProviderStills": 8,
+      "reportedGenerations": 8,
       "liveRoute": "ENABLED_EXACT_REVIEWED",
       "previousReviewIssue": 882,
       "previousReviewStatus": "EMPTY_IDLE_PROVED_BY_883",
       "liveIssue": 887,
       "liveRun": 46509881053,
-      "liveStatus": "RUNNING",
-      "privateDriveFolder": "1NhoAnJkkxVIn7iHgBTcV383tl2agpX8E"
+      "liveStatus": "COMPLETE",
+      "privateDriveFolder": "1NhoAnJkkxVIn7iHgBTcV383tl2agpX8E",
+      "durationSeconds": 134,
+      "receipt": {
+        "status": "BATCH_REPORT",
+        "reason": "COMPLETE",
+        "saved": 8,
+        "newPosts": 8,
+        "totalGenerations": 8,
+        "remainingExpected": 2514.6,
+        "art": "HOLD",
+        "results": [
+          {
+            "id": "COPPER_MANTIS_SHRIMP_ELITE",
+            "manifestGitBlob": "e83362933ffe637357ddde4de04a3db4560c84c1",
+            "priorBundleSHA256": "c63f853908aaeae15c8aa8281bdb239e49eb3923b4eaecf23bdba15e244c5442",
+            "payloadSHA256": "4b8f8d5feeb5f385a3fd797bb8d28ea5162595895c8d7a9c203eb0f4fe134752",
+            "rawSHA256": "0f73daf0df2386d5a8f05d2e96af0a2a380306dbd8b5c7798f90342ead466e5e",
+            "pngSHA256": "d3c34e4515aeb3f7d41203ebaab132de8785d32d0662cb06a85265a74a11e537",
+            "generations": 1,
+            "technical": {
+              "binary_alpha": true,
+              "edge_clear": true,
+              "opaque_pixels": 686
+            },
+            "art": "HOLD",
+            "archiveSHA256": "b092b7933b8276085da4be0a7d24e0339b8ec5d98143214d956957c220c84701"
+          },
+          {
+            "id": "VELVET_KATYDID_S1",
+            "manifestGitBlob": "e83362933ffe637357ddde4de04a3db4560c84c1",
+            "priorBundleSHA256": "c63f853908aaeae15c8aa8281bdb239e49eb3923b4eaecf23bdba15e244c5442",
+            "payloadSHA256": "787d365a3dec82c388315b5812638a8418705610f9e6063181c7c5c5430d54f5",
+            "rawSHA256": "9003efcecb01264abcc1b0b8dc036e303b41f9fb94a2ceafb53fda185955ae07",
+            "pngSHA256": "48c564d472baa58a0222e8b85206a6a4045bd47032a5d85566b508a6b6e731c1",
+            "generations": 1,
+            "technical": {
+              "binary_alpha": true,
+              "edge_clear": true,
+              "opaque_pixels": 299
+            },
+            "art": "HOLD",
+            "archiveSHA256": "362331fba9bfc8b70bf6a4aeaa29455de8c0bc74e12d6c390443654be820d4d3"
+          },
+          {
+            "id": "QUARTZ_CADDIS_S1",
+            "manifestGitBlob": "e83362933ffe637357ddde4de04a3db4560c84c1",
+            "priorBundleSHA256": "c63f853908aaeae15c8aa8281bdb239e49eb3923b4eaecf23bdba15e244c5442",
+            "payloadSHA256": "787a9b1e88e64f7677139d7d53431adb450aece209010dc400d7cb47ecd49b83",
+            "rawSHA256": "1d92ef2dde228a58e7a532bbf72bef5dc8b098bded6e66d33e0fe3d4e1d5e6fc",
+            "pngSHA256": "5f11f19a98dde2e9bf8773c2bfc92224271876514350699c326332e1120fac6c",
+            "generations": 1,
+            "technical": {
+              "binary_alpha": true,
+              "edge_clear": true,
+              "opaque_pixels": 395
+            },
+            "art": "HOLD",
+            "archiveSHA256": "249970c3be1b9f9d2105183eafa706f5b0299cabd0e750c1a237acd460856e21"
+          },
+          {
+            "id": "SILVER_PIKA_S1",
+            "manifestGitBlob": "e83362933ffe637357ddde4de04a3db4560c84c1",
+            "priorBundleSHA256": "c63f853908aaeae15c8aa8281bdb239e49eb3923b4eaecf23bdba15e244c5442",
+            "payloadSHA256": "dca5615d221412da0efae27f51737aa0e9288b83b8fb42b8c48ae84d82f631e5",
+            "rawSHA256": "1ef8dbacbe530e7a6327880077b5f54fc38dcfef624b623a652cfc7603d7b9bd",
+            "pngSHA256": "739807006e5cccbf8d09a006d6f539694df6830ea869ea9483e0e37ba08f08b5",
+            "generations": 1,
+            "technical": {
+              "binary_alpha": true,
+              "edge_clear": true,
+              "opaque_pixels": 543
+            },
+            "art": "HOLD",
+            "archiveSHA256": "7b71ba5b9d874a26bce0cc7f55ef6beada010cbd1ced416f2f9b0329c16e59f6"
+          },
+          {
+            "id": "OCHRE_SUNDEW_S1",
+            "manifestGitBlob": "e83362933ffe637357ddde4de04a3db4560c84c1",
+            "priorBundleSHA256": "c63f853908aaeae15c8aa8281bdb239e49eb3923b4eaecf23bdba15e244c5442",
+            "payloadSHA256": "8116f433ce6ddaf78a4d0b0d5f3ccda42c593bf6cab0d16b7b744eb147433519",
+            "rawSHA256": "9fa8ddc61f7072e00a1d9ecb0e02062e946687d495cb83870a081e312c82d8e3",
+            "pngSHA256": "7e52266f9df0e829ecfe799d870bc0a429a54daf1dcd509ae999b6c321110274",
+            "generations": 1,
+            "technical": {
+              "binary_alpha": true,
+              "edge_clear": true,
+              "opaque_pixels": 290
+            },
+            "art": "HOLD",
+            "archiveSHA256": "05b12cc1b011e6052c5150f95d9a3a3ae76e305b3ed3471c7d420a3554e77012"
+          },
+          {
+            "id": "PORCELAIN_FRILLED_LIZARD_ELITE",
+            "manifestGitBlob": "e83362933ffe637357ddde4de04a3db4560c84c1",
+            "priorBundleSHA256": "c63f853908aaeae15c8aa8281bdb239e49eb3923b4eaecf23bdba15e244c5442",
+            "payloadSHA256": "ac03515b205c8164c027e30cf4d65434894f59c095ef2c3d0c4e266356a393d5",
+            "rawSHA256": "51bb5857b5675e96c4821a9735864996b699ca849bbbe2833fa6a4486120e776",
+            "pngSHA256": "71659c13e4e6000a27b993a0a7025bbce7229c3c7b783e465406cb261f274696",
+            "generations": 1,
+            "technical": {
+              "binary_alpha": true,
+              "edge_clear": true,
+              "opaque_pixels": 852
+            },
+            "art": "HOLD",
+            "archiveSHA256": "1457e90af8b7bf24bd6ca042a5948a61730c4018c37b58be7c69c4e537c1172e"
+          },
+          {
+            "id": "ABYSS_BELL_JELLY_LEGEND",
+            "manifestGitBlob": "e83362933ffe637357ddde4de04a3db4560c84c1",
+            "priorBundleSHA256": "c63f853908aaeae15c8aa8281bdb239e49eb3923b4eaecf23bdba15e244c5442",
+            "payloadSHA256": "4d04debdc5da413c88b4c39d819ae715d6e5482cf22bb37be9b7c93f0fa64a2d",
+            "rawSHA256": "e1bb5b6b846474ca053bae6e084027737fa54f2f9a561be4c10738b381beb3fc",
+            "pngSHA256": "1c6c41cedd9326316cee16faec217e06403146a406e3c067f3d19c256965f520",
+            "generations": 1,
+            "technical": {
+              "binary_alpha": true,
+              "edge_clear": true,
+              "opaque_pixels": 2538
+            },
+            "art": "HOLD",
+            "archiveSHA256": "d226ab17c1c840921c5dd82192a8a663357e963692b9166e559c0310ed7df884"
+          },
+          {
+            "id": "CELESTIAL_OKAPI_LEGEND",
+            "manifestGitBlob": "e83362933ffe637357ddde4de04a3db4560c84c1",
+            "priorBundleSHA256": "c63f853908aaeae15c8aa8281bdb239e49eb3923b4eaecf23bdba15e244c5442",
+            "payloadSHA256": "3f888c0a825afd4c9bf9713907af71fa5fc4a1cec5b4a1897e40f6b496a0a563",
+            "rawSHA256": "83ed747c6fe780060bbddb142e8e5772518e46679e241f507219557c9a9358de",
+            "pngSHA256": "c98535e570b1dec4760567051c9d5e85b4d5e907e370cafbb018a830b600449a",
+            "generations": 1,
+            "technical": {
+              "binary_alpha": true,
+              "edge_clear": true,
+              "opaque_pixels": 3611
+            },
+            "art": "HOLD",
+            "archiveSHA256": "b7f24410c272a31db636020b26db48f6a0c54369980ede7b96982913de7ff988"
+          }
+        ],
+        "bundleSHA256": "d7daeb1272a8873f3a0467c770a743b021c3a36fcccf90e85b988344dc105208",
+        "bundleBytes": 39295
+      },
+      "bundleDriveId": "1NPKPwKYDmvcuRQ_ZRt-zdApBkpcmylWT",
+      "independentCloudQA": "PASS",
+      "primaryArt": {
+        "status": "ART_HOLD",
+        "ng": 6,
+        "hold": 2,
+        "rows": [
+          {
+            "id": "COPPER_MANTIS_SHRIMP_ELITE",
+            "verdict": "HOLD",
+            "reason": "Body palette and segmentation clear, but eye stalks/striking clubs not unambiguously readable; head direction and 4px margin not established (left margin 2px).",
+            "pngSHA256": "d3c34e4515aeb3f7d41203ebaab132de8785d32d0662cb06a85265a74a11e537"
+          },
+          {
+            "id": "VELVET_KATYDID_S1",
+            "verdict": "NG",
+            "reason": "Very thin insect, lower-left head, near eye unreadable; antennae and jumping legs need clearer native pixel clusters.",
+            "pngSHA256": "48c564d472baa58a0222e8b85206a6a4045bd47032a5d85566b508a6b6e731c1"
+          },
+          {
+            "id": "QUARTZ_CADDIS_S1",
+            "verdict": "NG",
+            "reason": "Quartz appears above body as a separate-looking stone rather than carried tube case; face and readable eye absent.",
+            "pngSHA256": "5f11f19a98dde2e9bf8773c2bfc92224271876514350699c326332e1120fac6c"
+          },
+          {
+            "id": "SILVER_PIKA_S1",
+            "verdict": "NG",
+            "reason": "Long rabbit ears and visible tail contradict short round-eared pika; faces left. Eye readable but species/direction fail.",
+            "pngSHA256": "739807006e5cccbf8d09a006d6f539694df6830ea869ea9483e0e37ba08f08b5"
+          },
+          {
+            "id": "OCHRE_SUNDEW_S1",
+            "verdict": "NG",
+            "reason": "Plant sprite lacks the specified legible bud face and pupils; leaves are not a substitute for facial identity.",
+            "pngSHA256": "7e52266f9df0e829ecfe799d870bc0a429a54daf1dcd509ae999b6c321110274"
+          },
+          {
+            "id": "PORCELAIN_FRILLED_LIZARD_ELITE",
+            "verdict": "NG",
+            "reason": "Frill absent, head lower-left and anatomy side/overhead biased; species and facing fail.",
+            "pngSHA256": "71659c13e4e6000a27b993a0a7025bbce7229c3c7b783e465406cb261f274696"
+          },
+          {
+            "id": "ABYSS_BELL_JELLY_LEGEND",
+            "verdict": "HOLD",
+            "reason": "Clear two eyes and bell silhouette, attractive blue shading, but very juvenile face and frontal/left-biased sensory plane; appendage counts and mature divine style not verified.",
+            "pngSHA256": "1c6c41cedd9326316cee16faec217e06403146a406e3c067f3d19c256965f520"
+          },
+          {
+            "id": "CELESTIAL_OKAPI_LEGEND",
+            "verdict": "NG",
+            "reason": "Long donkey-like ears, no unmistakable ossicones, head left; stripes/markings not enough to establish okapi identity.",
+            "pngSHA256": "c98535e570b1dec4760567051c9d5e85b4d5e907e370cafbb018a830b600449a"
+          }
+        ]
+      },
+      "independentVisual": "NOT_RUN"
     },
     "endurance": "NOT_RUN",
     "art": "HOLD",
-    "firstWaveDurationSeconds": 225
+    "firstWaveDurationSeconds": 225,
+    "activeWorkerSecondsAcrossTwoRuns": 359,
+    "primaryArtSummary": {
+      "ng": 12,
+      "hold": 4,
+      "approved": 0
+    }
   }
 }
