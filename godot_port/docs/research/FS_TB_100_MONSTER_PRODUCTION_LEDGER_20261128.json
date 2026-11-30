@@ -7927,10 +7927,20 @@
     "newProviderMotions": 0,
     "art": "HOLD",
     "liveGeneration": "NOT_QUALIFIED",
-    "continuous90Minutes": "NOT_RUN"
+    "continuous90Minutes": "NOT_RUN",
+    "primaryPreliminaryArt": {
+      "status": "ART_HOLD",
+      "notes": [
+        "S1 TAUNT F03-F05 visibly opens beak; S2/S3 weak expression.",
+        "S3 CHARGE F03-F05 wings flare rather than gather.",
+        "S3 SKILL F02-F05 feet and lift need full review.",
+        "S3 STUN F02-F06 leg/pose continuity concern.",
+        "S3 eye hard to read at 2x; no promotion."
+      ]
+    }
   },
   "latestV90": {
-    "status": "LIVE_REPAIR_ADAPTER_SOURCE_STAGED_REVIEW_PENDING",
+    "status": "NATIVE_PREFLIGHT_PASS_INDEPENDENT_REVIEW_SUBMITTED_LIVE_HOLD",
     "sourceCommit": "5415c31d29645a1bce2f41275be4f909b3556bc6",
     "sourceBlob": "3de604195adb2fcf137339a05af920ae155a919d",
     "reviewIssue": 843,
@@ -7940,6 +7950,16 @@
     "floor": 2506.6,
     "newProviderPosts": 0,
     "art": "HOLD",
-    "liveDispatch": "NOT_AUTHORIZED_BY_GATE"
+    "liveDispatch": "NOT_AUTHORIZED_BY_GATE",
+    "reviewDispatch": {
+      "issue": 843,
+      "http": 202,
+      "threadId": "b670cf75-cd98-491e-9325-ed212831933a",
+      "messageId": "25e36a1d-d35c-4115-bc12-0b891ed753fe",
+      "state": "running at receipt"
+    },
+    "preflightIssue": 844,
+    "preflight": "PASS 8 exact specs, zero posts and writes",
+    "readbackIssue": 845
   }
 }
