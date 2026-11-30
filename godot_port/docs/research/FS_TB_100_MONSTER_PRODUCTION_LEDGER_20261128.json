@@ -7961,5 +7961,33 @@
     "preflightIssue": 844,
     "preflight": "PASS 8 exact specs, zero posts and writes",
     "readbackIssue": 845
+  },
+  "latestV91": {
+    "status": "DEDICATED_PREFLIGHT_PENDING_LIVE_HOLD",
+    "independentV90SourceReview": {
+      "issue": 854,
+      "verdict": "PASS",
+      "noNewModelCall": true,
+      "sourceBlob": "3de604195adb2fcf137339a05af920ae155a919d"
+    },
+    "balance": {
+      "issue": 857,
+      "subscriptionGenerations": 2530.6,
+      "creditUsd": 0
+    },
+    "negative": {
+      "cancelledIssue": 856,
+      "passIssue": 859
+    },
+    "wrapperCommit": "67c22ee55f21f15931d9ab106507c79547653cee",
+    "workflowCommit": "4c1876788634868d0b4dde100b95bf083bbe187a",
+    "dedicatedPreflightIssue": 862,
+    "paidRunEnabled": false,
+    "actualProviderStills": 0,
+    "actualProviderMotions": 0,
+    "reportedGenerations": 0,
+    "newBaselineSlots": 0,
+    "art": "HOLD",
+    "endurance": "NOT_RUN"
   }
 }
