@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "date": "2026-12-01",
-  "status": "INDEPENDENT_VISUAL_TRIAGE_COMPLETE",
+  "status": "INDEPENDENT_VISUAL_TRIAGE_COMPLETE_ONE_REAL_ROTATION_8_VIEWS_ART_HOLD",
   "sourceTriageBlob": "a7c713f249b2c68c88791c8e79482d3d95034b29",
   "review": {
     "issue": 894,
@@ -163,11 +163,107 @@
     "preflight": "PASS",
     "negativeIssue": 903,
     "negative": "PASS_EXPECTED_REJECTION",
-    "review": "PENDING",
-    "liveRoute": "NOT_ENABLED",
-    "newProviderViews": 0,
+    "review": "PASS",
+    "liveRoute": "ENABLED_EXACT_REVIEWED",
+    "newProviderViews": 8,
     "negativeRun": 46526355326,
-    "reviewIssue": 904
+    "reviewIssue": 904,
+    "liveIssue": 905,
+    "liveStatus": "COMPLETE",
+    "actualProviderJobs": 1,
+    "reportedGenerations": 1,
+    "balance": 2513.6,
+    "privateDriveFolder": "1ImmZyFQjX27DMk6Ang6uLd8WeLx3SC1y",
+    "bundleDriveId": "1MljGcyvQZCAOaYomtrN032yYyN6yPw19",
+    "receipt": {
+      "status": "BATCH_REPORT",
+      "reason": "COMPLETE",
+      "saved": 1,
+      "newPosts": 1,
+      "totalGenerations": 1,
+      "remainingExpected": 2513.6,
+      "unreconciledPosts": 0,
+      "art": "HOLD",
+      "results": [
+        {
+          "id": "FROST_LYNX_ELITE",
+          "sourceSHA256": "6ab0ff9300b569e11af6cdd49b422b78bfd0082e67acbee7e43f852d0862e856",
+          "payloadSHA256": "f28be8dce134068d7db17524724a297f00867ee09d59f83eb48c79d6771d22ac",
+          "rawSHA256": "0dbb1f032f3ddcdb9fcfd8cdc36bf8279faa9635970b20fc26eeab06735692b9",
+          "generations": 1,
+          "views": 8,
+          "frameSHA256": [
+            "acd61d0468a8a33e36cf4ec0c24808b66600d57f74ec69a55fed4721b503bdad",
+            "f2ecbc12521b330f081cb9ba594ec1f4283e5513c43401c0040f97f309411eda",
+            "2027a686896f97dc67982446fe79af93e5c58e49e32c8dd55e5f323d08177a51",
+            "6149d4ca3894d138c5a06be6454efd782fd0ee5577081e3566e5bb10183ea23d",
+            "1d3d570fe62efbabd99cfa8930cc5e08b0ef997306fbafae20922a00055a1877",
+            "eb9f85f482013e380f94ed1002478371696cf88782961be3d0968ae7dce9b554",
+            "abde892e9e5dbce33ff183f4c2125b833d329faef256154419b47640f0e85264",
+            "ac0046a4d6e261e29f5b5af68c4218feff9a3b27b1532edf4204a1b8cc3975b3"
+          ],
+          "technical": [
+            {
+              "binary_alpha": true,
+              "edge_clear": true,
+              "opaque_pixels": 1585
+            },
+            {
+              "binary_alpha": true,
+              "edge_clear": true,
+              "opaque_pixels": 1251
+            },
+            {
+              "binary_alpha": true,
+              "edge_clear": true,
+              "opaque_pixels": 1101
+            },
+            {
+              "binary_alpha": true,
+              "edge_clear": true,
+              "opaque_pixels": 1432
+            },
+            {
+              "binary_alpha": true,
+              "edge_clear": true,
+              "opaque_pixels": 1356
+            },
+            {
+              "binary_alpha": true,
+              "edge_clear": true,
+              "opaque_pixels": 1076
+            },
+            {
+              "binary_alpha": true,
+              "edge_clear": true,
+              "opaque_pixels": 1252
+            },
+            {
+              "binary_alpha": true,
+              "edge_clear": true,
+              "opaque_pixels": 1416
+            }
+          ],
+          "directionLabels": "UNVERIFIED",
+          "art": "HOLD",
+          "archiveSHA256": "394e97732d0abc0862344712cf1e03dce47e522defbc9cc439318df2e846ab33"
+        }
+      ],
+      "bundleSHA256": "3aeaa503716eee6d4248e3e4a267f71d4ed8ddf8885b0ec3954cecc8050851ea",
+      "bundleBytes": 32105
+    },
+    "independentCloudQA": "PASS outer/inner SHA/CRC, 8 exact raw PNGs, binary alpha and edges; four-pixel minimum margins all eight",
+    "primaryVisual": {
+      "candidate": "F02",
+      "verdict": "HOLD",
+      "reason": "Front-right three-quarter closest; narrower and more frontal than desired SE, tail/body proportions and eye color require comparison; F03 is right profile. F00 retains wrong left-facing original. F01 front, F04-F06 rear, F07 left profile. Do not infer frame index universally.",
+      "sourceSHA": "6ab0ff9300b569e11af6cdd49b422b78bfd0082e67acbee7e43f852d0862e856",
+      "frameSHA": "2027a686896f97dc67982446fe79af93e5c58e49e32c8dd55e5f323d08177a51",
+      "contactSHA256": "dfea72c3559d478e43e0d2347a7ab412fed2c60af990f1fd67b6cc8e48b0acfc"
+    },
+    "independentVisual": "NOT_RUN",
+    "ownerArt": "HOLD",
+    "newMotionSlots": 0
   },
   "notes": "Prior primary derivative sheet screening remains separate from independent original native review. Seven KEEP not approval; no motion promotion. Avoid rotating a source whose pupil is ambiguous; resolve lobster disagreement before spending."
 }
