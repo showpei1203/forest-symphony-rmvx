@@ -1,4 +1,7 @@
 ## V95 | 2026-12-01 | independent native visual triage complete; narrow rotation
+### V95 independent code PASS and actual dispatch
+#904 completed actual independent Gemini 3.8 Flash PASS (57s, root/message/oracle bound, HTTP201/202); exact review receipt https://github.com/showpei1203/chatgpt-pc-bridge/issues/904#issuecomment-7293821827. User continuation interpreted within existing shared 24 cap, only one source max3; authority 9457f9af56d6cf300afb9f5e3562919339400cbc. Activated exact reviewed workflow blob 73e1f85a04132eacbd26c5792ddda2745add88bf commit f6025e6f6100e759853047c962e08b3638d46ede. #905 single live run submitted; no receipt yet; do not replay. Primary reinspection of V93 derivative sheet confirms lobster head/claws left, independent KEEP disagreement unresolved; no automatic rotation or art promotion. No new provider output count until actual receipt.
+
 ### V95 qualification follow-up
 #903 deliberate malformed preflight denied at exact `Native fixed scope mismatch` before wrapper/worker (run 46526355326, job 142228764485, Actions log verified), expected negative PASS. #904 exact V95 independent source review submitted via fixed chat-only task; receipt pending, do not replay unknown. Live route not enabled. No new provider assets/cost. Both gates still require actual review completion before activation.
 
