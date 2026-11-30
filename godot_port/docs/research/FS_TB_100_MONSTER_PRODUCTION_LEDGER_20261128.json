@@ -62,7 +62,7 @@
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
     "throughput": "Owner 2026-11-29: target 60–72 real provider animation units per round; at least half allocated to new species; existing max 3 per bounded provider wave, no unattended paid dispatch, no blind retry. Planned, raw, alternate and ART approved counts separate.",
-    "next": "V78 96px high detail 6/6 native outputs, exact raw verified, 128px #760 pending. Correct enum highly detailed. No new motions/owner approval. All existing subscription today-only monster sprites.",
+    "next": "V76 and V78 24 standalone legendary candidates (12x64,6x96,6x128), each actual 1 generation, raw verified. V77 wrong enum 422 reserved no replay. Next choose strongest anatomy-specific masters and exact visual review; ordinary/elite/legendary tracks, no forced chains. No motion promotion. Current subscription 585.6, existing-subscription-only today. Need actual motion expansion from accepted sources, not endless variants.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
     "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types.",
     "eyeArtGate": "godot_port/docs/production/FS_TB_EYE_ART_GATE_20261129.md",
@@ -7052,20 +7052,22 @@
     "preflightIssue": 758,
     "waveAIssue": 759,
     "waveBIssue": 760,
-    "status": "SIX_REAL_96PX_RAW_VERIFIED_128PX_PENDING",
-    "actualProviderStills": 6,
+    "status": "TWELVE_REAL_96_128PX_RAW_VERIFIED_ART_HOLD",
+    "actualProviderStills": 12,
     "actualProviderMotions": 0,
-    "reportedGenerations": 6,
-    "balance": 591.6,
+    "reportedGenerations": 12,
+    "balance": 585.6,
     "archiveIds": [
-      "13yHFY1wteSQXKeQpKyx39JNZVUaLXG9e"
+      "13yHFY1wteSQXKeQpKyx39JNZVUaLXG9e",
+      "1UXJXVozOS3fMkJ0gbifwVD9X0MdXctOI"
     ],
     "archiveSHA256": [
-      "fa36e925e0defcc35e156eaca6f9f5378398b10e901b6ac70b760232f7c7e648"
+      "fa36e925e0defcc35e156eaca6f9f5378398b10e901b6ac70b760232f7c7e648",
+      "c46760724dae234a50cfe82bd578737404272a849ec94a7bc935ef7f8e31d3e4"
     ],
-    "rawDriveExact": 6,
-    "binaryAlpha": 6,
-    "edgeClear": 5,
+    "rawDriveExact": 12,
+    "binaryAlpha": 12,
+    "edgeClear": 11,
     "art": "HOLD"
   }
 }
