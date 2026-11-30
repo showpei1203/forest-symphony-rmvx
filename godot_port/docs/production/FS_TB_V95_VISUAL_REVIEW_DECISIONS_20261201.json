@@ -261,9 +261,10 @@
       "frameSHA": "2027a686896f97dc67982446fe79af93e5c58e49e32c8dd55e5f323d08177a51",
       "contactSHA256": "dfea72c3559d478e43e0d2347a7ab412fed2c60af990f1fd67b6cc8e48b0acfc"
     },
-    "independentVisual": "NOT_RUN",
+    "independentVisual": "REQUESTED_PENDING",
     "ownerArt": "HOLD",
-    "newMotionSlots": 0
+    "newMotionSlots": 0,
+    "independentVisualIssue": 906
   },
   "notes": "Prior primary derivative sheet screening remains separate from independent original native review. Seven KEEP not approval; no motion promotion. Avoid rotating a source whose pupil is ambiguous; resolve lobster disagreement before spending."
 }
