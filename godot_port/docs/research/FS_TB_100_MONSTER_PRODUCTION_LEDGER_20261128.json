@@ -7274,7 +7274,7 @@
     "newBaselineSlots": 0
   },
   "latestV84": {
-    "status": "V84_PARTIAL_ACTUAL_STILLS_WAVE_D_PENDING",
+    "status": "TWENTY_FOUR_REAL_NATIVE_STILLS_ART_HOLD",
     "planned": 24,
     "rare": 12,
     "legendary": 12,
@@ -7286,12 +7286,12 @@
     "preflightIssue": 776,
     "negativeIssue": 777,
     "waveAIssue": 778,
-    "actualProviderStills": 18,
+    "actualProviderStills": 24,
     "actualProviderMotions": 0,
-    "reportedGenerations": 18,
+    "reportedGenerations": 24,
     "art": "HOLD",
     "producerCommit": "f615fa2257eb501a34f3e15993998a98259e3620",
-    "balance": 2542.6,
+    "balance": 2536.6,
     "waveBIssue": 779,
     "waveCIssue": 780,
     "waveDIssue": 781,
@@ -7490,6 +7490,71 @@
             "art": "HOLD"
           }
         ]
+      },
+      {
+        "issue": 781,
+        "wave": "wave_d",
+        "archive": {
+          "name": "FS_TB_V84_20261130_wave_d_RESULTS.zip",
+          "sha256": "995e5ca3e30a6a3cc18deb3703bd4d867cc2518ccdf7ed2f8e345814accf3ca6",
+          "bytes": 74340
+        },
+        "results": [
+          {
+            "id": "VERMILION_SUN_HORSE_LEGEND",
+            "status": "SAVED",
+            "posts": 1,
+            "png_sha256": "39941b85dc1f7b05b303f66231c15bc52ee1f70a0197cbafa030d93128d354fe",
+            "generations": 1,
+            "size": 128,
+            "art": "HOLD"
+          },
+          {
+            "id": "SAPPHIRE_HAMMERHEAD_LEGEND",
+            "status": "SAVED",
+            "posts": 1,
+            "png_sha256": "4bf049e82045cf173c8ca1e8b92f9191b97f58d05f561d7c77e314bc04d3ba48",
+            "generations": 1,
+            "size": 128,
+            "art": "HOLD"
+          },
+          {
+            "id": "BAMBOO_SAGE_PANDA_LEGEND",
+            "status": "SAVED",
+            "posts": 1,
+            "png_sha256": "778ba02867633fe68ec6287c32096837af7c37d0e41ea64df81aa5caee128fff",
+            "generations": 1,
+            "size": 96,
+            "art": "HOLD"
+          },
+          {
+            "id": "CITRINE_GRIFFIN_LEGEND",
+            "status": "SAVED",
+            "posts": 1,
+            "png_sha256": "f82e3b6ea1ceed54cd1a57ab04a20d8a36f40f82fe2f9eac080d2f367c7572b4",
+            "generations": 1,
+            "size": 128,
+            "art": "HOLD"
+          },
+          {
+            "id": "TIDAL_SAWFISH_LEGEND",
+            "status": "SAVED",
+            "posts": 1,
+            "png_sha256": "df09a30c68a625306ba09e466ba741827fdd4dacc66932a15cddc8fe8a4d6840",
+            "generations": 1,
+            "size": 128,
+            "art": "HOLD"
+          },
+          {
+            "id": "NIGHT_BLOOM_ORCHID_BEAST_LEGEND",
+            "status": "SAVED",
+            "posts": 1,
+            "png_sha256": "83db570e720f41788b73dd2df4f3c4fd8a5e2b991688c21ee736809e44b48527",
+            "generations": 1,
+            "size": 96,
+            "art": "HOLD"
+          }
+        ]
       }
     ],
     "rawDriveExact": "NOT_RUN",
@@ -7497,10 +7562,12 @@
     "newBaselineSlots": 0
   },
   "latestV85": {
-    "status": "SIX_DISTINCT_REVISED_SKILL_STUN_SPECS_SOURCE_STAGED_NOT_DISPATCHED",
+    "status": "EXACT_NATIVE_PREFLIGHT_PASS_NEGATIVE_TEST_PENDING",
     "planned": 6,
     "actualProviderMotions": 0,
     "producerCommit": "18fad28d8d9186387194dac2026550901da276c9",
-    "art": "HOLD"
+    "art": "HOLD",
+    "preflightIssue": 782,
+    "negativeIssue": 783
   }
 }
