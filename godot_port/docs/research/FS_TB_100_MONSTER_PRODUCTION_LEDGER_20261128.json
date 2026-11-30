@@ -7274,7 +7274,7 @@
     "newBaselineSlots": 0
   },
   "latestV84": {
-    "status": "NATIVE_PREFLIGHT_PASS_WAVE_A_SUBMITTED",
+    "status": "V84_PARTIAL_ACTUAL_STILLS_WAVE_D_PENDING",
     "planned": 24,
     "rare": 12,
     "legendary": 12,
@@ -7286,11 +7286,215 @@
     "preflightIssue": 776,
     "negativeIssue": 777,
     "waveAIssue": 778,
-    "actualProviderStills": 0,
+    "actualProviderStills": 18,
     "actualProviderMotions": 0,
-    "reportedGenerations": 0,
+    "reportedGenerations": 18,
     "art": "HOLD",
-    "producerCommit": "f615fa2257eb501a34f3e15993998a98259e3620"
+    "producerCommit": "f615fa2257eb501a34f3e15993998a98259e3620",
+    "balance": 2542.6,
+    "waveBIssue": 779,
+    "waveCIssue": 780,
+    "waveDIssue": 781,
+    "records": [
+      {
+        "issue": 778,
+        "wave": "wave_a",
+        "archive": {
+          "name": "FS_TB_V84_20261130_wave_a_RESULTS.zip",
+          "sha256": "654fe90597e641e44499c5bc5af10e9bcb803b5e123e079192f5e8c90d0933c5",
+          "bytes": 36376
+        },
+        "results": [
+          {
+            "id": "VERDIGRIS_ARMADILLO_ELITE",
+            "status": "SAVED",
+            "posts": 1,
+            "png_sha256": "f5a233c5a9774c80fa3988578c8767e276286aca61ad2d000a3e1353c89ba6be",
+            "generations": 1,
+            "size": 64,
+            "art": "HOLD"
+          },
+          {
+            "id": "GLASSWING_BAT_ELITE",
+            "status": "SAVED",
+            "posts": 1,
+            "png_sha256": "a1b46fa42f2b764a8b3176b6162bb4be418a5241c935f065777b3c2504761490",
+            "generations": 1,
+            "size": 64,
+            "art": "HOLD"
+          },
+          {
+            "id": "PEARL_SNAIL_ELITE",
+            "status": "SAVED",
+            "posts": 1,
+            "png_sha256": "d5697e13be4fd7a1e0cb3c6f659d9006d983a2228582bc81290a37112780ec1d",
+            "generations": 1,
+            "size": 64,
+            "art": "HOLD"
+          },
+          {
+            "id": "CORAL_HERMIT_ELITE",
+            "status": "SAVED",
+            "posts": 1,
+            "png_sha256": "198b7b947e39ea91df8f3f8f8f11e15fd1b1bee7d8413eba2d453df7e0169cc9",
+            "generations": 1,
+            "size": 64,
+            "art": "HOLD"
+          },
+          {
+            "id": "MOSS_PANGOLIN_ELITE",
+            "status": "SAVED",
+            "posts": 1,
+            "png_sha256": "bd2ba16508fd21e6407bba198220cef0782b88a699ccbc582f89374e315c58da",
+            "generations": 1,
+            "size": 64,
+            "art": "HOLD"
+          },
+          {
+            "id": "AMETHYST_SCORPION_ELITE",
+            "status": "SAVED",
+            "posts": 1,
+            "png_sha256": "e6c25138ef6acb5ee84a77c1e1b1460a9b6cafc8187dbf8740e6ea05734efd24",
+            "generations": 1,
+            "size": 64,
+            "art": "HOLD"
+          }
+        ]
+      },
+      {
+        "issue": 779,
+        "wave": "wave_b",
+        "archive": {
+          "name": "FS_TB_V84_20261130_wave_b_RESULTS.zip",
+          "sha256": "a11d37f89880cd2da309b7ec1772ba695184d7dcf3f7141de80be528718faf1b",
+          "bytes": 59849
+        },
+        "results": [
+          {
+            "id": "CLOUD_ALBATROSS_LEGEND",
+            "status": "SAVED",
+            "posts": 1,
+            "png_sha256": "a99273d78be62f651516797d1877323e0b1e99a928382c1bfa5aa465e4cc16fe",
+            "generations": 1,
+            "size": 96,
+            "art": "HOLD"
+          },
+          {
+            "id": "JADE_BISON_LEGEND",
+            "status": "SAVED",
+            "posts": 1,
+            "png_sha256": "dbfccc56b6090abaa7cae3f989e289a5687afd4cc8908e016d8f196eb91e79be",
+            "generations": 1,
+            "size": 128,
+            "art": "HOLD"
+          },
+          {
+            "id": "MOONSTONE_IBIS_LEGEND",
+            "status": "SAVED",
+            "posts": 1,
+            "png_sha256": "d95c0912106fc9a1c1b7185297e7e7144075d1a66a97eb5e81e8cb8d8747a875",
+            "generations": 1,
+            "size": 96,
+            "art": "HOLD"
+          },
+          {
+            "id": "SANDGLASS_TORTOISE_LEGEND",
+            "status": "SAVED",
+            "posts": 1,
+            "png_sha256": "b003a6c7a8119bc106601e60080d9d5465ab62e9df249e739ef213af1cc5c16b",
+            "generations": 1,
+            "size": 128,
+            "art": "HOLD"
+          },
+          {
+            "id": "OBSIDIAN_ORCA_LEGEND",
+            "status": "SAVED",
+            "posts": 1,
+            "png_sha256": "22484b069ee829465db9c38b49eb0380754eab8b639f9962930f538ad039bb44",
+            "generations": 1,
+            "size": 128,
+            "art": "HOLD"
+          },
+          {
+            "id": "EMBER_SILK_MOTH_LEGEND",
+            "status": "SAVED",
+            "posts": 1,
+            "png_sha256": "35fe38e183e9841ea7cbad2abf18ff93413edd32aa516f8c8b439c548dbcaa80",
+            "generations": 1,
+            "size": 96,
+            "art": "HOLD"
+          }
+        ]
+      },
+      {
+        "issue": 780,
+        "wave": "wave_c",
+        "archive": {
+          "name": "FS_TB_V84_20261130_wave_c_RESULTS.zip",
+          "sha256": "36b2fe81b5b264feafef88d8df3dbe1a9422c69bb8e803399ec0babf92d47d73",
+          "bytes": 31285
+        },
+        "results": [
+          {
+            "id": "FROST_LYNX_ELITE",
+            "status": "SAVED",
+            "posts": 1,
+            "png_sha256": "6ab0ff9300b569e11af6cdd49b422b78bfd0082e67acbee7e43f852d0862e856",
+            "generations": 1,
+            "size": 64,
+            "art": "HOLD"
+          },
+          {
+            "id": "SUNKEN_NAUTILUS_ELITE",
+            "status": "SAVED",
+            "posts": 1,
+            "png_sha256": "d75b26b659410a15218c4fc7f34d290d2347572b2ec6adbbe33e161eefccd10b",
+            "generations": 1,
+            "size": 64,
+            "art": "HOLD"
+          },
+          {
+            "id": "BASALT_HYENA_ELITE",
+            "status": "SAVED",
+            "posts": 1,
+            "png_sha256": "eb3528f80677d461a8e3fdd8af52fc7fda3d7d58ed57e167e317898da8757e6a",
+            "generations": 1,
+            "size": 64,
+            "art": "HOLD"
+          },
+          {
+            "id": "IVORY_FLYING_FOX_ELITE",
+            "status": "SAVED",
+            "posts": 1,
+            "png_sha256": "025facfab8e6b9a26c63de76910ca42cd49400168d8419f62a174f96e1a6b744",
+            "generations": 1,
+            "size": 64,
+            "art": "HOLD"
+          },
+          {
+            "id": "RUBY_LOBSTER_ELITE",
+            "status": "SAVED",
+            "posts": 1,
+            "png_sha256": "a62cb68e05595effc1c83e55dfc511896363884699430becbd13a97f215c67ff",
+            "generations": 1,
+            "size": 64,
+            "art": "HOLD"
+          },
+          {
+            "id": "TUNDRA_MUSKOX_ELITE",
+            "status": "SAVED",
+            "posts": 1,
+            "png_sha256": "b9add245ff8ea8241f60177d970790112d7e8376162f4a92859cf6996c241f94",
+            "generations": 1,
+            "size": 64,
+            "art": "HOLD"
+          }
+        ]
+      }
+    ],
+    "rawDriveExact": "NOT_RUN",
+    "independentArt": "STAGED_NOT_RUN",
+    "newBaselineSlots": 0
   },
   "latestV85": {
     "status": "SIX_DISTINCT_REVISED_SKILL_STUN_SPECS_SOURCE_STAGED_NOT_DISPATCHED",
