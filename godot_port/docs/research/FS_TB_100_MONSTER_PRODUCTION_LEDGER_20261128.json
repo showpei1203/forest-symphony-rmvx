@@ -8605,10 +8605,12 @@
       "preflightIssue": 901,
       "preflight": "PASS",
       "negativeIssue": 903,
-      "negative": "PENDING",
-      "review": "NOT_RUN",
+      "negative": "PASS_EXPECTED_REJECTION",
+      "review": "PENDING",
       "liveRoute": "NOT_ENABLED",
-      "newProviderViews": 0
+      "newProviderViews": 0,
+      "negativeRun": 46526355326,
+      "reviewIssue": 904
     },
     "notes": "Prior primary derivative sheet screening remains separate from independent original native review. Seven KEEP not approval; no motion promotion. Avoid rotating a source whose pupil is ambiguous; resolve lobster disagreement before spending."
   }
