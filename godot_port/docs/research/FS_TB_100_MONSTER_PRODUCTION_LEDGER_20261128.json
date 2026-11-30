@@ -62,7 +62,7 @@
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
     "throughput": "Owner 2026-11-29: target 60–72 real provider animation units per round; at least half allocated to new species; existing max 3 per bounded provider wave, no unattended paid dispatch, no blind retry. Planned, raw, alternate and ART approved counts separate.",
-    "next": "V76 and V78 24 standalone legendary candidates (12x64,6x96,6x128), each actual 1 generation, raw verified. V77 wrong enum 422 reserved no replay. Next choose strongest anatomy-specific masters and exact visual review; ordinary/elite/legendary tracks, no forced chains. No motion promotion. Current subscription 585.6, existing-subscription-only today. Need actual motion expansion from accepted sources, not endless variants.",
+    "next": "V79 4 actual revised Wood approved-source motion trials, 36 raw exact, no promotion. V80 six rare and six standalone legendary candidates 64/96/128, #764 PASS #765 pending. Today's existing subscription only; no replay or USD.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
     "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types.",
     "eyeArtGate": "godot_port/docs/production/FS_TB_EYE_ART_GATE_20261129.md",
@@ -7069,5 +7069,50 @@
     "binaryAlpha": 12,
     "edgeClear": 11,
     "art": "HOLD"
+  },
+  "latestV79": {
+    "status": "FOUR_REAL_REVISED_WOOD_MOTION_CANDIDATES_RAW_VERIFIED_ART_HOLD",
+    "preflightIssue": 761,
+    "issues": [
+      762,
+      763
+    ],
+    "actualProviderStills": 0,
+    "actualProviderMotions": 4,
+    "rawFrames": 36,
+    "reportedGenerations": 4,
+    "balance": 581.6,
+    "rawDriveExact": 36,
+    "binaryAlpha": 36,
+    "edgeClear": 36,
+    "sourceF0Exact": 4,
+    "archiveIds": [
+      "1NmqgcnU1G7JaqBTijb-CvoepPSWhtS_c",
+      "1IKHb0WwTZ9gIIfN4F1vX1vpZNA1XORh2",
+      "1XNYTJk3D4CGGY6SF7ImKSx2l3w1hxljG",
+      "1BaExBQzl1wmHXqI6NcXHNr5k2JeI2M71"
+    ],
+    "archiveSHA256": [
+      "ae1b845b79e1f81ea2be66574dca44319ad3e039b118e8bd647849d8c3a494d3",
+      "b39ba93e3246a355ca1b2edba8950cf53c478fe13ea0768ed105f5bd2c00788d",
+      "9c0a53ede7781166e627f0870d4fb8bb26c5c7e8211ae30b07a1eeba01e4fc0a",
+      "1bc2ecd69ba9ea71e21703c8b9b5f65cb22d5e3323264def25e741ab6400e310"
+    ],
+    "art": "HOLD",
+    "newBaselineSlots": 0,
+    "motions": [
+      "S1_RUN",
+      "S2_RUN",
+      "S3_RUN",
+      "S3_HURT"
+    ]
+  },
+  "latestV80": {
+    "status": "WAVE_A_SUBMITTED_RECEIPT_PENDING",
+    "preflightIssue": 764,
+    "waveAIssue": 765,
+    "planned": 12,
+    "actualProviderStills": 0,
+    "actualProviderMotions": 0
   }
 }
