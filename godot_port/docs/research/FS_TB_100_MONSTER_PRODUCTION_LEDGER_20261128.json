@@ -7164,5 +7164,139 @@
     "edgeClear": 24,
     "art": "HOLD_DIRECTION_AND_IDENTITY_REVIEW",
     "candidateDirection": "F02 each right-facing; ram strongest three-quarter, heron/seahorse still side-biased; direction indices not universal"
+  },
+  "latestV83": {
+    "status": "SIX_REAL_WOOD_REVISED_MOTION_CANDIDATES_RUNNER_SAVED_CLOUD_INDEPENDENT_READBACK_PENDING",
+    "preflightIssue": 772,
+    "negativeIssue": 773,
+    "issues": [
+      774,
+      775
+    ],
+    "actualProviderMotions": 6,
+    "rawFrames": 54,
+    "reportedGenerations": 6,
+    "balance": 2560.6,
+    "records": [
+      {
+        "id": "S1_TAUNT",
+        "issue": 774,
+        "frames": 9,
+        "unique": 9,
+        "size": [
+          32,
+          32
+        ],
+        "generations": 1,
+        "archiveName": "FS_TB_V82_WOOD_20261130_S1_TAUNT.zip",
+        "archiveSHA256": "135e92bbda42cd1cfa9daf82024bde70226219c8b33898f90d173937d31e347e",
+        "archiveBytes": 14739,
+        "art": "HOLD"
+      },
+      {
+        "id": "S2_TAUNT",
+        "issue": 774,
+        "frames": 9,
+        "unique": 9,
+        "size": [
+          48,
+          48
+        ],
+        "generations": 1,
+        "archiveName": "FS_TB_V82_WOOD_20261130_S2_TAUNT.zip",
+        "archiveSHA256": "5c454b3fe4f25b7ed59f1e40af728c39b7fb3c0d28a58e8df04b2a8db0143eed",
+        "archiveBytes": 29634,
+        "art": "HOLD"
+      },
+      {
+        "id": "S3_TAUNT",
+        "issue": 774,
+        "frames": 9,
+        "unique": 9,
+        "size": [
+          64,
+          64
+        ],
+        "generations": 1,
+        "archiveName": "FS_TB_V82_WOOD_20261130_S3_TAUNT.zip",
+        "archiveSHA256": "75862bfe0debdb3efef35d3ce2f9b205b445f30403e6b2142666c4fdfbaf35d4",
+        "archiveBytes": 22832,
+        "art": "HOLD"
+      },
+      {
+        "id": "S1_CHARGE",
+        "issue": 775,
+        "frames": 9,
+        "unique": 9,
+        "size": [
+          32,
+          32
+        ],
+        "generations": 1,
+        "archiveName": "FS_TB_V82_WOOD_20261130_S1_CHARGE.zip",
+        "archiveSHA256": "dce035f510e6b442489ae611c7a5007a8352ce0ddf5a659e76bffbc175a8eafd",
+        "archiveBytes": 14676,
+        "art": "HOLD"
+      },
+      {
+        "id": "S2_CHARGE",
+        "issue": 775,
+        "frames": 9,
+        "unique": 9,
+        "size": [
+          48,
+          48
+        ],
+        "generations": 1,
+        "archiveName": "FS_TB_V82_WOOD_20261130_S2_CHARGE.zip",
+        "archiveSHA256": "ded96dd80b4416296ce3408afe7ff23a4e6a3b496703a46d5ecf47ce5d08763d",
+        "archiveBytes": 29382,
+        "art": "HOLD"
+      },
+      {
+        "id": "S3_CHARGE",
+        "issue": 775,
+        "frames": 9,
+        "unique": 9,
+        "size": [
+          64,
+          64
+        ],
+        "generations": 1,
+        "archiveName": "FS_TB_V82_WOOD_20261130_S3_CHARGE.zip",
+        "archiveSHA256": "d39dcdcfc5017c37beec86d15a8b3baabfd2b4d3615b0536362323330771158d",
+        "archiveBytes": 22533,
+        "art": "HOLD"
+      }
+    ],
+    "rawDriveExact": "NOT_RUN",
+    "independentArt": "NOT_RUN",
+    "newBaselineSlots": 0
+  },
+  "latestV84": {
+    "status": "NATIVE_PREFLIGHT_PASS_WAVE_A_SUBMITTED",
+    "planned": 24,
+    "rare": 12,
+    "legendary": 12,
+    "nativeSizes": [
+      64,
+      96,
+      128
+    ],
+    "preflightIssue": 776,
+    "negativeIssue": 777,
+    "waveAIssue": 778,
+    "actualProviderStills": 0,
+    "actualProviderMotions": 0,
+    "reportedGenerations": 0,
+    "art": "HOLD",
+    "producerCommit": "f615fa2257eb501a34f3e15993998a98259e3620"
+  },
+  "latestV85": {
+    "status": "SIX_DISTINCT_REVISED_SKILL_STUN_SPECS_SOURCE_STAGED_NOT_DISPATCHED",
+    "planned": 6,
+    "actualProviderMotions": 0,
+    "producerCommit": "18fad28d8d9186387194dac2026550901da276c9",
+    "art": "HOLD"
   }
 }
