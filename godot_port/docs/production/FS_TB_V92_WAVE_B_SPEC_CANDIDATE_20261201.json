@@ -1,0 +1,210 @@
+{
+  "schema": 1,
+  "status": "INACTIVE_CANDIDATE_NOT_AUTHORIZED_NOT_EXECUTED",
+  "date": "2026-12-01",
+  "wave": "V92_B",
+  "firstWaveIssue": 875,
+  "referencePolicy": "FS_TB_STYLE_LOCK_V1_20261129.md and FS_TB_EYE_ART_GATE_20261129.md",
+  "ledgerBlob": "99d515cc20a09d352d6fb2a62850071d891f1cc9",
+  "providerRoute": "/v1/generate-image-pixflux",
+  "specs": [
+    {
+      "id": "COPPER_MANTIS_SHRIMP_ELITE",
+      "name": "銅拳螳螂蝦",
+      "tier": "elite",
+      "size": 64,
+      "element": "water-metal",
+      "seed": 2026129201,
+      "evolution": "standalone",
+      "artCheck": "Verify paired club appendages, eye stalks and articulated tail; no lobster claws.",
+      "payload": {
+        "description": "Copper mantis shrimp with long articulated segmented abdomen receding upper left, two distinct stalked eyes on head lower right, folded paired striking clubs under head, paired antennae, teal and burnt copper carapace, leg cluster attached under thorax. Original handcrafted 16-bit JRPG native pixel monster, SE three-quarter overhead orthographic, head or sensory plane toward lower right, selective dark contour, top-left lighting, crisp material-specific pixel clusters, full-body silhouette centered with at least four clear transparent pixels at each edge. Species-appropriate moderate eye and stable anatomy. No background, ground, shadow, detached particles, text or objects.",
+        "image_size": {
+          "width": 64,
+          "height": 64
+        },
+        "direction": "south-east",
+        "detail": "medium detail",
+        "outline": "selective outline",
+        "no_background": true,
+        "seed": 2026129201
+      }
+    },
+    {
+      "id": "VELVET_KATYDID_S1",
+      "name": "絨葉螽斯",
+      "tier": "ordinary",
+      "size": 40,
+      "element": "wood",
+      "seed": 2026129202,
+      "evolution": "optional_future_forms",
+      "artCheck": "Six legs as perspective allows; bent hind legs; head eye distinct from leaf texture.",
+      "payload": {
+        "description": "Small leaf katydid with green velvet leaf-shaped folded wings, two long antennae, six attached legs with oversized bent hind jumping legs, moderately expressive readable near eye on rounded head lower right. Warm leaf highlights, no vegetation underneath. Original handcrafted 16-bit JRPG native pixel monster, SE three-quarter overhead orthographic, head or sensory plane toward lower right, selective dark contour, top-left lighting, crisp material-specific pixel clusters, full-body silhouette centered with at least four clear transparent pixels at each edge. Species-appropriate moderate eye and stable anatomy. No background, ground, shadow, detached particles, text or objects.",
+        "image_size": {
+          "width": 40,
+          "height": 40
+        },
+        "direction": "south-east",
+        "detail": "medium detail",
+        "outline": "selective outline",
+        "no_background": true,
+        "seed": 2026129202
+      }
+    },
+    {
+      "id": "QUARTZ_CADDIS_S1",
+      "name": "晶巢石蛾幼獸",
+      "tier": "ordinary",
+      "size": 40,
+      "element": "earth-water",
+      "seed": 2026129203,
+      "evolution": "optional_future_forms",
+      "artCheck": "Single connected case and larval head; readable head-eye separation; no separate rock.",
+      "payload": {
+        "description": "A caddisfly larva carrying one irregular quartz pebble tube case, cream segmented larval head and thorax projecting lower right, three pairs of tiny forebody legs, a clear dark eye in head cluster. Mineral case is carried on body, not ground. Original handcrafted 16-bit JRPG native pixel monster, SE three-quarter overhead orthographic, head or sensory plane toward lower right, selective dark contour, top-left lighting, crisp material-specific pixel clusters, full-body silhouette centered with at least four clear transparent pixels at each edge. Species-appropriate moderate eye and stable anatomy. No background, ground, shadow, detached particles, text or objects.",
+        "image_size": {
+          "width": 40,
+          "height": 40
+        },
+        "direction": "south-east",
+        "detail": "medium detail",
+        "outline": "selective outline",
+        "no_background": true,
+        "seed": 2026129203
+      }
+    },
+    {
+      "id": "SILVER_PIKA_S1",
+      "name": "銀霜鼠兔",
+      "tier": "ordinary",
+      "size": 40,
+      "element": "ice",
+      "seed": 2026129204,
+      "evolution": "optional_future_forms",
+      "artCheck": "Short ears and compact body distinct from long-eared rabbit; no extra limbs.",
+      "payload": {
+        "description": "Young silver pika with short round ears, compact rabbitlike body, tiny concealed tail, four small grounded paws, pale blue-silver fur and a warm dark eye with one catchlight, head lower right, rear upper left. Original handcrafted 16-bit JRPG native pixel monster, SE three-quarter overhead orthographic, head or sensory plane toward lower right, selective dark contour, top-left lighting, crisp material-specific pixel clusters, full-body silhouette centered with at least four clear transparent pixels at each edge. Species-appropriate moderate eye and stable anatomy. No background, ground, shadow, detached particles, text or objects.",
+        "image_size": {
+          "width": 40,
+          "height": 40
+        },
+        "direction": "south-east",
+        "detail": "medium detail",
+        "outline": "selective outline",
+        "no_background": true,
+        "seed": 2026129204
+      }
+    },
+    {
+      "id": "OCHRE_SUNDEW_S1",
+      "name": "赭露食蟲草",
+      "tier": "ordinary",
+      "size": 40,
+      "element": "wood-poison",
+      "seed": 2026129205,
+      "evolution": "optional_future_forms",
+      "artCheck": "Eyes on bud only; leaf dew not detached particles; grounded root feet.",
+      "payload": {
+        "description": "Original tiny walking sundew plant creature with one central living bud face, compact dark pupils, three attached root feet and four broad reddish spoon-shaped leaves with integrated dew highlights, upper-left foliage and lower-right head plane. Original handcrafted 16-bit JRPG native pixel monster, SE three-quarter overhead orthographic, head or sensory plane toward lower right, selective dark contour, top-left lighting, crisp material-specific pixel clusters, full-body silhouette centered with at least four clear transparent pixels at each edge. Species-appropriate moderate eye and stable anatomy. No background, ground, shadow, detached particles, text or objects.",
+        "image_size": {
+          "width": 40,
+          "height": 40
+        },
+        "direction": "south-east",
+        "detail": "medium detail",
+        "outline": "selective outline",
+        "no_background": true,
+        "seed": 2026129205
+      }
+    },
+    {
+      "id": "PORCELAIN_FRILLED_LIZARD_ELITE",
+      "name": "瓷紋傘蜥",
+      "tier": "elite",
+      "size": 64,
+      "element": "earth-light",
+      "seed": 2026129206,
+      "evolution": "standalone",
+      "artCheck": "One neck frill attached to head, four limbs, single tail, no detached crest.",
+      "payload": {
+        "description": "Frilled lizard with one articulated collar frill, ivory porcelain-pattern scales with cobalt accents, four attached splayed legs, long tapered tail coiling upper left and defined reptilian head lower right. Moderate mature pupil. Original handcrafted 16-bit JRPG native pixel monster, SE three-quarter overhead orthographic, head or sensory plane toward lower right, selective dark contour, top-left lighting, crisp material-specific pixel clusters, full-body silhouette centered with at least four clear transparent pixels at each edge. Species-appropriate moderate eye and stable anatomy. No background, ground, shadow, detached particles, text or objects.",
+        "image_size": {
+          "width": 64,
+          "height": 64
+        },
+        "direction": "south-east",
+        "detail": "medium detail",
+        "outline": "selective outline",
+        "no_background": true,
+        "seed": 2026129206
+      }
+    },
+    {
+      "id": "ABYSS_BELL_JELLY_LEGEND",
+      "name": "深淵鐘神",
+      "tier": "legendary",
+      "size": 96,
+      "element": "water-dark",
+      "seed": 2026129207,
+      "evolution": "standalone",
+      "artCheck": "Defined fictional face, one bell, coherent attached appendages, full transparent margins.",
+      "payload": {
+        "description": "Ancient bell jellyfish guardian: translucent indigo layered bell rendered in solid readable pixel clusters, a coherent facial sensory plane facing lower right with two deliberate amber eyes, four long attached ornate oral arms and eight shorter attached tentacles receding upper left. No watery background or detached light. Original handcrafted 16-bit JRPG native pixel monster, SE three-quarter overhead orthographic, head or sensory plane toward lower right, selective dark contour, top-left lighting, crisp material-specific pixel clusters, full-body silhouette centered with at least four clear transparent pixels at each edge. Species-appropriate moderate eye and stable anatomy. No background, ground, shadow, detached particles, text or objects.",
+        "image_size": {
+          "width": 96,
+          "height": 96
+        },
+        "direction": "south-east",
+        "detail": "highly detailed",
+        "outline": "selective outline",
+        "no_background": true,
+        "seed": 2026129207
+      }
+    },
+    {
+      "id": "CELESTIAL_OKAPI_LEGEND",
+      "name": "星紋神林鹿",
+      "tier": "legendary",
+      "size": 128,
+      "element": "light-wood",
+      "seed": 2026129208,
+      "evolution": "standalone",
+      "artCheck": "Okapi morphology rather than horse or deer, four distinct hooves, two ossicones, no floating stars.",
+      "payload": {
+        "description": "Majestic celestial okapi guardian with elongated neck and two small ossicones, striped hindquarters and four distinct weight-bearing hooves, deep midnight-blue coat, silver geometric star-like markings integrated into fur, mature near eye and muzzle lower right, hips upper left. One tail. Original handcrafted 16-bit JRPG native pixel monster, SE three-quarter overhead orthographic, head or sensory plane toward lower right, selective dark contour, top-left lighting, crisp material-specific pixel clusters, full-body silhouette centered with at least four clear transparent pixels at each edge. Species-appropriate moderate eye and stable anatomy. No background, ground, shadow, detached particles, text or objects.",
+        "image_size": {
+          "width": 128,
+          "height": 128
+        },
+        "direction": "south-east",
+        "detail": "highly detailed",
+        "outline": "selective outline",
+        "no_background": true,
+        "seed": 2026129208
+      }
+    }
+  ],
+  "requirements": {
+    "distinctJobCount": 8,
+    "priorWaveMustReconcile": true,
+    "existingSubscriptionOnly": true,
+    "extraUsd": 0,
+    "sharedCurrentPilotCap": 24,
+    "perJobWorstCost": 3,
+    "remainingCapMustBeProvenBeforeEachPost": true,
+    "unknownPostNoReplay": true,
+    "providerRawImmutable": true,
+    "primaryAndIndependentArtAndOwnerApproval": true,
+    "noAutomaticRosterOrMotionPromotion": true
+  },
+  "checks": {
+    "uniqueIds": 8,
+    "uniqueSeeds": 8,
+    "recordedLedgerExactIdCollision": 0,
+    "payloadShape": "PASS_STATIC_ONLY",
+    "nativePreflight": "NOT_RUN",
+    "sourceReview": "NOT_RUN",
+    "live": "NOT_RUN"
+  }
+}
