@@ -7562,12 +7562,68 @@
     "newBaselineSlots": 0
   },
   "latestV85": {
-    "status": "EXACT_NATIVE_PREFLIGHT_PASS_NEGATIVE_TEST_PENDING",
+    "status": "THREE_ACTUAL_SKILL_CLIPS_STUN_WAVE_PENDING",
     "planned": 6,
-    "actualProviderMotions": 0,
+    "actualProviderMotions": 3,
     "producerCommit": "18fad28d8d9186387194dac2026550901da276c9",
     "art": "HOLD",
     "preflightIssue": 782,
-    "negativeIssue": 783
+    "negativeIssue": 783,
+    "rawFrames": 27,
+    "reportedGenerations": 3,
+    "balance": 2533.6,
+    "issues": [
+      784,
+      785
+    ],
+    "records": [
+      {
+        "id": "S1_SKILL",
+        "issue": 784,
+        "frames": 9,
+        "unique": 9,
+        "size": [
+          32,
+          32
+        ],
+        "generations": 1,
+        "archiveName": "FS_TB_V82_WOOD_20261130_S1_SKILL.zip",
+        "archiveSHA256": "534984872e20fd2e7f2e5faea79834d87853fafc5c5e845a5dc3a791d0442fe4",
+        "archiveBytes": 14971,
+        "art": "HOLD"
+      },
+      {
+        "id": "S2_SKILL",
+        "issue": 784,
+        "frames": 9,
+        "unique": 9,
+        "size": [
+          48,
+          48
+        ],
+        "generations": 1,
+        "archiveName": "FS_TB_V82_WOOD_20261130_S2_SKILL.zip",
+        "archiveSHA256": "0d27f84a1f826c0277e20b7ef36063f31825800ca6cd312b2d3edf26d1100859",
+        "archiveBytes": 30138,
+        "art": "HOLD"
+      },
+      {
+        "id": "S3_SKILL",
+        "issue": 784,
+        "frames": 9,
+        "unique": 9,
+        "size": [
+          64,
+          64
+        ],
+        "generations": 1,
+        "archiveName": "FS_TB_V82_WOOD_20261130_S3_SKILL.zip",
+        "archiveSHA256": "df96b20f5ed152064099d9a6329e593bf7a7f362e214e66a5f902e3ddbc8c674",
+        "archiveBytes": 23965,
+        "art": "HOLD"
+      }
+    ],
+    "rawDriveExact": "NOT_RUN",
+    "newBaselineSlots": 0
   }
 }
