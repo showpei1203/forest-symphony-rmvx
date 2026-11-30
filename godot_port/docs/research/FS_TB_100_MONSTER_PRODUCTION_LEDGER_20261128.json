@@ -8001,7 +8001,7 @@
     "routeReadIssue": 873
   },
   "latestV92": {
-    "status": "WAVE_A_AUTONOMOUS_COMPLETE_WAVE_B_PREFLIGHT_PASS_REVIEW_PENDING",
+    "status": "WAVE_A_COMPLETE_WAVE_B_LIVE_RUNNING",
     "reviewIssue": 873,
     "firstWaveIssue": 875,
     "actualProviderStills": 8,
@@ -8219,13 +8219,20 @@
       "preflight": "PASS",
       "negativeIssue": 881,
       "negative": "PASS_EXPECTED_REJECTION",
-      "reviewIssue": 882,
-      "review": "PENDING",
+      "reviewIssue": 884,
+      "review": "PASS",
       "actualProviderStills": 0,
       "reportedGenerations": 0,
-      "liveRoute": "NOT_ENABLED"
+      "liveRoute": "ENABLED_EXACT_REVIEWED",
+      "previousReviewIssue": 882,
+      "previousReviewStatus": "EMPTY_IDLE_PROVED_BY_883",
+      "liveIssue": 887,
+      "liveRun": 46509881053,
+      "liveStatus": "RUNNING",
+      "privateDriveFolder": "1NhoAnJkkxVIn7iHgBTcV383tl2agpX8E"
     },
     "endurance": "NOT_RUN",
-    "art": "HOLD"
+    "art": "HOLD",
+    "firstWaveDurationSeconds": 225
   }
 }
