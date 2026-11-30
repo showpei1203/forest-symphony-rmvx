@@ -62,7 +62,7 @@
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
     "throughput": "Owner 2026-11-29: target 60–72 real provider animation units per round; at least half allocated to new species; existing max 3 per bounded provider wave, no unattended paid dispatch, no blind retry. Planned, raw, alternate and ART approved counts separate.",
-    "next": "V74 12/12 actual, two parallel POSTs within pairs, exact Drive ZIP SHA/CRC and raw byte checks PASS, all art HOLD. V75 12 distinct new species text-only morphology exploration with PixelLab Pixflux; #749 PASS, #750 wave A submitted; no replay. Do not call static candidates animation slots or promote held art. All remaining 2026-11-30 subscription allocation Monster Sprite; no extra USD.",
+    "next": "Owner amendment: normal 1–3 forms, elite/rare and legendary standalone permitted; V76 64px medium detail 6 confirmed, #755 wave B pending. V75 11 actual source candidates, failed crab slot no replay. All remaining today-only balance Monster Sprite; no extra USD. Static candidates not motion slots.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
     "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types.",
     "eyeArtGate": "godot_port/docs/production/FS_TB_EYE_ART_GATE_20261129.md",
@@ -6974,9 +6974,45 @@
   "latestV75": {
     "preflightIssue": 749,
     "waveAIssue": 750,
-    "status": "SUBMITTED_RECEIPT_PENDING",
+    "status": "ELEVEN_DISTINCT_S1_RAW_VERIFIED_ART_HOLD",
     "plannedDistinctS1": 12,
-    "actualProviderStills": 0,
-    "actualProviderMotions": 0
+    "actualProviderStills": 11,
+    "actualProviderMotions": 0,
+    "reportedGenerations": 11,
+    "waveBIssue": 752,
+    "failedSlot": "LOTUS_CRAB_S1_NETWORK_OR_TIMEOUT_NO_REPLAY",
+    "balanceRecheckIssue": 751,
+    "balance": 609.6,
+    "archiveIds": [
+      "1OTq34deNv3X8o5g--HffNAlfshyZsggS",
+      "1CxqlbKnAzEJCBIt70AzvhrwEGGhkqJZ3"
+    ],
+    "archiveSHA256": [
+      "06b48b9dd9eaf464789acea83092cab94bbadab6115091b0c9dc36a6111a846d",
+      "3fee3c2f6c30957707132ebfc0c5751e8adfe89fef4a3124a964c4078d6017f2"
+    ],
+    "rawDriveExact": 11
+  },
+  "latestV76": {
+    "tier": "LEGENDARY_STANDALONE",
+    "evolutionRequired": false,
+    "preflightIssue": 753,
+    "waveAIssue": 754,
+    "waveBIssue": 755,
+    "status": "SIX_REAL_LEGENDARY_CANDIDATES_WAVE_B_PENDING",
+    "actualProviderStills": 6,
+    "actualProviderMotions": 0,
+    "reportedGenerations": 6,
+    "nativeSize": 64,
+    "detail": "medium detail",
+    "rawDriveExact": 6,
+    "balance": 603.6,
+    "archiveIds": [
+      "1i99A-IbF9k9Mz9Ze-N5v3RzSIXlvSIxs"
+    ],
+    "archiveSHA256": [
+      "3fbdcf201cdc65d763d0851942108c881fcb155342a550463408606ffc8cfb1f"
+    ],
+    "art": "HOLD"
   }
 }
