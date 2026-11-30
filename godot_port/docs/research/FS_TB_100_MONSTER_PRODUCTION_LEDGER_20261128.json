@@ -62,7 +62,7 @@
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
     "throughput": "Owner 2026-11-29: target 60–72 real provider animation units per round; at least half allocated to new species; existing max 3 per bounded provider wave, no unattended paid dispatch, no blind retry. Planned, raw, alternate and ART approved counts separate.",
-    "next": "V79 4 actual revised Wood approved-source motion trials, 36 raw exact, no promotion. V80 six rare and six standalone legendary candidates 64/96/128, #764 PASS #765 pending. Today's existing subscription only; no replay or USD.",
+    "next": "V79 four actual revised Wood motions raw verified, V80 twelve actual distinct rare/legendary 64/96/128 stills raw verified, all candidate ART HOLD. V81 3 exact 64px candidate eight-direction trials #767 PASS #768 pending, correction not motion. Today balance 569.6 last verified. No new USD or replay.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
     "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types.",
     "eyeArtGate": "godot_port/docs/production/FS_TB_EYE_ART_GATE_20261129.md",
@@ -7108,11 +7108,43 @@
     ]
   },
   "latestV80": {
-    "status": "WAVE_A_SUBMITTED_RECEIPT_PENDING",
+    "status": "TWELVE_NEW_DISTINCT_RARE_LEGENDARY_STILLS_RAW_VERIFIED_ART_HOLD",
     "preflightIssue": 764,
     "waveAIssue": 765,
     "planned": 12,
-    "actualProviderStills": 0,
+    "actualProviderStills": 12,
+    "actualProviderMotions": 0,
+    "reportedGenerations": 12,
+    "waveBIssue": 766,
+    "balance": 569.6,
+    "nativeSizes": [
+      64,
+      96,
+      128
+    ],
+    "rare": 6,
+    "legendary": 6,
+    "archiveIds": [
+      "1-UwbNWx4oarQpPNrZOQg1pzFkWQSPXEx",
+      "12__YCZZNF7G8jSGZeCE3SZzC6XddqGgL"
+    ],
+    "archiveSHA256": [
+      "7795f59a9e5dada6e35300df3d1a6aa8acb978247bfe479d954de2eb6d7922ba",
+      "ca883b2e95d7a4691417ced90c236f2df1cf2fcfba20bd7b98f17c10b72671f0"
+    ],
+    "rawDriveExact": 12,
+    "binaryAlpha": 12,
+    "edgeClear": 12,
+    "art": "HOLD"
+  },
+  "latestV81": {
+    "status": "ROTATION_BATCH_SUBMITTED_RECEIPT_PENDING",
+    "preflightIssue": 767,
+    "submitIssue": 768,
+    "plannedRotationJobs": 3,
+    "plannedViews": 24,
+    "actualProviderRotationJobs": 0,
+    "actualProviderViews": 0,
     "actualProviderMotions": 0
   }
 }
