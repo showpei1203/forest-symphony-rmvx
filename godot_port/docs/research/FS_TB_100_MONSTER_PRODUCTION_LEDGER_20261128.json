@@ -7568,8 +7568,8 @@
     "rawDriveExact": "NOT_RUN",
     "independentArt": {
       "issue": 787,
-      "status": "DISPATCHED_RECEIPT_PENDING",
-      "scope": "First 12 V84 exact native PNGs only; candidate triage, not owner art approval"
+      "status": "LOCAL_PAIRING_NETWORK_UNAVAILABLE_NO_CONFIRMED_DISPATCH",
+      "scope": "First 12 V84 native PNGs only; no verdict, no replay"
     },
     "newBaselineSlots": 0,
     "nativeQA": {
