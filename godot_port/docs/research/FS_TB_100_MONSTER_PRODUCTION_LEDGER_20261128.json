@@ -8710,5 +8710,34 @@
       "independentVisualIssue": 906
     },
     "notes": "Prior primary derivative sheet screening remains separate from independent original native review. Seven KEEP not approval; no motion promotion. Avoid rotating a source whose pupil is ambiguous; resolve lobster disagreement before spending."
+  },
+  "latestV96": {
+    "date": "2026-12-02",
+    "status": "DESKTOP_COMMANDER_NATIVE_MEMORY_QA_PASS_ONE_DERIVED_CANDIDATE_ART_HOLD",
+    "priorReview": {
+      "issue": 906,
+      "verdict": "REJECT_ALL_9",
+      "receipt": "https://github.com/showpei1203/chatgpt-pc-bridge/issues/906#issuecomment-7293972268"
+    },
+    "source": "FROST_LYNX_ELITE",
+    "sourceSha256": "6ab0ff9300b569e11af6cdd49b422b78bfd0082e67acbee7e43f852d0862e856",
+    "candidateSha256": "cd9e273e3c00e156c132a31bf5352ce5b6179b42becabe71c3ce88d0a5931a83",
+    "candidateDriveId": "15AlzLW0AYXbTA2W0831D-6bUIwEaJtLr",
+    "packageDriveId": "1XQruwpV-OCHgO_ZPHi-3UDPCcWS9m-o5",
+    "packageSHA256": "6d9e71876b5759f51fe598f1ec9f1de5afb9c577f760f3694f3e1e48535a105b",
+    "cloudReadback": "PASS_OWNER_ONLY",
+    "nativePid": 8056,
+    "independentCandidateReview": "NOT_RUN",
+    "newProviderJobs": 0,
+    "newProviderGenerations": 0,
+    "newMotionSlots": 0,
+    "newApprovedMonsters": 0,
+    "baselineSlots": 190,
+    "provisionalMotions": 19,
+    "lastBalance": 2513.6,
+    "balanceFresh": false,
+    "endurance90min": "NOT_RUN",
+    "paidScope": "NOT_ACTIVATED_DATE_BOUND_PREVIOUS_CAP",
+    "next": "Independent candidate art; fresh balance; distinct reviewed bounded paid scope"
   }
 }
