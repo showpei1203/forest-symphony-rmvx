@@ -8739,5 +8739,38 @@
     "endurance90min": "NOT_RUN",
     "paidScope": "NOT_ACTIVATED_DATE_BOUND_PREVIOUS_CAP",
     "next": "Independent candidate art; fresh balance; distinct reviewed bounded paid scope"
+  },
+  "latestV97": {
+    "date": "2026-12-02",
+    "status": "EXACT_ORIGINAL_RECOVERY_24_STILLS_12_CLIPS_3_DERIVED_PLAYBACK_ART_HOLD",
+    "sourceArchives": 16,
+    "verifiedOriginalStills": 24,
+    "verifiedOriginalClips": 12,
+    "verifiedRawFrames": 108,
+    "staticMinMargin4": 20,
+    "rawExactFinalFrames": 0,
+    "derivedPlaybackClips": [
+      "S1_TAUNT",
+      "S2_CHARGE",
+      "S2_SKILL"
+    ],
+    "derivedPlaybackFrames": 27,
+    "newProviderJobs": 0,
+    "newProviderGenerations": 0,
+    "newMotionSlots": 0,
+    "newApprovedMonsters": 0,
+    "baselineSlots": 190,
+    "provisionalMotions": 19,
+    "balance": 2513.6,
+    "balanceIssue": 1009,
+    "creditUsd": 0,
+    "packageDriveId": "1K4It8lg436I2V_6s4LHnNiI1ba7CfDDp",
+    "packageSHA256": "8d93e9ef83aef1c7f126e4d354810e605ce20d04c1b42d56c6f9ce2ddf2d2e39",
+    "cloudReadback": "PASS_OWNER_ONLY",
+    "primaryReview": "24_STILLS_12_CLIPS_ART_HOLD",
+    "independentReview": "NOT_RUN",
+    "nativeGodot": "NOT_RUN",
+    "duration20min": "NOT_VERIFIED",
+    "endurance90min": "NOT_RUN"
   }
 }
