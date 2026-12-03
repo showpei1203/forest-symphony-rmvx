@@ -9007,4 +9007,16 @@
     "productionGate": "HOLD",
     "notes": "Static pose candidates and isolated RUN comparison only. No new motion or production promotion."
   }
+,
+  "latestV108": {
+    "date": "2026-12-04",
+    "status": "SIX_NEW_64PX_STATIC_CANDIDATES_ART_HOLD",
+    "newProviderStaticRenders": 6,
+    "nativeTechnicalChecksPassed": 30,
+    "newMotionSlots": 0,
+    "newApprovedIdentities": 0,
+    "existingBaselineSlots": 190,
+    "plannedMotionSlots": 1300,
+    "productionGate": "HOLD"
+  }
 }
