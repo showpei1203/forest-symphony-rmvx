@@ -8849,5 +8849,28 @@
     "duration20min": "NOT_VERIFIED",
     "endurance90min": "NOT_RUN",
     "nativeGodot": "NOT_RUN"
+  },
+  "latestV101": {
+    "date": "2026-12-03",
+    "status": "EXACT_WIND_HISTORICAL_POSE_REFERENCE_MINING_ART_HOLD",
+    "packageDriveId": "1IjscenInoB-rSbAA8BFU3QrwU7z4Fset",
+    "packageSHA256": "5ec5596983080cf045b100b51271f2c0f7a1596382e730e21402d116cf73be23",
+    "entries": 31,
+    "cloudReadback": "PASS_OWNER_ONLY",
+    "positions": 297,
+    "uniqueStageRGBA": 267,
+    "existingClips": 33,
+    "selectedReferenceCrops": 18,
+    "exactRawReferencePNGs": 3,
+    "primaryKOEndpointApproved": 0,
+    "blockedKOReviveSpecs": 6,
+    "independentReview": "NOT_RUN",
+    "newProviderJobs": 0,
+    "newProviderGenerations": 0,
+    "newMotionSlots": 0,
+    "baselineSlots": 190,
+    "provisionalMotions": 19,
+    "productionGate": "HOLD",
+    "balanceFresh": false
   }
 }
