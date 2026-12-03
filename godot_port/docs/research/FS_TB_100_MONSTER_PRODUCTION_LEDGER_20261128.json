@@ -8872,5 +8872,34 @@
     "provisionalMotions": 19,
     "productionGate": "HOLD",
     "balanceFresh": false
+  },
+  "latestV102": {
+    "date": "2026-12-03",
+    "status": "WIND_EYE_ONLY_NEGATIVE_CONTROL_ART_HOLD_STATIC_PROPOSAL_NOT_AUTHORIZED",
+    "packageDriveId": "1hJL4rA7y4-Zx7iPwbUdm3ri0Zm9rqIXZ",
+    "packageSHA256": "41ed055e476ee02dcf9d5596866d22efb3a9299bdef3d73c54f4d13744fc1f81",
+    "entries": 21,
+    "cloudReadback": "PASS_OWNER_ONLY",
+    "technicalChecks": 46,
+    "exactHistoricalProviderFrames": 3,
+    "eyeOnlyNegativeControls": 3,
+    "changedPixels": [
+      1,
+      1,
+      3
+    ],
+    "newApprovedKOEndpoints": 0,
+    "staticProposals": 3,
+    "proposedSubscriptionCap": 9,
+    "proposedUsdCap": 0,
+    "dispatchAllowed": false,
+    "independentReview": "NOT_RUN",
+    "newProviderJobs": 0,
+    "newProviderGenerations": 0,
+    "newMotionSlots": 0,
+    "baselineSlots": 190,
+    "provisionalMotions": 19,
+    "duration30min": "NOT_VERIFIED",
+    "productionGate": "HOLD"
   }
 }
