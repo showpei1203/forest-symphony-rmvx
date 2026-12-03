@@ -62,7 +62,7 @@
   "policy": {
     "first": "Existing 15: fill missing HURT, KO, GUARD, RUN, SKILL, STUN, TAUNT, CHARGE, RELEASE, REVIVE. Start HURT/KO/GUARD, use validated KO reversal for REVIVE if source exact and semantically correct; label derived. CHARGE and RELEASE distinct. No baked FX, no dummy frames. Flight/hop movement species-specific.",
     "throughput": "Owner 2026-11-29: target 60–72 real provider animation units per round; at least half allocated to new species; existing max 3 per bounded provider wave, no unattended paid dispatch, no blind retry. Planned, raw, alternate and ART approved counts separate.",
-    "next": "V79 4 revised Wood motions 36 exact raw frames; V80 12 new distinct rare/legendary stills; V81 3 eight-direction jobs 24 static views; all HOLD, 0 new accepted slots. Prefer exact rotation correction where direction is wrong; do not treat views as species or animations. Latest 566.6 existing subscription, total today 75 reported generations; no replay or USD.",
+    "next": "V104 three actual WIND KO Pro static candidates, 30 gens/USD0, balance2483.6. ART HOLD; 0 new motions; independent visual + grounded contact/eyes/edge correction before expansion; no replay. Existing subscription owner authority recorded.",
     "ownerApproval": "Candidate, reviewed, and owner accepted separate; no double count alternate or reverse frames; no new Godot per owner; same map/battle identity; owner-approved old assets frozen.",
     "blocked": "WIND_S2 #472 HTTP429 no job id unknown charge; do not replay; not priority over missing action types.",
     "eyeArtGate": "godot_port/docs/production/FS_TB_EYE_ART_GATE_20261129.md",
@@ -8956,5 +8956,41 @@
     "provisionalMotions": 19,
     "productionGate": "HOLD",
     "duration30min": "NOT_VERIFIED"
+  },
+  "latestV104": {
+    "date": "2026-12-03",
+    "status": "WIND_KO_PRO_THREE_STATIC_CANDIDATES_ART_HOLD",
+    "packageDriveId": "1tljdfzuEURPlGH_p3VDfePE0RdhL-P2V",
+    "packageSHA256": "12332adba7a9a8bd402b21a535d33606093be6dc518508d5ce3b6a1a66c9a4fb",
+    "entries": 11,
+    "cloudReadback": "PASS_OWNER_ONLY",
+    "newProviderJobs": 3,
+    "newProviderGenerations": 30,
+    "newStaticCandidates": 3,
+    "newMotionSlots": 0,
+    "baselineSlots": 190,
+    "provisionalMotions": 19,
+    "initialSubscription": 2513.6,
+    "remainingSubscription": 2483.6,
+    "extraUSD": 0,
+    "independentSourceReview": "PASS_LOCAL_QWEN_1029_1033",
+    "independentArt": "NOT_RUN",
+    "productionGate": "HOLD",
+    "nativeGodot": "NOT_RUN",
+    "hostSkillInstall": "NOT_RUN",
+    "duration30min": "APPROX_TOOL_TIMESTAMPS_NOT_CONTINUOUS_CERTIFIED",
+    "edgeClear": 2,
+    "exactRawPNGs": 3,
+    "sourceArchives": [
+      "1N1LpVLLL5UwAi47DtGhtPwps2zlhZO_u",
+      "15phmSnVA3S7EdSgxBUYbqW-EmujNCi14"
+    ],
+    "jobIds": [
+      "5ad32007-d9da-4885-bc0b-d34256df4ecb",
+      "0d482d22-3358-41ea-888e-cad46d3d138a",
+      "3103086c-ff6b-430e-879c-d84895f1ce79"
+    ],
+    "firstWorker": "EXPECTED_ONE_PNG_RECOVERED_NO_REPLAY",
+    "remainingWorker": "COMPLETE_2_OF_2"
   }
 }
