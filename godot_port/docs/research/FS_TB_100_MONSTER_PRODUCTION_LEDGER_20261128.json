@@ -8993,4 +8993,18 @@
     "firstWorker": "EXPECTED_ONE_PNG_RECOVERED_NO_REPLAY",
     "remainingWorker": "COMPLETE_2_OF_2"
   }
+,
+  "latestV105": {
+    "date": "2026-12-04",
+    "status": "WIND_KO_V105_THREE_STATIC_CANDIDATES_ART_HOLD",
+    "newStaticCandidates": 3,
+    "newMotionSlots": 0,
+    "edgeClear": 2,
+    "baselineMotionSlots": 190,
+    "plannedMotionSlots": 1300,
+    "nativeRunPreviewChecksPassed": 336,
+    "artApproval": "NOT_APPROVED",
+    "productionGate": "HOLD",
+    "notes": "Static pose candidates and isolated RUN comparison only. No new motion or production promotion."
+  }
 }
