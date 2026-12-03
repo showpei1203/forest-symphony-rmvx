@@ -8901,5 +8901,60 @@
     "provisionalMotions": 19,
     "duration30min": "NOT_VERIFIED",
     "productionGate": "HOLD"
+  },
+  "latestV103": {
+    "date": "2026-12-03",
+    "status": "WIND_RUN_TWO_FULL_PHASE_RESTORE_VARIANTS_ART_HOLD",
+    "packageDriveId": "15u2WgZYwvhs4EFr5oAGvOQgCzEEVRW9w",
+    "packageSHA256": "f893c29c7ee9198e85b9bde3cacf01d8e927e999a1656ec5a973ce08d1504ac9",
+    "entries": 58,
+    "cloudReadback": "PASS_OWNER_ONLY",
+    "historicalProviderSegments": 4,
+    "historicalExactFrames": 36,
+    "oldSlots": 32,
+    "newDerivativePlaybackSlots": 36,
+    "newPlaybackVariants": 2,
+    "cycleMs": 672,
+    "phaseJoinDeltaPct": {
+      "S2": {
+        "old": [
+          69.57,
+          53.26
+        ],
+        "new": [
+          1.35,
+          3.04
+        ]
+      },
+      "S3": {
+        "old": [
+          76.64,
+          76.56
+        ],
+        "new": [
+          14.68,
+          21.95
+        ]
+      }
+    },
+    "maxCycleDeltaPct": [
+      84.79,
+      88.99
+    ],
+    "edgeClear": 35,
+    "edgeTouch": [
+      "S3_DOWN_F04"
+    ],
+    "technicalChecks": 394,
+    "negativeTests": 2,
+    "independentReview": "NOT_RUN",
+    "nativeGodot": "NOT_RUN",
+    "newProviderJobs": 0,
+    "newProviderGenerations": 0,
+    "newMotionSlots": 0,
+    "baselineSlots": 190,
+    "provisionalMotions": 19,
+    "productionGate": "HOLD",
+    "duration30min": "NOT_VERIFIED"
   }
 }
