@@ -1,0 +1,30 @@
+name: FS research public source acquisition
+on:
+  push:
+    branches: [research/fs-r11-engine-acquisition-20261203]
+    paths: ['.github/workflows/fs-r14-public-source-acquisition.yml']
+permissions:
+  contents: read
+jobs:
+  public-source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: fd728cbb15be4e55fb1760f9f7a3ba6511646fb7
+          persist-credentials: false
+      - name: Verify pinned public checkout and package text source
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = fd728cbb15be4e55fb1760f9f7a3ba6511646fb7
+          git archive --format=zip --output="$RUNNER_TEMP/fs-r14-public-source.zip" HEAD godot_port/project.godot godot_port/scripts godot_port/tests godot_port/scenes
+          unzip -tq "$RUNNER_TEMP/fs-r14-public-source.zip"
+          sha256sum "$RUNNER_TEMP/fs-r14-public-source.zip"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fs-r14-public-source
+          path: ${{ runner.temp }}/fs-r14-public-source.zip
+          retention-days: 1
+          if-no-files-found: error
