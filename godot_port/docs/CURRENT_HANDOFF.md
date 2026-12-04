@@ -1,4 +1,7 @@
 # Forest Symphony Godot｜CURRENT_HANDOFF
+
+> **2026-12-04 19:45 owner release:** The owner has explicitly released the global Windows migration maintenance pause. Resume previously authorized scoped development from the latest exact Handoff, not from historical pre-migration checkpoints. [Current central release authority](https://github.com/showpei1203/chatgpt-pc-bridge/blob/main/control_tower/WINDOWS11_MAINTENANCE_HOLD_20261204.md). Individual ART/native/independent review/deployment/paid scope gates and previously consumed tasks remain unchanged; no automatic dispatch. Owner defers recreational game launch/FPS benchmark; ordinary authorized development QA remains permitted.
+
 Updated 2026-11-24 Asia/Taipei (P538F). ACTIVE: Godot migration `feature/fs-godot-phase1`. T-A/T-B/T-C experiments separate.
 
 ## Latest P538F｜十一張啟動後資料表語意完整性／匯入雙重保護｜2026-11-24
