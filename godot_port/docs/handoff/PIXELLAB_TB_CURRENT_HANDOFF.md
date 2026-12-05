@@ -1,5 +1,8 @@
 > **2026-12-04 19:45 owner release:** The owner has explicitly released the global Windows migration maintenance pause. Resume previously authorized scoped development from the latest exact Handoff, not from historical pre-migration checkpoints. [Current central release authority](https://github.com/showpei1203/chatgpt-pc-bridge/blob/main/control_tower/WINDOWS11_MAINTENANCE_HOLD_20261204.md). Individual ART/native/independent review/deployment/paid scope gates and previously consumed tasks remain unchanged; no automatic dispatch. Owner defers recreational game launch/FPS benchmark; ordinary authorized development QA remains permitted.
 
+> **2026-12-05 本地AI任務分工（使用者核准）**：[共用調度指引](https://github.com/showpei1203/chatgpt-pc-bridge/blob/main/control_tower/LOCAL_AI_ROUTING_20261205.md)。4B候選工作：批次命名、三階進化/技能草稿、缺漏動作清單及規格；尺寸/透明度/影格/整合原生檢查與owner ART分開。PixelLab既有授權及去重不變。 新模型/通用批次尚未驗證；不變更既有權限、STOP/HOLD、審查與發布要求。
+
+
 ## V105 / V105B | 2026-12-04 Asia/Taipei | WIND KO second static pass
 Three actual native-size static candidates produced and checked, all ART HOLD. S1 muzzle contacts right border. S2/S3 are clear of the border, but wing/body/tail still do not form a convincing grounded pose. No KO/REVIVE animation or production promotion. The isolated Godot 4.7.2 RUN fallback verifies playback but rejecting the edge-touching S3 frame worsens continuity; keep the alternative only as a comparison. Production motion counts unchanged: 190 / 1300 baseline, zero new motion slots. Existing sources untouched.
 
