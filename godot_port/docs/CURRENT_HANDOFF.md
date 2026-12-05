@@ -1,5 +1,8 @@
 # Forest Symphony Godot｜CURRENT_HANDOFF
 
+> **2026-12-05 本地AI任務分工（使用者核准）**：[共用調度指引](https://github.com/showpei1203/chatgpt-pc-bridge/blob/main/control_tower/LOCAL_AI_ROUTING_20261205.md)。4B優先候選：日誌分類、原版事件欄位映射、回歸測試建議；確定性比對及原生Godot驗收不可替代，核心戰鬥/引擎由高階模型及適用EGM負責。 新模型/通用批次尚未驗證；不變更既有權限、STOP/HOLD、審查與發布要求。
+
+
 > **2026-12-04 19:45 owner release:** The owner has explicitly released the global Windows migration maintenance pause. Resume previously authorized scoped development from the latest exact Handoff, not from historical pre-migration checkpoints. [Current central release authority](https://github.com/showpei1203/chatgpt-pc-bridge/blob/main/control_tower/WINDOWS11_MAINTENANCE_HOLD_20261204.md). Individual ART/native/independent review/deployment/paid scope gates and previously consumed tasks remain unchanged; no automatic dispatch. Owner defers recreational game launch/FPS benchmark; ordinary authorized development QA remains permitted.
 
 Updated 2026-11-24 Asia/Taipei (P538F). ACTIVE: Godot migration `feature/fs-godot-phase1`. T-A/T-B/T-C experiments separate.
